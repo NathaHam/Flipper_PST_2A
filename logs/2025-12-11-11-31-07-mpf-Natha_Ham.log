@@ -1,0 +1,767 @@
+2025-12-11 11:31:07,493 : INFO : root : Loading config.
+2025-12-11 11:31:07,499 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2025-12-11 11:31:07,499 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\a542b66b3aecb62a18a392ec81734008.mpf_cache
+2025-12-11 11:31:07,584 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\b38937bd839c5d45c1d27b2403dbc72c.mpf_cache
+2025-12-11 11:31:07,584 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\dfc5c8b052a34885de227a1552813654.mpf_cache
+2025-12-11 11:31:07,585 : INFO : Machine : Mission Pinball Framework Core Engine v0.57.2
+2025-12-11 11:31:07,585 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': True, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2025-12-11-11-31-07-mpf-Natha_Ham.log', 'pause': False, 'production': False, 'text_ui': True, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': None, 'syslog_address': None, 'mc_file_name': None, 'no_sound': False}
+2025-12-11 11:31:07,585 : INFO : Machine : MPF path: c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf
+2025-12-11 11:31:07,585 : INFO : Machine : Machine path: C:\Users\natha\Desktop\MPF\disco
+2025-12-11 11:31:07,585 : INFO : Machine : Platform: win32
+2025-12-11 11:31:07,585 : INFO : Machine : Python executable location: c:\users\natha\desktop\mpf\mpfenv\scripts\python.exe
+2025-12-11 11:31:07,585 : INFO : Machine : Python version: 3.9.1 (64-bit)
+2025-12-11 11:31:07,587 : INFO : Machine : Initializing MPF...
+2025-12-11 11:31:08,038 : INFO : P-Roc : Connecting to P-ROC
+2025-12-11 11:31:08,394 : INFO : P-Roc : Successfully connected to P-ROC/P3-ROC. Firmware Version: 2. Firmware Revision: 18. Hardware Board ID: 3
+2025-12-11 11:31:08,404 : INFO : EventManager : Event: ======'machine_var_p_roc_version'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-12-11 11:31:08,404 : INFO : EventManager : Event: ======'machine_var_p_roc_revision'====== Args={'value': 18, 'prev_value': None, 'change': True}
+2025-12-11 11:31:08,404 : INFO : EventManager : Event: ======'machine_var_p_roc_hardware_version'====== Args={'value': 3, 'prev_value': None, 'change': True}
+2025-12-11 11:31:08,404 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2025-12-11 11:31:08,458 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2025-12-11 11:31:08,458 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.57.2', 'prev_value': None, 'change': True}
+2025-12-11 11:31:08,458 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.57.2, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2025-12-11 11:31:08,458 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.9.1', 'prev_value': None, 'change': True}
+2025-12-11 11:31:08,459 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-10-10.0.26100-SP0', 'prev_value': None, 'change': True}
+2025-12-11 11:31:08,459 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2025-12-11 11:31:08,459 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '10', 'prev_value': None, 'change': True}
+2025-12-11 11:31:08,459 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26100', 'prev_value': None, 'change': True}
+2025-12-11 11:31:08,459 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2025-12-11 11:31:08,459 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2025-12-11 11:31:08,475 : INFO : EventManager : Event: ======'init_phase_2'====== Args={}
+2025-12-11 11:31:08,505 : INFO : EventManager : Event: ======'bcp_connection_attempt'====== Args={'name': 'local_display', 'host': 'localhost', 'port': 5050}
+2025-12-11 11:31:08,506 : INFO : BCPClientSocket : Connecting BCP to 'local_display' at localhost:5050...
+2025-12-11 11:31:10,552 : INFO : BCPClientSocket : Connected BCP to 'local_display' localhost:5050
+2025-12-11 11:31:10,554 : INFO : EventManager : Event: ======'bcp_clients_connected'====== Args={}
+2025-12-11 11:31:10,566 : INFO : EventManager : Event: ======'init_phase_3'====== Args={}
+2025-12-11 11:31:10,913 : INFO : EventManager : Event: ======'init_phase_4'====== Args={}
+2025-12-11 11:31:10,913 : INFO : EventManager : Event: ======'machine_var_mc_version'====== Args={'value': 'MPF-MC v0.57.1', 'prev_value': None, 'change': True}
+2025-12-11 11:31:10,913 : INFO : EventManager : Event: ======'machine_var_mc_extended_version'====== Args={'value': 'MPF-MC v0.57.1 (config_version=6, BCP v1.1,                      Requires MPF API compatibility v0.57.0 or newer)', 'prev_value': None, 'change': True}
+2025-12-11 11:31:10,968 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_start_button'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 11:31:10,969 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_2'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 11:31:10,969 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_button'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 11:31:10,969 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_1'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 11:31:10,969 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_button'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 11:31:10,969 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_6'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 11:31:10,970 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_3'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 11:31:10,970 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_eject'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 11:31:10,970 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_5'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 11:31:10,970 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_4'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 11:31:10,970 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_shooter_lane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 11:31:10,970 : INFO : EventManager : Event: ======'machine_var_audits_events_game_started'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 11:31:10,970 : INFO : EventManager : Event: ======'machine_var_audits_events_game_ended'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 11:31:10,970 : INFO : EventManager : Event: ======'machine_var_audits_player_score'====== Args={'value': {'top': [], 'average': 0, 'total': 0}, 'prev_value': None, 'change': True}
+2025-12-11 11:31:10,971 : INFO : EventManager : Event: ======'init_phase_5'====== Args={}
+2025-12-11 11:31:10,997 : INFO : EventManager : Event: ======'init_done'====== Args={}
+2025-12-11 11:31:10,997 : INFO : EventManager : Event: ======'machine_reset_phase_1'====== Args={}
+2025-12-11 11:31:10,999 : INFO : EventManager : Event: ======'slide_welcome_slide_removed'====== Args={'_from_bcp': True}
+2025-12-11 11:31:11,001 : INFO : EventManager : Event: ======'slide_welcome_slide_created'====== Args={'_from_bcp': True}
+2025-12-11 11:31:11,001 : INFO : EventManager : Event: ======'slide_welcome_slide_active'====== Args={'_from_bcp': True}
+2025-12-11 11:31:11,011 : INFO : EventManager : Event: ======'machine_reset_phase_2'====== Args={}
+2025-12-11 11:31:11,011 : INFO : EventManager : Event: ======'machine_reset_phase_3'====== Args={}
+2025-12-11 11:31:11,011 : INFO : EventManager : Event: ======'reset_complete'====== Args={}
+2025-12-11 11:31:11,011 : INFO : EventManager : Event: ======'mode_attract_will_start'====== Args={}
+2025-12-11 11:31:11,012 : INFO : EventManager : Event: ======'mode_attract_starting'====== Args={}
+2025-12-11 11:31:11,012 : INFO : Mode.attract : Started. Priority: 10
+2025-12-11 11:31:11,012 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2025-12-11 11:31:11,012 : INFO : EventManager : Event: ======'mode_attract_started'====== Args={}
+2025-12-11 11:31:11,012 : INFO : EventManager : Event: ======'collecting_balls_complete'====== Args={}
+2025-12-11 11:31:11,059 : INFO : EventManager : Event: ======'slide_attract_started_created'====== Args={'_from_bcp': True}
+2025-12-11 11:31:11,059 : INFO : EventManager : Event: ======'slide_attract_started_active'====== Args={'_from_bcp': True}
+2025-12-11 11:31:11,059 : INFO : Machine : Starting the main run loop.
+2025-12-11 11:31:24,029 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:31:25,156 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:31:26,621 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:31:27,554 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:31:55,790 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:31:56,227 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:31:56,243 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:31:56,270 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:31:56,294 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:31:56,552 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:31:56,911 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:32:06,999 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:32:07,389 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:32:07,661 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:32:07,968 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:32:08,094 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:32:08,330 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:32:26,152 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:32:26,200 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:32:26,229 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:32:26,307 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:32:26,387 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:32:26,448 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:32:26,449 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:32:26,820 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:32:26,851 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:32:26,872 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:32:26,915 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:32:27,164 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:32:44,274 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:32:44,370 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:32:44,824 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:32:45,072 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:32:45,418 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:32:51,626 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:32:51,669 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:32:56,637 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:32:56,685 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:32:56,778 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:32:56,839 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:32:57,572 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:32:57,593 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:32:57,593 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:32:57,621 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:32:57,638 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:32:57,963 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:32:57,987 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:32:58,434 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:32:58,685 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:32:58,779 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:32:58,811 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:32:58,811 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:32:58,830 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:32:58,904 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:32:58,929 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:32:58,959 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:33:00,023 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:33:00,040 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:33:00,196 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:33:00,196 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:33:00,217 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:33:00,321 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:33:00,416 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:33:00,479 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:33:00,852 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:33:01,152 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:33:01,177 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:33:01,463 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:33:01,682 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:33:02,056 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:33:02,213 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:33:02,308 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:33:02,510 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:33:02,774 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:33:03,038 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:33:20,184 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:33:20,687 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:33:20,687 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:33:20,813 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:33:20,837 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:33:20,969 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:33:20,995 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:33:21,392 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:33:21,423 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:33:22,220 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:33:22,245 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:33:22,926 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:33:22,927 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:33:22,973 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:33:23,036 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:33:23,036 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:33:23,054 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:33:24,349 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:33:24,599 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:33:24,615 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:33:24,929 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:33:26,114 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:33:26,138 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:33:26,165 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:33:26,208 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:33:27,068 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:33:27,069 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:33:27,090 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:33:27,272 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:33:27,397 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:33:27,458 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:33:27,505 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:33:27,521 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:33:27,521 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:33:27,537 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:33:27,706 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:33:27,706 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:33:27,897 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:33:27,924 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:33:27,954 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:33:27,954 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:33:27,985 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:33:27,985 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:33:28,068 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:33:28,504 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:33:29,222 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:33:29,222 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:38:26,510 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:38:27,294 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:38:27,636 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:38:27,775 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:38:28,011 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:38:28,136 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:38:29,124 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:38:29,172 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:38:29,532 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:38:29,547 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:38:29,569 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:38:31,048 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:38:31,071 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:38:35,933 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:38:35,956 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:38:35,986 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:38:35,986 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:38:36,012 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:38:36,012 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:38:36,032 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:38:36,118 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:38:36,118 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:38:36,323 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:38:36,361 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:38:36,362 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:38:36,362 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:38:36,385 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:38:36,447 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:38:36,468 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:38:36,469 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:38:36,496 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:38:36,528 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:38:36,804 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:38:37,101 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:38:37,193 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:38:37,193 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:38:37,271 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:38:38,344 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:38:38,346 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:38:39,267 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:38:39,303 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:38:42,322 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:38:43,092 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:38:43,201 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:38:44,938 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:38:44,960 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:39:30,736 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:39:32,634 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:39:32,634 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:39:32,657 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:39:32,835 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:39:32,882 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:39:32,904 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:39:33,071 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:39:34,300 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:39:36,465 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:39:36,480 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:39:36,480 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:39:36,498 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:39:36,518 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:39:36,542 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:39:36,564 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:39:36,564 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:39:36,564 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:39:36,684 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:39:36,685 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:39:36,685 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:39:36,700 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:39:36,700 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:39:36,723 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:39:36,723 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:39:37,118 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:39:37,147 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:39:37,147 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:39:37,169 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:39:37,169 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:39:37,200 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:39:37,200 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:39:37,242 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:39:37,242 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:39:37,351 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:39:37,380 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:39:37,411 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:39:37,923 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:39:37,969 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:39:38,001 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:39:39,045 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:39:39,107 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:39:39,293 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:39:39,747 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:39:39,790 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:39:39,821 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:39:40,086 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:39:40,102 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:39:40,122 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:39:40,123 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:39:40,317 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:39:40,318 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:39:40,537 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:39:40,558 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:39:40,650 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:39:40,722 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:39:40,756 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:39:40,757 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:39:41,282 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:39:41,282 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:39:41,592 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:39:41,592 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:41:05,260 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:41:05,696 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:41:05,719 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:41:05,751 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:41:06,412 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:41:06,662 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:41:06,663 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:41:06,663 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:41:06,699 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:41:06,732 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:41:06,802 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:41:06,823 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:41:06,879 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:41:06,919 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:41:13,282 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:41:14,263 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:41:14,279 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:41:15,805 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:41:16,777 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:41:17,012 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:41:17,500 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:41:17,521 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:41:17,551 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:41:18,370 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:41:18,618 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:41:18,758 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:41:18,899 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:41:18,990 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:41:19,084 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:41:19,178 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:41:19,288 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:41:19,430 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:41:19,552 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:41:20,005 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:41:20,145 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:41:47,442 : INFO : SwitchController : <<<<<<< 's_start_button' active >>>>>>>
+2025-12-11 11:41:48,314 : INFO : SwitchController : <<<<<<< 's_start_button' inactive >>>>>>>
+2025-12-11 11:41:54,745 : INFO : SwitchController : <<<<<<< 's_start_button' active >>>>>>>
+2025-12-11 11:41:54,784 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_start_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:41:54,784 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_start_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:41:54,949 : INFO : SwitchController : <<<<<<< 's_start_button' inactive >>>>>>>
+2025-12-11 11:41:54,971 : INFO : SwitchController : <<<<<<< 's_start_button' active >>>>>>>
+2025-12-11 11:41:55,042 : INFO : SwitchController : <<<<<<< 's_start_button' inactive >>>>>>>
+2025-12-11 11:41:55,043 : INFO : SwitchController : <<<<<<< 's_start_button' active >>>>>>>
+2025-12-11 11:41:55,074 : INFO : SwitchController : <<<<<<< 's_start_button' inactive >>>>>>>
+2025-12-11 11:41:55,118 : INFO : SwitchController : <<<<<<< 's_start_button' active >>>>>>>
+2025-12-11 11:41:57,117 : INFO : SwitchController : <<<<<<< 's_start_button' inactive >>>>>>>
+2025-12-11 11:41:57,365 : INFO : SwitchController : <<<<<<< 's_start_button' active >>>>>>>
+2025-12-11 11:41:57,802 : INFO : SwitchController : <<<<<<< 's_start_button' inactive >>>>>>>
+2025-12-11 11:42:42,688 : INFO : SwitchController : <<<<<<< 's_start_button' active >>>>>>>
+2025-12-11 11:42:42,889 : INFO : SwitchController : <<<<<<< 's_start_button' inactive >>>>>>>
+2025-12-11 11:42:43,045 : INFO : SwitchController : <<<<<<< 's_start_button' active >>>>>>>
+2025-12-11 11:42:43,249 : INFO : SwitchController : <<<<<<< 's_start_button' inactive >>>>>>>
+2025-12-11 11:42:43,406 : INFO : SwitchController : <<<<<<< 's_start_button' active >>>>>>>
+2025-12-11 11:42:43,607 : INFO : SwitchController : <<<<<<< 's_start_button' inactive >>>>>>>
+2025-12-11 11:42:44,182 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:42:44,244 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:42:44,244 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:42:44,244 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:42:44,369 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:42:44,370 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:42:44,570 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:42:44,570 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:42:44,714 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:42:44,735 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:42:44,735 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:42:44,762 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:42:44,792 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:42:44,792 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:42:45,700 : INFO : SwitchController : <<<<<<< 's_start_button' active >>>>>>>
+2025-12-11 11:42:45,917 : INFO : SwitchController : <<<<<<< 's_start_button' inactive >>>>>>>
+2025-12-11 11:42:46,042 : INFO : SwitchController : <<<<<<< 's_start_button' active >>>>>>>
+2025-12-11 11:42:46,244 : INFO : SwitchController : <<<<<<< 's_start_button' inactive >>>>>>>
+2025-12-11 11:43:06,261 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:43:06,434 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:43:06,470 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:43:06,661 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:43:06,807 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:43:06,849 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:43:07,088 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:43:07,088 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:43:07,150 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:43:07,198 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:43:07,339 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:43:07,339 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:43:07,359 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:43:07,359 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:43:07,695 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:43:07,739 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:43:07,928 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:43:07,944 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:43:07,944 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:43:10,328 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:43:10,328 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:43:10,719 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:43:10,719 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:43:11,080 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:43:11,456 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:43:11,457 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:43:11,475 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:43:11,475 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:43:11,503 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:43:11,582 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:43:11,598 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:43:11,598 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:43:11,676 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:43:12,346 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:43:12,688 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:43:13,545 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:43:13,890 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:43:13,936 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:43:13,936 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:43:14,234 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:43:14,251 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:43:14,625 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:43:14,626 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:43:15,267 : INFO : SwitchController : <<<<<<< 's_start_button' active >>>>>>>
+2025-12-11 11:43:15,546 : INFO : SwitchController : <<<<<<< 's_start_button' inactive >>>>>>>
+2025-12-11 11:43:15,810 : INFO : SwitchController : <<<<<<< 's_start_button' active >>>>>>>
+2025-12-11 11:43:16,046 : INFO : SwitchController : <<<<<<< 's_start_button' inactive >>>>>>>
+2025-12-11 11:43:16,359 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:43:16,564 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:43:16,585 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:43:16,615 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:43:16,615 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:43:16,877 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:43:16,894 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:43:17,190 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:43:17,207 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:43:17,579 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:43:17,579 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:43:17,613 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:43:17,830 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:43:17,830 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:43:17,873 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:43:18,143 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:43:18,531 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:43:18,561 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:43:18,561 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:43:19,325 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:43:19,400 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:43:19,776 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:43:19,777 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:43:19,794 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:43:19,853 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:43:19,853 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:43:19,915 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:43:19,937 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:43:20,260 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:43:20,261 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:43:20,278 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:43:21,255 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:43:21,396 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:43:21,412 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:43:21,570 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:43:21,709 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:43:21,750 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:43:22,439 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:43:22,455 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:43:22,921 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:43:22,938 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:43:23,016 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:43:23,047 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:43:23,047 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:43:23,047 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:43:23,420 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:43:24,485 : INFO : SwitchController : <<<<<<< 's_start_button' active >>>>>>>
+2025-12-11 11:43:25,373 : INFO : SwitchController : <<<<<<< 's_start_button' inactive >>>>>>>
+2025-12-11 11:44:39,956 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:44:40,580 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:44:40,597 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:44:40,629 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:44:42,017 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:44:42,956 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:44:42,957 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:44:43,189 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:44:43,251 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:44:44,392 : INFO : SwitchController : <<<<<<< 's_start_button' active >>>>>>>
+2025-12-11 11:44:46,925 : INFO : SwitchController : <<<<<<< 's_start_button' inactive >>>>>>>
+2025-12-11 11:44:47,344 : INFO : SwitchController : <<<<<<< 's_start_button' active >>>>>>>
+2025-12-11 11:44:47,688 : INFO : SwitchController : <<<<<<< 's_start_button' inactive >>>>>>>
+2025-12-11 11:44:48,110 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:44:48,153 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:44:48,153 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:44:48,153 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:44:48,594 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:44:48,640 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:44:48,640 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:44:48,661 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:44:48,796 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:44:48,796 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:44:48,817 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:44:48,861 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:44:49,033 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:44:49,079 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:44:49,079 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:44:49,297 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:44:49,341 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:44:49,891 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:44:49,907 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:44:50,264 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:44:50,299 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:44:50,404 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:44:50,764 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:44:50,787 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:44:50,787 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:44:51,001 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:44:51,022 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:44:51,124 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:44:51,186 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:44:51,561 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:44:51,609 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:44:51,609 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:44:52,739 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:44:53,575 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:44:53,614 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:44:53,917 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:44:54,183 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:44:54,543 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:44:54,684 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:44:54,726 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:44:55,340 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:44:55,790 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:44:55,812 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:44:56,148 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:44:57,668 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:44:57,668 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:44:57,972 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:44:58,205 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:44:59,926 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:44:59,959 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:44:59,960 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:44:59,960 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:00,161 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:00,161 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:00,183 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:00,503 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:00,504 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:00,544 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:00,612 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:00,736 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:00,736 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:00,968 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:00,970 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:01,061 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:01,390 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:03,793 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:04,526 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:04,684 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:04,889 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:05,044 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:05,075 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:06,730 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:06,752 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:07,259 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:07,820 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:08,102 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:08,103 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:08,971 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:08,988 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:09,096 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:09,206 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:09,300 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:09,896 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:09,896 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:10,115 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:10,166 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:10,192 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:10,942 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:10,982 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:10,982 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:10,982 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:12,235 : INFO : SwitchController : <<<<<<< 's_start_button' active >>>>>>>
+2025-12-11 11:45:12,844 : INFO : SwitchController : <<<<<<< 's_start_button' inactive >>>>>>>
+2025-12-11 11:45:13,171 : INFO : SwitchController : <<<<<<< 's_start_button' active >>>>>>>
+2025-12-11 11:45:13,437 : INFO : SwitchController : <<<<<<< 's_start_button' inactive >>>>>>>
+2025-12-11 11:45:15,341 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:15,358 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:15,390 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:16,932 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:23,748 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:24,139 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:24,179 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:24,223 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:24,265 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:24,324 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:24,361 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:24,450 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:25,140 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:25,156 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:25,356 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:25,795 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:26,077 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:27,461 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:27,497 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:27,498 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:27,682 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:27,699 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:28,540 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:28,632 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:38,987 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:39,002 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:39,049 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:39,084 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:39,096 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:39,117 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:39,117 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:39,189 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:39,251 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:39,814 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:39,836 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:39,836 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:40,267 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:40,282 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:40,643 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:40,643 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:40,939 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:40,964 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:40,964 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:41,633 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:41,835 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:41,857 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:41,857 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:41,886 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:42,304 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:42,304 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:42,323 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:42,518 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:42,519 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:42,519 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:43,031 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:43,063 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:43,141 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:43,164 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:43,515 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:43,550 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:43,592 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:44,547 : INFO : SwitchController : <<<<<<< 's_start_button' active >>>>>>>
+2025-12-11 11:45:45,124 : INFO : SwitchController : <<<<<<< 's_start_button' inactive >>>>>>>
+2025-12-11 11:45:45,606 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:45,640 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:45,855 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:45,880 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:45,907 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:46,291 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:46,291 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:46,308 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:46,555 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:46,555 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:46,575 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:46,575 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:46,605 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:50,059 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:50,081 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:50,170 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:50,264 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:50,297 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:50,297 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:50,298 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:50,298 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:50,356 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:50,373 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:50,435 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:50,435 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:50,497 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:50,513 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:50,559 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:50,559 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:50,606 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:50,606 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:50,683 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:50,731 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:50,794 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:50,794 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:50,813 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:50,813 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:50,887 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:50,934 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:50,995 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:51,034 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:51,034 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:51,104 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:51,151 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:51,214 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:51,257 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:51,278 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:51,340 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:51,341 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:51,387 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:51,465 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:51,490 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:51,575 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:51,598 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:51,693 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:51,746 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:51,794 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:51,841 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:51,919 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:51,967 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:52,028 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:52,091 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:52,154 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:52,180 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:52,248 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 11:45:52,295 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 11:45:54,527 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:54,714 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:54,736 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:54,737 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:54,764 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:54,871 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:54,933 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:54,956 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:54,981 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:55,025 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:55,089 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:55,149 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:55,186 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:55,186 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:55,186 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:55,257 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:55,291 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:55,291 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:55,319 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:55,382 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:55,429 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:55,491 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:55,539 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:55,601 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:55,622 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:55,657 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:55,657 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:55,668 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:55,724 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:55,773 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:55,835 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:55,881 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:55,942 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:55,967 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:55,997 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:56,068 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:56,094 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:56,146 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:56,162 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:56,223 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:56,285 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:56,349 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:56,410 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:56,458 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:56,458 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:56,520 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:56,582 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:56,628 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:45:56,656 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:56,656 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:45:56,706 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:45:56,706 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:46:00,160 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:46:00,190 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:46:00,190 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:46:00,212 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:46:00,254 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 11:46:00,440 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 11:46:00,461 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 11:47:40,801 : INFO : Machine : Shutting down...
+2025-12-11 11:47:40,801 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2025-12-11 11:47:40,813 : INFO : root : MPF run loop ended.

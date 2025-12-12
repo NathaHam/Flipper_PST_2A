@@ -1,0 +1,71 @@
+2025-12-07 23:02:21,577 : INFO : root : Loading config.
+2025-12-07 23:02:21,580 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2025-12-07 23:02:21,581 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\a542b66b3aecb62a18a392ec81734008.mpf_cache
+2025-12-07 23:02:21,656 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\b38937bd839c5d45c1d27b2403dbc72c.mpf_cache
+2025-12-07 23:02:21,657 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\dfc5c8b052a34885de227a1552813654.mpf_cache
+2025-12-07 23:02:21,658 : INFO : Machine : Mission Pinball Framework Core Engine v0.57.2
+2025-12-07 23:02:21,658 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': True, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2025-12-07-23-02-21-mpf-Natha_Ham.log', 'pause': False, 'production': False, 'text_ui': False, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': None, 'syslog_address': None, 'mc_file_name': None, 'no_sound': False}
+2025-12-07 23:02:21,658 : INFO : Machine : MPF path: c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf
+2025-12-07 23:02:21,658 : INFO : Machine : Machine path: C:\Users\natha\Desktop\MPF\disco
+2025-12-07 23:02:21,658 : INFO : Machine : Platform: win32
+2025-12-07 23:02:21,658 : INFO : Machine : Python executable location: c:\users\natha\desktop\mpf\mpfenv\scripts\python.exe
+2025-12-07 23:02:21,658 : INFO : Machine : Python version: 3.9.1 (64-bit)
+2025-12-07 23:02:21,659 : INFO : Machine : Initializing MPF...
+2025-12-07 23:02:21,726 : INFO : P-Roc : Connecting to P-ROC
+2025-12-07 23:02:21,729 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2025-12-07 23:02:21,729 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2025-12-07 23:02:22,740 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2025-12-07 23:02:22,740 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2025-12-07 23:02:23,742 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2025-12-07 23:02:23,742 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2025-12-07 23:02:24,756 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2025-12-07 23:02:24,756 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2025-12-07 23:02:25,771 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2025-12-07 23:02:25,771 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2025-12-07 23:02:26,789 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2025-12-07 23:02:26,789 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2025-12-07 23:02:27,804 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2025-12-07 23:02:27,805 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2025-12-07 23:02:28,819 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2025-12-07 23:02:28,820 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2025-12-07 23:02:29,822 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2025-12-07 23:02:29,822 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2025-12-07 23:02:30,825 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2025-12-07 23:02:30,827 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2025-12-07 23:02:31,831 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2025-12-07 23:02:31,831 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2025-12-07 23:02:32,838 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2025-12-07 23:02:32,839 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2025-12-07 23:02:33,846 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2025-12-07 23:02:33,846 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2025-12-07 23:02:34,848 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2025-12-07 23:02:34,849 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2025-12-07 23:02:35,853 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2025-12-07 23:02:35,853 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2025-12-07 23:02:36,857 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2025-12-07 23:02:36,858 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2025-12-07 23:02:37,859 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2025-12-07 23:02:37,860 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2025-12-07 23:02:38,875 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2025-12-07 23:02:38,875 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2025-12-07 23:02:39,879 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2025-12-07 23:02:39,879 : INFO : P-Roc : Will retry creating PinPROC in 1s.

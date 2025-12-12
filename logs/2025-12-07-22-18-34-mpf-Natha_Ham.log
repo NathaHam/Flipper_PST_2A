@@ -1,0 +1,148 @@
+2025-12-07 22:18:34,329 : INFO : root : Loading config.
+2025-12-07 22:18:34,329 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2025-12-07 22:18:34,343 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\a542b66b3aecb62a18a392ec81734008.mpf_cache
+2025-12-07 22:18:34,429 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\b38937bd839c5d45c1d27b2403dbc72c.mpf_cache
+2025-12-07 22:18:34,429 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\dfc5c8b052a34885de227a1552813654.mpf_cache
+2025-12-07 22:18:34,437 : INFO : Machine : Mission Pinball Framework Core Engine v0.57.2
+2025-12-07 22:18:34,437 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': False, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2025-12-07-22-18-34-mpf-Natha_Ham.log', 'pause': False, 'production': False, 'text_ui': True, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': 'virtual', 'syslog_address': None, 'mc_file_name': None, 'no_sound': False}
+2025-12-07 22:18:34,437 : INFO : Machine : MPF path: c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf
+2025-12-07 22:18:34,437 : INFO : Machine : Machine path: C:\Users\natha\Desktop\MPF\disco
+2025-12-07 22:18:34,437 : INFO : Machine : Platform: win32
+2025-12-07 22:18:34,437 : INFO : Machine : Python executable location: c:\users\natha\desktop\mpf\mpfenv\scripts\python.exe
+2025-12-07 22:18:34,437 : INFO : Machine : Python version: 3.9.1 (64-bit)
+2025-12-07 22:18:34,437 : INFO : Machine : Initializing MPF...
+2025-12-07 22:18:34,768 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,800 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,800 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.57.2', 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,800 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.57.2, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,800 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.9.1', 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,800 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-10-10.0.26100-SP0', 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,800 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,800 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '10', 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,800 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26100', 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,800 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,800 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2025-12-07 22:18:34,800 : INFO : EventManager : Event: ======'init_phase_2'====== Args={}
+2025-12-07 22:18:34,800 : INFO : EventManager : Event: ======'init_phase_3'====== Args={}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'init_phase_4'====== Args={}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_outlane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_34'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_outlane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_29'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_37'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_2'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_flipper'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_61'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_40'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_27'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_slingshot'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_41'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_28'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_coin_4'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_start_button'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_35'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_52'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_3'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_38'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_54'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_service_button_exit'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_55'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_51'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_45'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_43'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_33'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_shooter_lane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_36'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_42'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_30'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_44'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_tilt'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_eject'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_57'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_63'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_31'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_58'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_coin_door'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_56'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_inlane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_slam_tilt'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_coin_1'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_59'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_39'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_49'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_flipper'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_service_button_enter'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_47'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_4'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_46'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_64'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_service_button_down'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_50'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_60'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_32'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_48'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_62'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_inlane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_slingshot'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_coin_2'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_coin_3'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_1'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_unused_53'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_service_button_up'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_events_game_started'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_events_game_ended'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'machine_var_audits_player_score'====== Args={'value': {'top': [], 'average': 0, 'total': 0}, 'prev_value': None, 'change': True}
+2025-12-07 22:18:34,816 : INFO : EventManager : Event: ======'init_phase_5'====== Args={}
+2025-12-07 22:18:34,896 : INFO : EventManager : Event: ======'init_done'====== Args={}
+2025-12-07 22:18:34,896 : INFO : EventManager : Event: ======'machine_reset_phase_1'====== Args={}
+2025-12-07 22:18:34,896 : INFO : EventManager : Event: ======'machine_reset_phase_2'====== Args={}
+2025-12-07 22:18:34,896 : INFO : EventManager : Event: ======'machine_reset_phase_3'====== Args={}
+2025-12-07 22:18:34,896 : ERROR : asyncio : Exception in callback EventManager._queue_task_done(<Task finishe...ver.A2-B0-3')>)
+handle: <Handle EventManager._queue_task_done(<Task finishe...ver.A2-B0-3')>)>
+Traceback (most recent call last):
+  File "C:\Users\natha\AppData\Local\Programs\Python\Python39\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf\core\events.py", line 795, in _queue_task_done
+    future.result()
+  File "c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf\core\events.py", line 708, in _run_handlers_sequential
+    handler.callback(queue=queue, **merged_kwargs)
+  File "c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf\devices\flipper.py", line 58, in event_enable
+    self.enable()
+  File "c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf\devices\flipper.py", line 120, in enable
+    self._enable_hold_coil_rule()
+  File "c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf\devices\flipper.py", line 215, in _enable_hold_coil_rule
+    rule = self.machine.platform_controller.set_pulse_on_hit_and_enable_and_release_rule(
+  File "c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf\core\platform_controller.py", line 321, in set_pulse_on_hit_and_enable_and_release_rule
+    platform.set_pulse_on_hit_and_enable_and_release_rule(enable_settings, driver_settings)
+  File "c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf\platforms\virtual.py", line 213, in set_pulse_on_hit_and_enable_and_release_rule
+    self._assert_rule_does_not_exist(enable_switch.hw_switch, coil.hw_driver)
+  File "c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf\platforms\virtual.py", line 208, in _assert_rule_does_not_exist
+    raise AssertionError("Overwrote a rule without clearing it first {} <-> {}".format(
+AssertionError: Overwrote a rule without clearing it first VirtualSwitch.A0-B0-1 <-> VirtualDriver.A2-B0-3
+2025-12-07 22:18:34,930 : INFO : Machine : Starting the main run loop.
+2025-12-07 22:18:34,944 : INFO : Machine : Shutting down...
+2025-12-07 22:18:34,944 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2025-12-07 22:18:35,955 : ERROR : Machine : Runtime Exception
+Traceback (most recent call last):
+  File "c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf\core\machine.py", line 793, in _run_loop
+    raise self._exception['exception']
+  File "C:\Users\natha\AppData\Local\Programs\Python\Python39\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf\core\events.py", line 795, in _queue_task_done
+    future.result()
+  File "c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf\core\events.py", line 708, in _run_handlers_sequential
+    handler.callback(queue=queue, **merged_kwargs)
+  File "c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf\devices\flipper.py", line 58, in event_enable
+    self.enable()
+  File "c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf\devices\flipper.py", line 120, in enable
+    self._enable_hold_coil_rule()
+  File "c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf\devices\flipper.py", line 215, in _enable_hold_coil_rule
+    rule = self.machine.platform_controller.set_pulse_on_hit_and_enable_and_release_rule(
+  File "c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf\core\platform_controller.py", line 321, in set_pulse_on_hit_and_enable_and_release_rule
+    platform.set_pulse_on_hit_and_enable_and_release_rule(enable_settings, driver_settings)
+  File "c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf\platforms\virtual.py", line 213, in set_pulse_on_hit_and_enable_and_release_rule
+    self._assert_rule_does_not_exist(enable_switch.hw_switch, coil.hw_driver)
+  File "c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf\platforms\virtual.py", line 208, in _assert_rule_does_not_exist
+    raise AssertionError("Overwrote a rule without clearing it first {} <-> {}".format(
+AssertionError: Overwrote a rule without clearing it first VirtualSwitch.A0-B0-1 <-> VirtualDriver.A2-B0-3
+2025-12-07 22:20:09,282 : INFO : root : MPF run loop ended.

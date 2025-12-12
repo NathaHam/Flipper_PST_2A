@@ -1,0 +1,162 @@
+2025-12-11 17:09:15,870 : INFO : root : Loading config.
+2025-12-11 17:09:15,872 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2025-12-11 17:09:15,873 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\a542b66b3aecb62a18a392ec81734008.mpf_cache
+2025-12-11 17:09:15,979 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\b38937bd839c5d45c1d27b2403dbc72c.mpf_cache
+2025-12-11 17:09:15,979 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\dfc5c8b052a34885de227a1552813654.mpf_cache
+2025-12-11 17:09:15,979 : INFO : Machine : Mission Pinball Framework Core Engine v0.57.2
+2025-12-11 17:09:15,979 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': True, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2025-12-11-17-09-15-mpf-Natha_Ham.log', 'pause': False, 'production': False, 'text_ui': True, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': None, 'syslog_address': None, 'mc_file_name': None, 'no_sound': False}
+2025-12-11 17:09:15,980 : INFO : Machine : MPF path: c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf
+2025-12-11 17:09:15,980 : INFO : Machine : Machine path: C:\Users\natha\Desktop\MPF\disco
+2025-12-11 17:09:15,980 : INFO : Machine : Platform: win32
+2025-12-11 17:09:15,980 : INFO : Machine : Python executable location: c:\users\natha\desktop\mpf\mpfenv\scripts\python.exe
+2025-12-11 17:09:15,980 : INFO : Machine : Python version: 3.9.1 (64-bit)
+2025-12-11 17:09:15,983 : INFO : Machine : Initializing MPF...
+2025-12-11 17:09:16,475 : INFO : P-Roc : Connecting to P-ROC
+2025-12-11 17:09:16,842 : INFO : P-Roc : Successfully connected to P-ROC/P3-ROC. Firmware Version: 2. Firmware Revision: 18. Hardware Board ID: 3
+2025-12-11 17:09:16,877 : INFO : EventManager : Event: ======'machine_var_p_roc_version'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-12-11 17:09:16,879 : INFO : EventManager : Event: ======'machine_var_p_roc_revision'====== Args={'value': 18, 'prev_value': None, 'change': True}
+2025-12-11 17:09:16,879 : INFO : EventManager : Event: ======'machine_var_p_roc_hardware_version'====== Args={'value': 3, 'prev_value': None, 'change': True}
+2025-12-11 17:09:16,879 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2025-12-11 17:09:16,945 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2025-12-11 17:09:16,945 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.57.2', 'prev_value': None, 'change': True}
+2025-12-11 17:09:16,945 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.57.2, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2025-12-11 17:09:16,945 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.9.1', 'prev_value': None, 'change': True}
+2025-12-11 17:09:16,945 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-10-10.0.26100-SP0', 'prev_value': None, 'change': True}
+2025-12-11 17:09:16,946 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2025-12-11 17:09:16,946 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '10', 'prev_value': None, 'change': True}
+2025-12-11 17:09:16,946 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26100', 'prev_value': None, 'change': True}
+2025-12-11 17:09:16,946 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2025-12-11 17:09:16,946 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2025-12-11 17:09:16,968 : INFO : EventManager : Event: ======'init_phase_2'====== Args={}
+2025-12-11 17:09:17,002 : INFO : EventManager : Event: ======'bcp_connection_attempt'====== Args={'name': 'local_display', 'host': 'localhost', 'port': 5050}
+2025-12-11 17:09:17,003 : INFO : BCPClientSocket : Connecting BCP to 'local_display' at localhost:5050...
+2025-12-11 17:09:19,075 : INFO : BCPClientSocket : Connected BCP to 'local_display' localhost:5050
+2025-12-11 17:09:19,076 : INFO : EventManager : Event: ======'bcp_clients_connected'====== Args={}
+2025-12-11 17:09:19,094 : INFO : EventManager : Event: ======'init_phase_3'====== Args={}
+2025-12-11 17:09:19,426 : INFO : EventManager : Event: ======'init_phase_4'====== Args={}
+2025-12-11 17:09:19,427 : INFO : EventManager : Event: ======'machine_var_mc_version'====== Args={'value': 'MPF-MC v0.57.1', 'prev_value': None, 'change': True}
+2025-12-11 17:09:19,427 : INFO : EventManager : Event: ======'machine_var_mc_extended_version'====== Args={'value': 'MPF-MC v0.57.1 (config_version=6, BCP v1.1,                      Requires MPF API compatibility v0.57.0 or newer)', 'prev_value': None, 'change': True}
+2025-12-11 17:09:19,486 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_shooter_lane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 17:09:19,486 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_eject'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 17:09:19,486 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_4'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 17:09:19,486 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_button'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 17:09:19,486 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_button'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 17:09:19,486 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_5'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 17:09:19,487 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_1'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 17:09:19,487 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_3'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 17:09:19,487 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_start_button'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 17:09:19,487 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_6'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 17:09:19,487 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_2'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 17:09:19,487 : INFO : EventManager : Event: ======'machine_var_audits_events_game_started'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 17:09:19,487 : INFO : EventManager : Event: ======'machine_var_audits_events_game_ended'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 17:09:19,487 : INFO : EventManager : Event: ======'machine_var_audits_player_score'====== Args={'value': {'top': [], 'average': 0, 'total': 0}, 'prev_value': None, 'change': True}
+2025-12-11 17:09:19,488 : INFO : EventManager : Event: ======'init_phase_5'====== Args={}
+2025-12-11 17:09:19,515 : INFO : EventManager : Event: ======'init_done'====== Args={}
+2025-12-11 17:09:19,516 : INFO : EventManager : Event: ======'machine_reset_phase_1'====== Args={}
+2025-12-11 17:09:19,519 : INFO : EventManager : Event: ======'slide_welcome_slide_removed'====== Args={'_from_bcp': True}
+2025-12-11 17:09:19,522 : INFO : EventManager : Event: ======'slide_welcome_slide_created'====== Args={'_from_bcp': True}
+2025-12-11 17:09:19,523 : INFO : EventManager : Event: ======'machine_reset_phase_2'====== Args={}
+2025-12-11 17:09:19,523 : INFO : EventManager : Event: ======'machine_reset_phase_3'====== Args={}
+2025-12-11 17:09:19,524 : INFO : EventManager : Event: ======'slide_welcome_slide_active'====== Args={'_from_bcp': True}
+2025-12-11 17:09:19,524 : INFO : EventManager : Event: ======'reset_complete'====== Args={}
+2025-12-11 17:09:19,524 : INFO : EventManager : Event: ======'mode_attract_will_start'====== Args={}
+2025-12-11 17:09:19,524 : INFO : EventManager : Event: ======'mode_attract_starting'====== Args={}
+2025-12-11 17:09:19,539 : INFO : Mode.attract : Started. Priority: 10
+2025-12-11 17:09:19,539 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2025-12-11 17:09:19,539 : INFO : EventManager : Event: ======'mode_attract_started'====== Args={}
+2025-12-11 17:09:19,539 : INFO : EventManager : Event: ======'collecting_balls_complete'====== Args={}
+2025-12-11 17:09:19,592 : INFO : EventManager : Event: ======'slide_attract_started_created'====== Args={'_from_bcp': True}
+2025-12-11 17:09:19,592 : INFO : EventManager : Event: ======'slide_attract_started_active'====== Args={'_from_bcp': True}
+2025-12-11 17:09:19,592 : INFO : Machine : Starting the main run loop.
+2025-12-11 17:09:20,355 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 17:09:20,416 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 17:09:20,873 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 17:09:20,999 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 17:09:21,654 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 17:09:21,762 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 17:09:21,762 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 17:09:21,903 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 17:09:21,947 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 17:09:22,043 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 17:09:22,106 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 17:09:22,275 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 17:09:22,695 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 17:09:22,819 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 17:09:25,225 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 17:09:25,318 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 17:09:25,691 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 17:09:25,716 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 17:09:25,769 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 17:09:27,955 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 17:09:28,096 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 17:09:32,535 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 17:09:32,660 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 17:09:36,402 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 17:09:36,543 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 17:09:42,168 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 17:09:42,339 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 17:09:44,581 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 17:09:44,581 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 17:09:44,605 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 17:09:44,628 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 17:09:44,675 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 17:09:44,786 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 17:09:44,810 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 17:09:44,838 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 17:09:44,912 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 17:09:47,202 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 17:09:47,345 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 17:09:47,345 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 17:09:47,467 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 17:09:47,624 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 17:09:47,780 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 17:09:47,888 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 17:09:51,029 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 17:09:51,186 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 17:09:51,310 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 17:09:51,467 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 17:09:51,639 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 17:09:51,796 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 17:09:51,936 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 17:09:52,108 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 17:09:52,248 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 17:09:52,418 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 17:09:52,573 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 17:09:52,730 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 17:09:52,902 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 17:09:53,057 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 17:09:53,213 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 17:09:53,384 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 17:09:53,525 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 17:09:53,710 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 17:09:53,835 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 17:09:53,851 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 17:09:54,037 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 17:09:54,223 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 17:09:54,395 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 17:09:54,507 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 17:09:54,710 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 17:09:54,834 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 17:09:54,974 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 17:09:57,885 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 17:09:57,963 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 17:09:58,058 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 17:09:58,213 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 17:09:58,241 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 17:09:58,321 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 17:09:58,401 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 17:09:58,539 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 17:09:58,539 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 17:09:58,569 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 17:09:58,570 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 17:09:58,570 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 17:09:58,650 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 17:09:58,713 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 17:09:58,838 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 17:09:58,901 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 17:09:58,995 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 17:09:59,079 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 17:09:59,166 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 17:10:26,076 : INFO : Machine : Shutting down...
+2025-12-11 17:10:26,076 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2025-12-11 17:10:26,080 : INFO : root : MPF run loop ended.

@@ -1,0 +1,473 @@
+2025-12-11 16:07:03,073 : INFO : root : Loading config.
+2025-12-11 16:07:03,077 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2025-12-11 16:07:03,077 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\a542b66b3aecb62a18a392ec81734008.mpf_cache
+2025-12-11 16:07:03,148 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\b38937bd839c5d45c1d27b2403dbc72c.mpf_cache
+2025-12-11 16:07:03,148 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\dfc5c8b052a34885de227a1552813654.mpf_cache
+2025-12-11 16:07:03,149 : INFO : Machine : Mission Pinball Framework Core Engine v0.57.2
+2025-12-11 16:07:03,149 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': True, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2025-12-11-16-07-03-mpf-Natha_Ham.log', 'pause': False, 'production': False, 'text_ui': True, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': None, 'syslog_address': None, 'mc_file_name': None, 'no_sound': False}
+2025-12-11 16:07:03,149 : INFO : Machine : MPF path: c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf
+2025-12-11 16:07:03,149 : INFO : Machine : Machine path: C:\Users\natha\Desktop\MPF\disco
+2025-12-11 16:07:03,149 : INFO : Machine : Platform: win32
+2025-12-11 16:07:03,149 : INFO : Machine : Python executable location: c:\users\natha\desktop\mpf\mpfenv\scripts\python.exe
+2025-12-11 16:07:03,149 : INFO : Machine : Python version: 3.9.1 (64-bit)
+2025-12-11 16:07:03,150 : INFO : Machine : Initializing MPF...
+2025-12-11 16:07:03,474 : INFO : P-Roc : Connecting to P-ROC
+2025-12-11 16:07:03,838 : INFO : P-Roc : Successfully connected to P-ROC/P3-ROC. Firmware Version: 2. Firmware Revision: 18. Hardware Board ID: 3
+2025-12-11 16:07:03,857 : INFO : EventManager : Event: ======'machine_var_p_roc_version'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2025-12-11 16:07:03,857 : INFO : EventManager : Event: ======'machine_var_p_roc_revision'====== Args={'value': 18, 'prev_value': None, 'change': True}
+2025-12-11 16:07:03,857 : INFO : EventManager : Event: ======'machine_var_p_roc_hardware_version'====== Args={'value': 3, 'prev_value': None, 'change': True}
+2025-12-11 16:07:03,857 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2025-12-11 16:07:03,954 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2025-12-11 16:07:03,954 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.57.2', 'prev_value': None, 'change': True}
+2025-12-11 16:07:03,954 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.57.2, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2025-12-11 16:07:03,954 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.9.1', 'prev_value': None, 'change': True}
+2025-12-11 16:07:03,954 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-10-10.0.26100-SP0', 'prev_value': None, 'change': True}
+2025-12-11 16:07:03,955 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2025-12-11 16:07:03,955 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '10', 'prev_value': None, 'change': True}
+2025-12-11 16:07:03,955 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26100', 'prev_value': None, 'change': True}
+2025-12-11 16:07:03,955 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2025-12-11 16:07:03,955 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2025-12-11 16:07:03,982 : INFO : EventManager : Event: ======'init_phase_2'====== Args={}
+2025-12-11 16:07:04,012 : INFO : EventManager : Event: ======'bcp_connection_attempt'====== Args={'name': 'local_display', 'host': 'localhost', 'port': 5050}
+2025-12-11 16:07:04,015 : INFO : BCPClientSocket : Connecting BCP to 'local_display' at localhost:5050...
+2025-12-11 16:07:06,089 : INFO : BCPClientSocket : Connected BCP to 'local_display' localhost:5050
+2025-12-11 16:07:06,090 : INFO : EventManager : Event: ======'bcp_clients_connected'====== Args={}
+2025-12-11 16:07:06,111 : INFO : EventManager : Event: ======'init_phase_3'====== Args={}
+2025-12-11 16:07:06,344 : INFO : EventManager : Event: ======'init_phase_4'====== Args={}
+2025-12-11 16:07:06,345 : INFO : EventManager : Event: ======'machine_var_mc_version'====== Args={'value': 'MPF-MC v0.57.1', 'prev_value': None, 'change': True}
+2025-12-11 16:07:06,345 : INFO : EventManager : Event: ======'machine_var_mc_extended_version'====== Args={'value': 'MPF-MC v0.57.1 (config_version=6, BCP v1.1,                      Requires MPF API compatibility v0.57.0 or newer)', 'prev_value': None, 'change': True}
+2025-12-11 16:07:06,386 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_6'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 16:07:06,386 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_button'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 16:07:06,386 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_1'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 16:07:06,386 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_4'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 16:07:06,386 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_shooter_lane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 16:07:06,387 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_button'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 16:07:06,387 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_start_button'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 16:07:06,387 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_eject'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 16:07:06,387 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_5'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 16:07:06,387 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_3'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 16:07:06,387 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_2'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 16:07:06,387 : INFO : EventManager : Event: ======'machine_var_audits_events_game_started'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 16:07:06,388 : INFO : EventManager : Event: ======'machine_var_audits_events_game_ended'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-11 16:07:06,388 : INFO : EventManager : Event: ======'machine_var_audits_player_score'====== Args={'value': {'top': [], 'average': 0, 'total': 0}, 'prev_value': None, 'change': True}
+2025-12-11 16:07:06,388 : INFO : EventManager : Event: ======'init_phase_5'====== Args={}
+2025-12-11 16:07:06,403 : INFO : EventManager : Event: ======'init_done'====== Args={}
+2025-12-11 16:07:06,405 : INFO : EventManager : Event: ======'machine_reset_phase_1'====== Args={}
+2025-12-11 16:07:06,417 : INFO : EventManager : Event: ======'slide_welcome_slide_removed'====== Args={'_from_bcp': True}
+2025-12-11 16:07:06,418 : INFO : EventManager : Event: ======'slide_welcome_slide_created'====== Args={'_from_bcp': True}
+2025-12-11 16:07:06,420 : INFO : EventManager : Event: ======'slide_welcome_slide_active'====== Args={'_from_bcp': True}
+2025-12-11 16:07:06,420 : INFO : EventManager : Event: ======'machine_reset_phase_2'====== Args={}
+2025-12-11 16:07:06,420 : INFO : EventManager : Event: ======'machine_reset_phase_3'====== Args={}
+2025-12-11 16:07:06,422 : INFO : EventManager : Event: ======'reset_complete'====== Args={}
+2025-12-11 16:07:06,422 : INFO : EventManager : Event: ======'mode_attract_will_start'====== Args={}
+2025-12-11 16:07:06,422 : INFO : EventManager : Event: ======'mode_attract_starting'====== Args={}
+2025-12-11 16:07:06,422 : INFO : Mode.attract : Started. Priority: 10
+2025-12-11 16:07:06,422 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2025-12-11 16:07:06,423 : INFO : EventManager : Event: ======'mode_attract_started'====== Args={}
+2025-12-11 16:07:06,423 : INFO : EventManager : Event: ======'collecting_balls_complete'====== Args={}
+2025-12-11 16:07:06,488 : INFO : EventManager : Event: ======'slide_attract_started_created'====== Args={'_from_bcp': True}
+2025-12-11 16:07:06,489 : INFO : EventManager : Event: ======'slide_attract_started_active'====== Args={'_from_bcp': True}
+2025-12-11 16:07:06,489 : INFO : Machine : Starting the main run loop.
+2025-12-11 16:07:07,369 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:07:07,572 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:07:08,457 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:07:08,724 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:07:16,073 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:16,243 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:07:16,602 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:16,758 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 16:07:16,774 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:07:18,133 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:18,321 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:07:19,653 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:19,856 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:07:20,844 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:21,111 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:07:22,433 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:07:22,637 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:07:24,670 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:24,920 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:07:28,212 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:07:28,358 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:07:28,641 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:28,766 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:07:28,891 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:07:29,016 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:07:29,095 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:29,189 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:07:29,270 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:07:29,394 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:07:29,441 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:29,518 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:07:29,987 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:07:30,157 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:07:30,250 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:30,442 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:07:30,489 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:07:30,584 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:07:30,647 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:30,671 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 16:07:30,756 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:07:30,782 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:07:30,834 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:07:30,881 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:30,991 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:07:31,018 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:07:31,070 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:07:31,117 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:31,242 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:07:31,267 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:07:31,299 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:07:31,329 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:31,444 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:07:32,270 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:07:32,348 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:07:32,456 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:07:32,533 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:07:32,626 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:07:32,705 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:07:32,797 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:07:32,874 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:07:32,971 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:07:33,049 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:07:33,145 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:07:33,238 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:07:33,316 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:07:33,380 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:07:33,474 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:07:33,552 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:07:33,660 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:07:33,738 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:07:33,850 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:07:33,878 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:07:34,005 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:07:34,028 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:07:35,749 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:35,827 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:07:35,890 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:07:35,951 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:07:35,973 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 16:07:35,982 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:36,045 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:07:36,124 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:07:36,169 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:07:36,191 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:36,191 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 16:07:36,240 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:07:36,310 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:07:36,357 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:36,384 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:07:36,385 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 16:07:36,435 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:07:36,461 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 16:07:36,561 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:36,623 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:07:41,637 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:41,716 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 16:07:41,733 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:07:43,329 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:43,469 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:07:44,752 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:44,924 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:07:45,518 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:07:45,799 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:07:47,257 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:47,414 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:07:47,440 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:07:47,618 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:07:48,799 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:48,908 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:07:49,268 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:49,363 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:07:49,505 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:49,613 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:07:49,722 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:49,862 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:07:50,282 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:50,391 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:07:50,500 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:50,626 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:07:50,735 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:50,846 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:07:50,954 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:51,063 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:07:56,636 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:56,761 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:07:56,856 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:56,997 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:07:57,076 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:07:57,207 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:07:57,244 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:07:57,418 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:08:20,156 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:08:20,312 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:08:20,337 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:08:20,485 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:08:20,532 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:08:20,609 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:08:20,633 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:08:20,781 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:08:20,782 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:08:20,845 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:08:20,890 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:08:21,032 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:08:21,079 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:08:21,124 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:08:23,792 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:08:23,916 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:08:24,621 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:08:24,761 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:08:24,999 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:08:25,185 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:08:29,341 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:08:29,529 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:08:35,869 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:08:35,982 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:08:35,982 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:08:36,122 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:08:36,987 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:08:37,159 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:08:46,441 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:08:46,519 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:08:46,556 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:08:46,596 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:08:46,660 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:08:46,707 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:08:46,734 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:08:46,785 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:08:46,832 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:08:46,941 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:08:47,706 : INFO : SwitchController : <<<<<<< 's_start_button' active >>>>>>>
+2025-12-11 16:08:47,846 : INFO : SwitchController : <<<<<<< 's_start_button' inactive >>>>>>>
+2025-12-11 16:08:48,175 : INFO : SwitchController : <<<<<<< 's_start_button' active >>>>>>>
+2025-12-11 16:08:48,269 : INFO : SwitchController : <<<<<<< 's_start_button' inactive >>>>>>>
+2025-12-11 16:08:48,349 : INFO : SwitchController : <<<<<<< 's_start_button' active >>>>>>>
+2025-12-11 16:08:48,439 : INFO : SwitchController : <<<<<<< 's_start_button' inactive >>>>>>>
+2025-12-11 16:08:59,858 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:08:59,921 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:09:00,500 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:09:00,592 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:09:01,284 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:09:01,488 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:09:01,661 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:09:01,788 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:09:01,788 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:09:01,807 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:09:01,926 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:09:02,038 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:09:02,132 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:09:02,258 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:09:02,384 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:09:02,430 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:09:02,494 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:09:02,605 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:09:08,059 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:09:10,443 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:09:11,503 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:09:11,550 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:09:11,706 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:09:11,706 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:09:11,753 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:09:11,783 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:09:11,926 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:09:11,928 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:09:11,954 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:09:11,955 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:09:12,099 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:09:12,144 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:09:12,144 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:09:12,184 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:09:12,301 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:09:12,301 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:09:12,342 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:09:12,375 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:09:12,471 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:09:12,505 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:09:12,506 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:09:12,538 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:09:12,628 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:09:12,651 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:09:12,651 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:09:12,680 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:09:30,105 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:09:30,245 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:09:31,539 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:09:31,650 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:09:32,828 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:09:33,029 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:09:33,075 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:09:33,208 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:09:33,327 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:09:33,624 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:09:33,660 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:09:34,153 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:09:34,154 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:09:34,185 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:09:34,420 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:09:34,441 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 16:09:34,669 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 16:09:34,685 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:09:34,843 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:09:34,995 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:09:52,241 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:09:52,383 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:09:55,437 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:09:55,609 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:10:00,428 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:10:00,567 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:10:13,183 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:10:13,340 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:10:14,261 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:10:14,354 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:10:15,885 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:10:15,994 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:10:16,604 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:10:16,729 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:10:16,997 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:10:17,092 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:10:17,212 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:10:17,293 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:10:17,356 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:10:17,418 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:10:17,495 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:10:17,587 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:10:17,634 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:10:18,669 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:10:19,211 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:10:19,299 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:10:23,161 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:10:23,270 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:10:25,291 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:10:25,324 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 16:10:25,491 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:10:27,039 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 16:10:27,181 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:10:27,276 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:10:27,683 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:10:27,824 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:10:51,846 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:10:51,938 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:10:51,962 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 16:11:33,736 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:11:33,782 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:11:44,314 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:11:44,337 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:11:44,424 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:11:44,454 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:11:44,516 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 16:11:44,581 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 16:11:44,582 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:11:44,583 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:11:44,601 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:11:44,601 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:11:44,675 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:11:44,676 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 16:11:44,749 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:11:44,783 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:11:44,831 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:11:45,284 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:11:45,329 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:11:45,356 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:11:45,386 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:11:53,766 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:11:53,802 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:11:53,841 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:11:53,886 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:11:57,901 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:11:58,010 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:11:58,370 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:11:58,432 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:11:58,511 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:11:58,559 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:11:58,636 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:11:58,684 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:11:58,746 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:11:58,794 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:11:58,859 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:11:58,903 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:11:58,950 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:11:59,043 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:12:00,017 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:12:00,190 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:12:00,438 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:12:00,547 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:12:00,796 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:12:00,923 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:12:03,841 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:12:03,868 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:12:03,869 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:12:04,011 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:12:10,138 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:12:10,232 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 16:12:10,249 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 16:12:10,265 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 16:12:10,280 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:12:11,516 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:12:11,593 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:12:15,053 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:12:15,053 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:12:15,099 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:12:15,122 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_right_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 16:12:15,192 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:12:15,193 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2025-12-11 16:12:17,880 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:12:17,927 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:12:18,038 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:12:18,101 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:12:18,180 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:12:18,258 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:12:18,369 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:12:18,430 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:12:18,961 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:12:19,040 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:12:19,103 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:12:19,168 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:12:19,433 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:12:19,458 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:12:19,542 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:12:19,635 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:12:19,712 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:12:19,790 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:12:19,934 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:12:20,017 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:12:20,230 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:12:20,277 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:12:20,448 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:12:20,559 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:12:20,620 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:12:20,698 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:12:24,702 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:12:24,797 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:12:25,030 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:12:25,126 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:12:25,503 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:12:25,581 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:12:25,971 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:12:26,049 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:12:26,234 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:12:26,313 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:12:26,688 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:12:26,780 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:12:27,077 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:12:27,154 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:12:27,404 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:12:27,481 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:12:27,825 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:12:27,870 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:12:28,090 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:12:28,137 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:12:28,558 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:12:28,622 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:12:28,945 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:12:29,008 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:12:29,275 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2025-12-11 16:12:29,323 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:12:29,348 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2025-12-11 16:12:29,402 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:12:29,730 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:12:29,810 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:12:30,010 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2025-12-11 16:12:30,039 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2025-12-11 16:13:02,723 : INFO : Machine : Shutting down...
+2025-12-11 16:13:02,723 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2025-12-11 16:13:02,731 : INFO : root : MPF run loop ended.

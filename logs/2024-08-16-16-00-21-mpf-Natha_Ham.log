@@ -1,0 +1,94 @@
+2024-08-16 16:00:21,980 : INFO : root : Loading config.
+2024-08-16 16:00:21,980 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2024-08-16 16:00:21,980 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\cea5a35fa8854e83429c7c4c213a7ed0.mpf_cache
+2024-08-16 16:00:22,043 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\b3bc132a22b8fcd16317cb47ada2ebe3.mpf_cache
+2024-08-16 16:00:22,043 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\84e1ede5cab629172a2e04d80f5abc5b.mpf_cache
+2024-08-16 16:00:22,043 : INFO : Machine : Mission Pinball Framework Core Engine v0.80.0.dev4
+2024-08-16 16:00:22,043 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': False, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2024-08-16-16-00-21-mpf-Natha_Ham.log', 'pause': False, 'production': False, 'text_ui': True, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': None, 'syslog_address': None, 'mc_file_name': None, 'no_sound': False, 'full_logfile_path': 'C:\\Users\\natha\\Desktop\\MPF\\disco\\logs\\2024-08-16-16-00-21-mpf-Natha_Ham.log'}
+2024-08-16 16:00:22,043 : INFO : Machine : MPF path: C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf
+2024-08-16 16:00:22,043 : INFO : Machine : Machine path: C:\Users\natha\Desktop\MPF\disco
+2024-08-16 16:00:22,043 : INFO : Machine : Platform: win32
+2024-08-16 16:00:22,043 : INFO : Machine : Python executable location: C:\Users\natha\Desktop\MPF\mpfenv\Scripts\python.exe
+2024-08-16 16:00:22,043 : INFO : Machine : Python version: 3.11.0 (64-bit)
+2024-08-16 16:00:22,043 : INFO : Machine : Initializing MPF...
+2024-08-16 16:00:22,186 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2024-08-16 16:00:22,202 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2024-08-16 16:00:22,202 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.80.0.dev4', 'prev_value': None, 'change': True}
+2024-08-16 16:00:22,202 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.80.0.dev4, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2024-08-16 16:00:22,202 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.11.0', 'prev_value': None, 'change': True}
+2024-08-16 16:00:22,234 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-10-10.0.22631-SP0', 'prev_value': None, 'change': True}
+2024-08-16 16:00:22,234 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2024-08-16 16:00:22,234 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '10', 'prev_value': None, 'change': True}
+2024-08-16 16:00:22,234 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.22631', 'prev_value': None, 'change': True}
+2024-08-16 16:00:22,234 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2024-08-16 16:00:22,234 : INFO : EventManager : Event: ======'machine_var_log_file_path'====== Args={'value': 'C:\\Users\\natha\\Desktop\\MPF\\disco\\logs\\2024-08-16-16-00-21-mpf-Natha_Ham.log', 'prev_value': None, 'change': True}
+2024-08-16 16:00:22,234 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2024-08-16 16:00:22,234 : ERROR : asyncio : Exception in callback EventManager._async_handler_done(<QueuedEvent>)(<Task finishe...our config.')>) at C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf\core\events.py:124
+handle: <Handle EventManager._async_handler_done(<QueuedEvent>)(<Task finishe...our config.')>) at C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf\core\events.py:124>
+Traceback (most recent call last):
+  File "C:\Users\natha\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf\core\events.py", line 127, in _async_handler_done
+    future.result()
+  File "C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf\core\device_manager.py", line 88, in _load_device_modules
+    self.load_devices_config(validate=True)
+  File "C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf\core\device_manager.py", line 146, in load_devices_config
+    config[device_name] = collection[device_name].validate_and_parse_config(config[device_name], False)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf\devices\switch.py", line 89, in validate_and_parse_config
+    config = super().validate_and_parse_config(config, is_mode_config, debug_prefix)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf\core\device.py", line 108, in validate_and_parse_config
+    self.machine.config_validator.validate_config(
+  File "C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf\core\config_validator.py", line 164, in validate_config
+    return self._validate_config(config_spec, source, base_spec=base_spec, add_missing_keys=add_missing_keys,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf\core\config_validator.py", line 214, in _validate_config
+    processed_config[k] = self.validate_config_item(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf\core\config_validator.py", line 243, in validate_config_item
+    return self.validate_item(item, validation, validation_failure_info)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf\core\config_validator.py", line 699, in validate_item
+    return self.validator_list[validator](item, validation_failure_info=validation_failure_info, param=param)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf\core\config_validator.py", line 413, in _validate_type_machine
+    raise self.validation_error(item, validation_failure_info,
+mpf.exceptions.config_file_error.ConfigFileError: Config File Error in ConfigValidator: Config validation error: Entry switches:s_left_flipper:playfield = "playfield" is not valid. Device "playfield" not found in "playfields:" section in your config. Error Code: CFE-ConfigValidator-6 (https://missionpinball.org/logs)
+2024-08-16 16:00:22,234 : INFO : Machine : Starting the main run loop.
+2024-08-16 16:00:22,234 : INFO : Machine : Shutting down...
+2024-08-16 16:00:22,234 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2024-08-16 16:00:23,241 : ERROR : Machine : Runtime Exception
+Traceback (most recent call last):
+  File "C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf\core\machine.py", line 793, in _run_loop
+    raise self._exception['exception']
+  File "C:\Users\natha\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf\core\events.py", line 127, in _async_handler_done
+    future.result()
+  File "C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf\core\device_manager.py", line 88, in _load_device_modules
+    self.load_devices_config(validate=True)
+  File "C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf\core\device_manager.py", line 146, in load_devices_config
+    config[device_name] = collection[device_name].validate_and_parse_config(config[device_name], False)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf\devices\switch.py", line 89, in validate_and_parse_config
+    config = super().validate_and_parse_config(config, is_mode_config, debug_prefix)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf\core\device.py", line 108, in validate_and_parse_config
+    self.machine.config_validator.validate_config(
+  File "C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf\core\config_validator.py", line 164, in validate_config
+    return self._validate_config(config_spec, source, base_spec=base_spec, add_missing_keys=add_missing_keys,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf\core\config_validator.py", line 214, in _validate_config
+    processed_config[k] = self.validate_config_item(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf\core\config_validator.py", line 243, in validate_config_item
+    return self.validate_item(item, validation, validation_failure_info)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf\core\config_validator.py", line 699, in validate_item
+    return self.validator_list[validator](item, validation_failure_info=validation_failure_info, param=param)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf\core\config_validator.py", line 413, in _validate_type_machine
+    raise self.validation_error(item, validation_failure_info,
+mpf.exceptions.config_file_error.ConfigFileError: Config File Error in ConfigValidator: Config validation error: Entry switches:s_left_flipper:playfield = "playfield" is not valid. Device "playfield" not found in "playfields:" section in your config. Error Code: CFE-ConfigValidator-6 (https://missionpinball.org/logs)
+2024-08-16 16:00:23,244 : INFO : root : MPF run loop ended.

@@ -1,0 +1,41 @@
+2025-01-19 16:41:14,189 : INFO : root : Loading config.
+2025-01-19 16:41:14,191 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2025-01-19 16:41:14,191 : WARNING : ConfigProcessor : Config file in cache changed: C:\Users\natha\Desktop\MPF\disco\config\config.yaml
+2025-01-19 16:41:14,191 : INFO : ConfigProcessor : Loading config from file c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf\mpfconfig.yaml.
+2025-01-19 16:41:14,199 : INFO : ConfigProcessor : Loading config: c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf\mpfconfig.yaml
+2025-01-19 16:41:14,199 : INFO : ConfigProcessor : Loading config from file C:\Users\natha\Desktop\MPF\disco\config\config.yaml.
+2025-01-19 16:41:14,200 : INFO : ConfigProcessor : Loading config: C:\Users\natha\Desktop\MPF\disco\config\config.yaml
+2025-01-19 16:41:14,201 : INFO : ConfigProcessor : Config file cache created: C:\Users\natha\AppData\Local\Temp\a542b66b3aecb62a18a392ec81734008.mpf_cache
+2025-01-19 16:41:14,253 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\b38937bd839c5d45c1d27b2403dbc72c.mpf_cache
+2025-01-19 16:41:14,254 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\dfc5c8b052a34885de227a1552813654.mpf_cache
+2025-01-19 16:41:14,254 : INFO : Machine : Mission Pinball Framework Core Engine v0.57.2
+2025-01-19 16:41:14,254 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': False, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2025-01-19-16-41-14-mpf-Natha_Ham.log', 'pause': False, 'production': False, 'text_ui': True, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': None, 'syslog_address': None, 'mc_file_name': None, 'no_sound': False}
+2025-01-19 16:41:14,254 : INFO : Machine : MPF path: c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf
+2025-01-19 16:41:14,254 : INFO : Machine : Machine path: C:\Users\natha\Desktop\MPF\disco
+2025-01-19 16:41:14,254 : INFO : Machine : Platform: win32
+2025-01-19 16:41:14,254 : INFO : Machine : Python executable location: c:\users\natha\desktop\mpf\mpfenv\scripts\python.exe
+2025-01-19 16:41:14,254 : INFO : Machine : Python version: 3.9.1 (64-bit)
+2025-01-19 16:41:14,255 : INFO : Machine : Initializing MPF...
+2025-01-19 16:41:14,485 : ERROR : ConfigValidator : Your config contains a value for the setting "machine:name", but this is not a valid setting name.
+2025-01-19 16:41:14,486 : INFO : Machine : Shutting down...
+2025-01-19 16:41:14,486 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2025-01-19 16:41:14,487 : ERROR : Machine : Failed to initialize MPF
+Traceback (most recent call last):
+  File "c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf\core\machine.py", line 675, in initialize_mpf
+    raise init.exception()
+  File "c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf\core\machine.py", line 247, in initialize
+    await self.initialize_core_and_hardware()
+  File "c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf\core\machine.py", line 238, in initialize_core_and_hardware
+    self._validate_config()
+  File "c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf\core\machine.py", line 368, in _validate_config
+    self.validate_machine_config_section('machine')
+  File "c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf\core\machine.py", line 380, in validate_machine_config_section
+    self.config[section] = self.config_validator.validate_config(
+  File "c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf\core\config_validator.py", line 164, in validate_config
+    return self._validate_config(config_spec, source, base_spec=base_spec, add_missing_keys=add_missing_keys,
+  File "c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf\core\config_validator.py", line 177, in _validate_config
+    self.check_for_invalid_sections(this_spec, source, validation_failure_info)
+  File "c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf\core\config_validator.py", line 335, in check_for_invalid_sections
+    raise ConfigFileError('Your config contains a value for the '
+mpf.exceptions.config_file_error.ConfigFileError: Config File Error in ConfigValidator: Your config contains a value for the setting "machine:name", but this is not a valid setting name. Error Code: CFE-ConfigValidator-2 (https://missionpinball.org/logs)
+2025-01-19 16:41:19,707 : INFO : root : MPF run loop ended.

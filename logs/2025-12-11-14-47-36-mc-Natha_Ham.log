@@ -1,0 +1,28 @@
+2025-12-11 14:47:36,866 : kivy : deps: Successfully imported "kivy_deps.gstreamer" 0.3.3
+2025-12-11 14:47:36,866 : kivy : deps: Successfully imported "kivy_deps.angle" 0.3.3
+2025-12-11 14:47:36,866 : kivy : deps: Successfully imported "kivy_deps.glew" 0.3.1
+2025-12-11 14:47:36,866 : kivy : deps: Successfully imported "kivy_deps.sdl2" 0.6.0
+2025-12-11 14:47:36,866 : kivy : Kivy: v2.2.1
+2025-12-11 14:47:36,866 : kivy : Kivy: Installed at "c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\kivy\__init__.py"
+2025-12-11 14:47:36,866 : kivy : Python: v3.9.1 (tags/v3.9.1:1e5d33e, Dec  7 2020, 17:08:21) [MSC v.1927 64 bit (AMD64)]
+2025-12-11 14:47:36,866 : kivy : Python: Interpreter at "c:\users\natha\desktop\mpf\mpfenv\scripts\python.exe"
+2025-12-11 14:47:37,563 : kivy : Factory: 190 symbols loaded
+2025-12-11 14:47:40,340 : kivy : ImageLoaderFFPy: Using ffpyplayer 4.5.1
+2025-12-11 14:47:40,341 : kivy : Image: Providers: img_tex, img_dds, img_sdl2, img_pil, img_ffpyplayer 
+2025-12-11 14:47:41,396 : kivy : VideoGstplayer: Using Gstreamer 1.18.5.0
+2025-12-11 14:47:41,396 : kivy : Video: Provider: gstplayer
+2025-12-11 14:47:41,918 : root : Loading MPF-MC controller
+2025-12-11 14:47:41,921 : YamlMultifileConfigLoader : Machine config file #1: config
+2025-12-11 14:47:41,921 : ConfigProcessor : Config file in cache changed: C:\Users\natha\Desktop\MPF\disco\config\config
+2025-12-11 14:47:41,921 : ConfigProcessor : Loading config from file c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpfmc\mcconfig.yaml.
+2025-12-11 14:47:41,949 : ConfigProcessor : Loading config: c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpfmc\mcconfig.yaml
+2025-12-11 14:47:41,949 : ConfigProcessor : Loading config from file C:\Users\natha\Desktop\MPF\disco\config\config.
+2025-12-11 14:47:41,951 : ConfigProcessor : Loading config: C:\Users\natha\Desktop\MPF\disco\config\config
+2025-12-11 14:47:41,951 : ConfigProcessor : Config file cache created: C:\Users\natha\AppData\Local\Temp\ed1787cfacbbab0e4d433fc2c155c19e.mpf_cache
+2025-12-11 14:47:41,952 : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\b38937bd839c5d45c1d27b2403dbc72c.mpf_cache
+2025-12-11 14:47:41,952 : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\dfc5c8b052a34885de227a1552813654.mpf_cache
+2025-12-11 14:47:41,952 : mpfmc : Mission Pinball Framework Media Controller (MPF-MC) v0.57.1. Requires MPF v0.57.0 or newer.
+2025-12-11 14:47:41,952 : mpfmc : Found MPF v0.57.2
+2025-12-11 14:47:41,952 : mpfmc : Machine path: C:\Users\natha\Desktop\MPF\disco
+2025-12-11 14:47:41,953 : mpfmc : Starting clock at 60.0Hz
+2025-12-11 14:47:42,172 : kivy : Text: Provider: sdl2

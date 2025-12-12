@@ -1,0 +1,46 @@
+2024-08-28 12:50:15,143 : INFO : root : Loading config.
+2024-08-28 12:50:15,143 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2024-08-28 12:50:15,143 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\cea5a35fa8854e83429c7c4c213a7ed0.mpf_cache
+2024-08-28 12:50:15,257 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\b3bc132a22b8fcd16317cb47ada2ebe3.mpf_cache
+2024-08-28 12:50:15,269 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\84e1ede5cab629172a2e04d80f5abc5b.mpf_cache
+2024-08-28 12:50:15,269 : INFO : Machine : Mission Pinball Framework Core Engine v0.80.0.dev4
+2024-08-28 12:50:15,269 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': True, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2024-08-28-12-50-15-mpf-Natha_Ham.log', 'pause': False, 'production': False, 'text_ui': True, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': None, 'syslog_address': None, 'mc_file_name': None, 'no_sound': False, 'full_logfile_path': 'C:\\Users\\natha\\Desktop\\MPF\\disco\\logs\\2024-08-28-12-50-15-mpf-Natha_Ham.log'}
+2024-08-28 12:50:15,269 : INFO : Machine : MPF path: C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf
+2024-08-28 12:50:15,269 : INFO : Machine : Machine path: C:\Users\natha\Desktop\MPF\disco
+2024-08-28 12:50:15,269 : INFO : Machine : Platform: win32
+2024-08-28 12:50:15,269 : INFO : Machine : Python executable location: C:\Users\natha\Desktop\MPF\mpfenv\Scripts\python.exe
+2024-08-28 12:50:15,269 : INFO : Machine : Python version: 3.11.0 (64-bit)
+2024-08-28 12:50:15,269 : INFO : Machine : Initializing MPF...
+2024-08-28 12:50:15,300 : ERROR : Machine : Failed to initialize MPF
+Traceback (most recent call last):
+  File "C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf\platforms\p_roc_common.py", line 31, in <module>
+    import pinproc
+ModuleNotFoundError: No module named 'pinproc'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf\platforms\p_roc_common.py", line 39, in <module>
+    from mpf.platforms.pinproc.windows import pinproc
+ImportError: DLL load failed while importing pinproc: %1 n’est pas une application Win32 valide.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf\core\machine.py", line 675, in initialize_mpf
+    raise init.exception()
+  File "C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf\core\machine.py", line 247, in initialize
+    await self.initialize_core_and_hardware()
+  File "C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf\core\machine.py", line 233, in initialize_core_and_hardware
+    self._load_hardware_platforms()
+  File "C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf\core\machine.py", line 479, in _load_hardware_platforms
+    self.add_platform(hardware_platform)
+  File "C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf\core\machine.py", line 609, in add_platform
+    self.hardware_platforms[name] = hardware_platform(self)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf\platforms\p3_roc.py", line 113, in __init__
+    super().__init__(machine)
+  File "C:\Users\natha\Desktop\MPF\mpfenv\Lib\site-packages\mpf\platforms\p_roc_common.py", line 180, in __init__
+    raise MpfRuntimeError('Could not import "pinproc". Either the library is not installed or is missing '
+mpf.exceptions.runtime_error.MpfRuntimeError: Runtime Error in P-Roc: Could not import "pinproc". Either the library is not installed or is missing some of its dependencies. Check the install instructions for your OS in Multimorphic section of the MPF docs. You can run mpf with "-X" to use virtual hardware in the meantime. Error Code: RE-P-Roc-3 (https://missionpinball.org/logs)
+2024-08-28 12:50:15,331 : INFO : root : MPF run loop ended.

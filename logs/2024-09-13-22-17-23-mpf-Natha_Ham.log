@@ -1,0 +1,471 @@
+2024-09-13 22:17:23,882 : INFO : root : Loading config.
+2024-09-13 22:17:23,898 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2024-09-13 22:17:23,898 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\a542b66b3aecb62a18a392ec81734008.mpf_cache
+2024-09-13 22:17:24,006 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\b38937bd839c5d45c1d27b2403dbc72c.mpf_cache
+2024-09-13 22:17:24,010 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\dfc5c8b052a34885de227a1552813654.mpf_cache
+2024-09-13 22:17:24,022 : INFO : Machine : Mission Pinball Framework Core Engine v0.57.2
+2024-09-13 22:17:24,022 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': False, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2024-09-13-22-17-23-mpf-Natha_Ham.log', 'pause': False, 'production': False, 'text_ui': True, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': None, 'syslog_address': None, 'mc_file_name': None, 'no_sound': False}
+2024-09-13 22:17:24,022 : INFO : Machine : MPF path: c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf
+2024-09-13 22:17:24,022 : INFO : Machine : Machine path: C:\Users\natha\Desktop\MPF\disco
+2024-09-13 22:17:24,022 : INFO : Machine : Platform: win32
+2024-09-13 22:17:24,022 : INFO : Machine : Python executable location: c:\users\natha\desktop\mpf\mpfenv\scripts\python.exe
+2024-09-13 22:17:24,022 : INFO : Machine : Python version: 3.9.1 (64-bit)
+2024-09-13 22:17:24,024 : INFO : Machine : Initializing MPF...
+2024-09-13 22:17:24,353 : INFO : P-Roc : Connecting to P-ROC
+2024-09-13 22:17:24,447 : INFO : P-Roc : Successfully connected to P-ROC/P3-ROC. Firmware Version: 2. Firmware Revision: 18. Hardware Board ID: 3
+2024-09-13 22:17:24,462 : INFO : EventManager : Event: ======'machine_var_p_roc_version'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2024-09-13 22:17:24,462 : INFO : EventManager : Event: ======'machine_var_p_roc_revision'====== Args={'value': 18, 'prev_value': None, 'change': True}
+2024-09-13 22:17:24,462 : INFO : EventManager : Event: ======'machine_var_p_roc_hardware_version'====== Args={'value': 3, 'prev_value': None, 'change': True}
+2024-09-13 22:17:24,462 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2024-09-13 22:17:24,494 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2024-09-13 22:17:24,494 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.57.2', 'prev_value': None, 'change': True}
+2024-09-13 22:17:24,494 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.57.2, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2024-09-13 22:17:24,494 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.9.1', 'prev_value': None, 'change': True}
+2024-09-13 22:17:24,507 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-10-10.0.22621-SP0', 'prev_value': None, 'change': True}
+2024-09-13 22:17:24,507 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2024-09-13 22:17:24,507 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '10', 'prev_value': None, 'change': True}
+2024-09-13 22:17:24,507 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.22621', 'prev_value': None, 'change': True}
+2024-09-13 22:17:24,507 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2024-09-13 22:17:24,507 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2024-09-13 22:17:24,510 : INFO : EventManager : Event: ======'init_phase_2'====== Args={}
+2024-09-13 22:17:24,541 : INFO : SwitchController : Found active switch: (9, <Platform.P3-ROC>) <switch.s_right_flipper>
+2024-09-13 22:17:24,541 : INFO : EventManager : Event: ======'init_phase_3'====== Args={}
+2024-09-13 22:17:24,541 : INFO : EventManager : Event: ======'init_phase_4'====== Args={}
+2024-09-13 22:17:24,541 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_flipper'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2024-09-13 22:17:24,541 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_flipper'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2024-09-13 22:17:24,541 : INFO : EventManager : Event: ======'machine_var_audits_events_game_started'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2024-09-13 22:17:24,541 : INFO : EventManager : Event: ======'machine_var_audits_events_game_ended'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2024-09-13 22:17:24,541 : INFO : EventManager : Event: ======'machine_var_audits_player_score'====== Args={'value': {'top': [], 'average': 0, 'total': 0}, 'prev_value': None, 'change': True}
+2024-09-13 22:17:24,541 : INFO : EventManager : Event: ======'init_phase_5'====== Args={}
+2024-09-13 22:17:24,557 : INFO : EventManager : Event: ======'init_done'====== Args={}
+2024-09-13 22:17:24,557 : INFO : EventManager : Event: ======'machine_reset_phase_1'====== Args={}
+2024-09-13 22:17:24,557 : INFO : EventManager : Event: ======'machine_reset_phase_2'====== Args={}
+2024-09-13 22:17:24,557 : INFO : EventManager : Event: ======'machine_reset_phase_3'====== Args={}
+2024-09-13 22:17:24,557 : INFO : EventManager : Event: ======'reset_complete'====== Args={}
+2024-09-13 22:17:24,557 : INFO : EventManager : Event: ======'mode_attract_will_start'====== Args={}
+2024-09-13 22:17:24,557 : INFO : EventManager : Event: ======'mode_attract_starting'====== Args={}
+2024-09-13 22:17:24,557 : INFO : Mode.attract : Started. Priority: 10
+2024-09-13 22:17:24,557 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2024-09-13 22:17:24,557 : INFO : EventManager : Event: ======'mode_attract_started'====== Args={}
+2024-09-13 22:17:24,557 : INFO : EventManager : Event: ======'collecting_balls_complete'====== Args={}
+2024-09-13 22:17:24,582 : INFO : Machine : Starting the main run loop.
+2024-09-13 22:17:25,294 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:26,172 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:17:26,172 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:17:26,205 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:17:26,330 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:26,330 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:26,346 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_flipper from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2024-09-13 22:17:26,519 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:26,519 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:26,629 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:26,629 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:26,770 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:26,770 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:26,834 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:26,834 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:26,975 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:26,975 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:27,054 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:27,054 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:27,225 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:27,225 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:27,352 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:27,352 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:27,478 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:27,478 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:27,540 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:27,540 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:27,665 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:27,665 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:27,681 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:17:27,681 : INFO : EventManager : Event: ======'both_flippers_inactive'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:17:27,712 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:17:27,728 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:27,728 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:27,838 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:27,838 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:27,901 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:27,901 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:28,043 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:28,043 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:28,090 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:28,090 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:28,217 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:28,217 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:28,295 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:28,295 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:28,343 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:17:28,343 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:17:28,358 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:17:28,358 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:17:28,421 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:28,421 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:28,484 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:28,484 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:28,593 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:28,593 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:28,641 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:28,641 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:28,750 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:28,750 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:28,813 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:28,813 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:28,860 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_flipper from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2024-09-13 22:17:28,923 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:28,923 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:29,316 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:17:29,316 : INFO : EventManager : Event: ======'both_flippers_inactive'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:17:29,769 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:29,769 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:17:29,769 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:17:29,895 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:29,895 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:29,973 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:29,973 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:30,068 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:30,068 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:30,146 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:30,146 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:30,256 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:30,256 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:30,351 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:30,351 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:30,445 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:30,445 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:30,539 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:30,539 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:30,649 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:30,649 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:30,711 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:30,711 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:30,805 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_left_flipper from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2024-09-13 22:17:30,821 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:30,821 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:30,899 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:30,899 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:31,009 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:31,009 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:31,072 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:31,072 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:31,213 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:31,213 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:31,277 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:31,277 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:31,433 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:31,433 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:31,496 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:31,496 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:31,669 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:31,669 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:31,716 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:31,716 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:31,841 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:31,841 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:31,919 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:31,919 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:32,029 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:32,029 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:32,139 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:32,139 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:32,233 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:32,233 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:32,327 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:32,327 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:32,437 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:32,437 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:32,515 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:32,516 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:32,628 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:32,628 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:32,705 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:32,705 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:32,769 : INFO : EventManager : Event: ======'flipper_cradle'====== Args={}
+2024-09-13 22:17:32,801 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:32,801 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:32,895 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:32,895 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:33,037 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:33,037 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:33,131 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:33,131 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:33,272 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:33,272 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:33,335 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:33,335 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:33,429 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:33,429 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:33,539 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:33,539 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:33,633 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:33,633 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:33,727 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:33,727 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:33,853 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:33,853 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:33,962 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:33,962 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:34,072 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:34,072 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:34,197 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:34,197 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:34,291 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:34,291 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:34,370 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:34,370 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:34,511 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:34,511 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:34,589 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:34,589 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:34,730 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:34,730 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:34,792 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:34,792 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:34,949 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:34,949 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:34,996 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:34,996 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:35,122 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:35,122 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:35,201 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:35,201 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:35,342 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:35,342 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:35,421 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:35,421 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:35,563 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:35,563 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:35,641 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:35,641 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:35,987 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:35,987 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:36,129 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:36,129 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:36,333 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:36,333 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:36,585 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:36,585 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:36,773 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:36,776 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:36,978 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:17:36,978 : INFO : EventManager : Event: ======'both_flippers_inactive'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:17:36,978 : INFO : EventManager : Event: ======'flipper_cradle_release'====== Args={}
+2024-09-13 22:17:37,185 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:17:38,131 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:17:38,148 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_flipper from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2024-09-13 22:17:38,212 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:17:38,243 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:17:38,290 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:17:38,353 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:17:38,386 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:17:41,391 : INFO : EventManager : Event: ======'flipper_cradle'====== Args={}
+2024-09-13 22:17:42,197 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:17:42,197 : INFO : EventManager : Event: ======'flipper_cradle_release'====== Args={}
+2024-09-13 22:17:42,213 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:17:42,341 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:17:42,356 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:17:42,356 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:17:42,373 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:17:42,814 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:17:42,834 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:17:43,194 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:17:43,352 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_flipper from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/logs)
+2024-09-13 22:17:43,824 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:17:44,361 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:17:50,604 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:50,982 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:51,520 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:17:51,535 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:51,535 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:51,678 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:51,679 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:51,694 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:17:51,694 : INFO : EventManager : Event: ======'both_flippers_inactive'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:17:51,741 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:51,741 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:17:51,741 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:17:51,852 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:51,852 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:51,899 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:17:51,899 : INFO : EventManager : Event: ======'both_flippers_inactive'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:17:51,899 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:51,947 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:17:51,947 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:17:52,041 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:52,041 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:52,058 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:17:52,058 : INFO : EventManager : Event: ======'both_flippers_inactive'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:17:52,120 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:52,168 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:17:52,168 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:17:52,199 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:52,199 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:52,294 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:17:52,294 : INFO : EventManager : Event: ======'both_flippers_inactive'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:17:52,312 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:52,357 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:17:52,357 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:17:52,420 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:52,420 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:52,499 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:52,499 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:52,499 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:17:52,499 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:17:52,547 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:17:52,549 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:17:52,657 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:52,657 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:52,688 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:17:52,688 : INFO : EventManager : Event: ======'both_flippers_inactive'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:17:52,720 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:52,738 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:17:52,738 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:17:52,801 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:52,801 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:52,879 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:17:52,879 : INFO : EventManager : Event: ======'both_flippers_inactive'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:17:52,913 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:52,958 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:17:52,958 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:17:52,975 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:52,975 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:53,037 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:53,037 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:53,100 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:17:53,100 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:17:53,146 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:53,146 : INFO : EventManager : Event: ======'both_flippers_inactive'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:53,162 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:17:53,242 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:53,242 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:53,305 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:17:53,305 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:17:53,305 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:53,305 : INFO : EventManager : Event: ======'both_flippers_inactive'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:53,385 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:17:53,400 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:53,400 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:53,511 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:17:53,511 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:17:53,511 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:53,511 : INFO : EventManager : Event: ======'both_flippers_inactive'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:53,577 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:17:53,593 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:53,593 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:53,717 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:53,718 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:53,748 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:17:53,748 : INFO : EventManager : Event: ======'both_flippers_inactive'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:17:53,796 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:53,812 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:17:53,812 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:17:53,923 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:53,923 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:53,986 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:17:53,986 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:56,184 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:17:56,184 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:17:56,214 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:17:56,214 : INFO : EventManager : Event: ======'both_flippers_inactive'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:36:47,802 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:36:47,959 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:36:48,132 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:36:48,320 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:36:50,064 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:36:51,982 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:36:52,061 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:36:52,721 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:36:52,721 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:36:52,737 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:36:52,737 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:36:52,973 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:36:52,973 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:36:53,036 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:36:53,036 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:36:53,162 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:36:53,162 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:36:53,209 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:36:53,209 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:36:53,319 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:36:53,319 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:36:53,381 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:36:53,381 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:36:53,492 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:36:53,492 : INFO : EventManager : Event: ======'both_flippers_inactive'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:36:53,492 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:36:53,570 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:36:53,570 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:36:53,649 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:36:53,649 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:36:53,712 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:36:53,712 : INFO : EventManager : Event: ======'both_flippers_inactive'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:36:53,712 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:36:53,774 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:36:53,774 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:36:53,853 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:36:53,853 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:36:53,869 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:36:53,869 : INFO : EventManager : Event: ======'both_flippers_inactive'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:36:53,994 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:36:54,010 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:36:54,010 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:36:54,749 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:36:54,749 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:36:54,764 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:36:54,764 : INFO : EventManager : Event: ======'both_flippers_inactive'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:36:54,906 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:36:54,921 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:36:54,921 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:36:55,094 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:36:55,094 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:36:55,094 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:36:55,094 : INFO : EventManager : Event: ======'both_flippers_inactive'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:36:55,205 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:36:55,205 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:36:55,205 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:36:55,299 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:36:55,299 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:36:55,346 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:36:55,346 : INFO : EventManager : Event: ======'both_flippers_inactive'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:36:55,424 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:36:55,440 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:36:55,440 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:36:55,519 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:36:55,519 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:36:55,582 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:36:55,582 : INFO : EventManager : Event: ======'both_flippers_inactive'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:36:55,629 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:36:55,645 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:36:55,645 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:36:55,740 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:36:55,740 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:36:55,787 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:36:55,787 : INFO : EventManager : Event: ======'both_flippers_inactive'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:36:55,834 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:36:55,850 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:36:55,850 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:36:56,242 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:36:56,242 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:36:56,242 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:36:56,242 : INFO : EventManager : Event: ======'both_flippers_inactive'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:36:56,603 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:36:56,618 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:36:56,618 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:36:57,374 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:36:57,374 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:36:57,405 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:36:57,405 : INFO : EventManager : Event: ======'both_flippers_inactive'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:36:57,467 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:36:57,703 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-13 22:36:57,703 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:36:57,765 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:36:57,765 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:36:57,984 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-13 22:36:57,984 : INFO : EventManager : Event: ======'flipper_cancel'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:36:58,094 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-13 22:36:58,094 : INFO : EventManager : Event: ======'both_flippers_one'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_flipper'}
+2024-09-13 22:36:58,204 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-13 22:36:58,204 : INFO : EventManager : Event: ======'both_flippers_inactive'====== Args={'triggering_group': 2, 'triggering_switch': 's_right_flipper'}
+2024-09-13 22:42:26,754 : INFO : Machine : Shutting down...
+2024-09-13 22:42:26,755 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2024-09-13 22:42:26,763 : INFO : root : MPF run loop ended.

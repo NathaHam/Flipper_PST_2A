@@ -1,0 +1,116 @@
+2024-09-12 19:06:06,463 : INFO : root : Loading config.
+2024-09-12 19:06:06,463 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2024-09-12 19:06:06,463 : WARNING : ConfigProcessor : Config file in cache changed: C:\Users\natha\Desktop\MPF\disco\config\config.yaml
+2024-09-12 19:06:06,463 : INFO : ConfigProcessor : Loading config from file c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf\mpfconfig.yaml.
+2024-09-12 19:06:06,477 : INFO : ConfigProcessor : Loading config: c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf\mpfconfig.yaml
+2024-09-12 19:06:06,477 : INFO : ConfigProcessor : Loading config from file C:\Users\natha\Desktop\MPF\disco\config\config.yaml.
+2024-09-12 19:06:06,483 : INFO : ConfigProcessor : Loading config: C:\Users\natha\Desktop\MPF\disco\config\config.yaml
+2024-09-12 19:06:06,484 : INFO : ConfigProcessor : Config file cache created: C:\Users\natha\AppData\Local\Temp\a542b66b3aecb62a18a392ec81734008.mpf_cache
+2024-09-12 19:06:06,525 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\b38937bd839c5d45c1d27b2403dbc72c.mpf_cache
+2024-09-12 19:06:06,525 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\dfc5c8b052a34885de227a1552813654.mpf_cache
+2024-09-12 19:06:06,525 : INFO : Machine : Mission Pinball Framework Core Engine v0.57.2
+2024-09-12 19:06:06,525 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': False, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2024-09-12-19-06-06-mpf-Natha_Ham.log', 'pause': False, 'production': False, 'text_ui': False, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': None, 'syslog_address': None, 'mc_file_name': None, 'no_sound': False}
+2024-09-12 19:06:06,525 : INFO : Machine : MPF path: c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf
+2024-09-12 19:06:06,525 : INFO : Machine : Machine path: C:\Users\natha\Desktop\MPF\disco
+2024-09-12 19:06:06,525 : INFO : Machine : Platform: win32
+2024-09-12 19:06:06,525 : INFO : Machine : Python executable location: c:\users\natha\desktop\mpf\mpfenv\scripts\python.exe
+2024-09-12 19:06:06,525 : INFO : Machine : Python version: 3.9.1 (64-bit)
+2024-09-12 19:06:06,525 : INFO : Machine : Initializing MPF...
+2024-09-12 19:06:06,572 : INFO : P-Roc : Connecting to P-ROC
+2024-09-12 19:06:06,683 : INFO : P-Roc : Successfully connected to P-ROC/P3-ROC. Firmware Version: 2. Firmware Revision: 18. Hardware Board ID: 3
+2024-09-12 19:06:06,683 : INFO : EventManager : Event: ======'machine_var_p_roc_version'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2024-09-12 19:06:06,683 : INFO : EventManager : Event: ======'machine_var_p_roc_revision'====== Args={'value': 18, 'prev_value': None, 'change': True}
+2024-09-12 19:06:06,683 : INFO : EventManager : Event: ======'machine_var_p_roc_hardware_version'====== Args={'value': 3, 'prev_value': None, 'change': True}
+2024-09-12 19:06:06,683 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2024-09-12 19:06:06,730 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2024-09-12 19:06:06,730 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.57.2', 'prev_value': None, 'change': True}
+2024-09-12 19:06:06,730 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.57.2, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2024-09-12 19:06:06,730 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.9.1', 'prev_value': None, 'change': True}
+2024-09-12 19:06:06,730 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-10-10.0.22621-SP0', 'prev_value': None, 'change': True}
+2024-09-12 19:06:06,730 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2024-09-12 19:06:06,730 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '10', 'prev_value': None, 'change': True}
+2024-09-12 19:06:06,730 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.22621', 'prev_value': None, 'change': True}
+2024-09-12 19:06:06,730 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2024-09-12 19:06:06,730 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2024-09-12 19:06:06,730 : INFO : EventManager : Event: ======'init_phase_2'====== Args={}
+2024-09-12 19:06:06,766 : INFO : EventManager : Event: ======'init_phase_3'====== Args={}
+2024-09-12 19:06:06,766 : INFO : EventManager : Event: ======'init_phase_4'====== Args={}
+2024-09-12 19:06:06,766 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_flipper'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2024-09-12 19:06:06,766 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_flipper'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2024-09-12 19:06:06,766 : INFO : EventManager : Event: ======'machine_var_audits_events_game_started'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2024-09-12 19:06:06,766 : INFO : EventManager : Event: ======'machine_var_audits_events_game_ended'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2024-09-12 19:06:06,766 : INFO : EventManager : Event: ======'machine_var_audits_player_score'====== Args={'value': {'top': [], 'average': 0, 'total': 0}, 'prev_value': None, 'change': True}
+2024-09-12 19:06:06,766 : INFO : EventManager : Event: ======'init_phase_5'====== Args={}
+2024-09-12 19:06:06,766 : INFO : EventManager : Event: ======'init_done'====== Args={}
+2024-09-12 19:06:06,766 : INFO : EventManager : Event: ======'machine_reset_phase_1'====== Args={}
+2024-09-12 19:06:06,766 : INFO : EventManager : Event: ======'machine_reset_phase_2'====== Args={}
+2024-09-12 19:06:06,766 : INFO : EventManager : Event: ======'machine_reset_phase_3'====== Args={}
+2024-09-12 19:06:06,766 : INFO : EventManager : Event: ======'reset_complete'====== Args={}
+2024-09-12 19:06:06,766 : INFO : EventManager : Event: ======'mode_attract_will_start'====== Args={}
+2024-09-12 19:06:06,766 : INFO : EventManager : Event: ======'mode_attract_starting'====== Args={}
+2024-09-12 19:06:06,766 : INFO : Mode.attract : Started. Priority: 10
+2024-09-12 19:06:06,766 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2024-09-12 19:06:06,766 : INFO : EventManager : Event: ======'mode_attract_started'====== Args={}
+2024-09-12 19:06:06,766 : INFO : EventManager : Event: ======'collecting_balls_complete'====== Args={}
+2024-09-12 19:06:06,766 : INFO : Machine : Starting the main run loop.
+2024-09-12 19:06:08,477 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-12 19:06:08,652 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-12 19:06:10,398 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-12 19:06:10,555 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-12 19:06:11,296 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-12 19:06:11,437 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-12 19:06:11,755 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-12 19:06:11,913 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-12 19:06:14,935 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-12 19:06:15,970 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-12 19:06:18,058 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-12 19:06:18,640 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-12 19:06:20,101 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-12 19:06:20,401 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-12 19:06:21,162 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-12 19:06:21,492 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-12 19:06:21,807 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-12 19:06:22,123 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-12 19:06:22,519 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-12 19:06:22,851 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-12 19:06:23,070 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-12 19:06:23,275 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-12 19:06:24,063 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-12 19:06:24,299 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-12 19:06:24,567 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-12 19:06:24,803 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-12 19:06:25,087 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-12 19:06:25,355 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-12 19:06:25,527 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-12 19:06:25,795 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-12 19:06:26,014 : INFO : SwitchController : <<<<<<< 's_left_flipper' active >>>>>>>
+2024-09-12 19:06:26,220 : INFO : SwitchController : <<<<<<< 's_left_flipper' inactive >>>>>>>
+2024-09-12 19:06:27,009 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-12 19:06:27,293 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-12 19:06:27,481 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-12 19:06:27,703 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-12 19:06:27,829 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-12 19:06:28,081 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-12 19:06:55,974 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-12 19:06:56,005 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-12 19:06:56,039 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-12 19:06:56,466 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-12 19:06:57,189 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-12 19:06:59,945 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-12 19:07:42,121 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-12 19:07:42,546 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-12 19:07:43,426 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-12 19:07:45,414 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-12 19:07:46,612 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-12 19:07:47,224 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-12 19:08:10,777 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-12 19:08:10,855 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-12 19:08:11,298 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-12 19:08:11,691 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-12 19:08:13,191 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-12 19:08:13,647 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-12 19:08:13,899 : INFO : SwitchController : <<<<<<< 's_right_flipper' active >>>>>>>
+2024-09-12 19:08:14,150 : INFO : SwitchController : <<<<<<< 's_right_flipper' inactive >>>>>>>
+2024-09-12 19:11:57,942 : INFO : Machine : Shutting down...
+2024-09-12 19:11:57,942 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2024-09-12 19:11:57,942 : INFO : root : MPF run loop ended.
