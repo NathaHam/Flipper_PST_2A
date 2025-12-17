@@ -73,7 +73,7 @@ switches:
    s_start_button:
      number: A0-B1-2
 
-# virtual_platform_start_active_switches: s_trough_ball_1,s_trough_ball_2,s_trough_ball_3,s_through_ball_4,s_through_ball_5,s_through_ball_6,s_through_eject
+virtual_platform_start_active_switches: s_through_ball_1,s_through_ball_2,s_through_ball_3,s_through_ball_4,s_through_ball_5,s_through_ball_6,s_through_eject
 
      
 coils:

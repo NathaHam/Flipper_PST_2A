@@ -156,3 +156,6 @@
 2025-12-17 09:43:32,526 : INFO : EventManager : Event: ======'ball_drain'====== Args={'device': <ball_device.bd_through>, 'balls': 1}
 2025-12-17 09:43:32,528 : INFO : EventManager : Event: ======'balldevice_balls_available'====== Args={}
 2025-12-17 09:43:32,529 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_entered'====== Args={'new_balls': 1, 'device': <ball_device.bd_through>}
+2025-12-17 10:25:05,096 : INFO : Machine : Shutting down...
+2025-12-17 10:25:05,096 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2025-12-17 10:25:05,112 : INFO : root : MPF run loop ended.
