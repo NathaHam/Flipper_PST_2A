@@ -1,0 +1,20 @@
+2025-12-17 09:03:12,531 : kivy : deps: Successfully imported "kivy_deps.gstreamer" 0.3.3
+2025-12-17 09:03:12,531 : kivy : deps: Successfully imported "kivy_deps.angle" 0.3.3
+2025-12-17 09:03:12,531 : kivy : deps: Successfully imported "kivy_deps.glew" 0.3.1
+2025-12-17 09:03:12,531 : kivy : deps: Successfully imported "kivy_deps.sdl2" 0.6.0
+2025-12-17 09:03:12,531 : kivy : Kivy: v2.2.1
+2025-12-17 09:03:12,531 : kivy : Kivy: Installed at "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\kivy\__init__.py"
+2025-12-17 09:03:12,531 : kivy : Python: v3.9.13 (tags/v3.9.13:6de2ca5, May 17 2022, 16:36:42) [MSC v.1929 64 bit (AMD64)]
+2025-12-17 09:03:12,538 : kivy : Python: Interpreter at "C:\Users\Julie\Desktop\nmpfenv\Scripts\python.exe"
+2025-12-17 09:03:12,570 : kivy : Factory: 190 symbols loaded
+2025-12-17 09:03:12,902 : kivy : ImageLoaderFFPy: Using ffpyplayer 4.5.1
+2025-12-17 09:03:12,903 : kivy : Image: Providers: img_tex, img_dds, img_sdl2, img_pil, img_ffpyplayer 
+2025-12-17 09:03:13,306 : kivy : VideoGstplayer: Using Gstreamer 1.18.5.0
+2025-12-17 09:03:13,306 : kivy : Video: Provider: gstplayer
+2025-12-17 09:03:13,370 : root : Loading MPF-MC controller
+2025-12-17 09:03:13,398 : YamlMultifileConfigLoader : Machine config file #1: config
+2025-12-17 09:03:13,400 : ConfigProcessor : Config file in cache changed: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\config\config
+2025-12-17 09:03:13,401 : ConfigProcessor : Loading config from file C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpfmc\mcconfig.yaml.
+2025-12-17 09:03:13,416 : ConfigProcessor : Loading config: C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpfmc\mcconfig.yaml
+2025-12-17 09:03:13,416 : ConfigProcessor : Loading config from file C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\config\config.
+2025-12-17 09:03:13,421 : ConfigProcessor : Loading config: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\config\config

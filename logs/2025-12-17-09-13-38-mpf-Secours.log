@@ -1,0 +1,132 @@
+2025-12-17 09:13:38,825 : INFO : root : Loading config.
+2025-12-17 09:13:38,839 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2025-12-17 09:13:38,841 : WARNING : ConfigProcessor : Config file in cache changed: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\config\config.yaml
+2025-12-17 09:13:38,841 : INFO : ConfigProcessor : Loading config from file C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\mpfconfig.yaml.
+2025-12-17 09:13:38,863 : INFO : ConfigProcessor : Loading config: C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\mpfconfig.yaml
+2025-12-17 09:13:38,868 : INFO : ConfigProcessor : Loading config from file C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\config\config.yaml.
+2025-12-17 09:13:38,888 : INFO : ConfigProcessor : Loading config: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\config\config.yaml
+2025-12-17 09:13:38,892 : INFO : ConfigProcessor : Config file cache created: C:\Users\Julie\AppData\Local\Temp\8c3867672ce632ff0216866e56bf7abb.mpf_cache
+2025-12-17 09:13:39,171 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\b35183a2bf7fe1628e41e13e202ac26c.mpf_cache
+2025-12-17 09:13:39,173 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\2e0d296307649cdcf8c06989fc8ff247.mpf_cache
+2025-12-17 09:13:39,175 : INFO : Machine : Mission Pinball Framework Core Engine v0.57.3
+2025-12-17 09:13:39,175 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': False, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2025-12-17-09-13-38-mpf-Secours.log', 'pause': False, 'production': False, 'text_ui': True, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': 'virtual', 'syslog_address': None, 'mc_file_name': None, 'no_sound': False}
+2025-12-17 09:13:39,175 : INFO : Machine : MPF path: C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf
+2025-12-17 09:13:39,175 : INFO : Machine : Machine path: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A
+2025-12-17 09:13:39,175 : INFO : Machine : Platform: win32
+2025-12-17 09:13:39,175 : INFO : Machine : Python executable location: C:\Users\Julie\Desktop\nmpfenv\Scripts\python.exe
+2025-12-17 09:13:39,175 : INFO : Machine : Python version: 3.9.13 (64-bit)
+2025-12-17 09:13:39,179 : INFO : Machine : Initializing MPF...
+2025-12-17 09:13:39,874 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2025-12-17 09:13:39,984 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2025-12-17 09:13:39,985 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.57.3', 'prev_value': None, 'change': True}
+2025-12-17 09:13:39,985 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.57.3, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2025-12-17 09:13:39,985 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.9.13', 'prev_value': None, 'change': True}
+2025-12-17 09:13:40,009 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-10-10.0.26200-SP0', 'prev_value': None, 'change': True}
+2025-12-17 09:13:40,009 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2025-12-17 09:13:40,009 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '10', 'prev_value': None, 'change': True}
+2025-12-17 09:13:40,010 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26200', 'prev_value': None, 'change': True}
+2025-12-17 09:13:40,010 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2025-12-17 09:13:40,010 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2025-12-17 09:13:40,041 : ERROR : asyncio : Task exception was never retrieved
+future: <Task finished name='Task-24' coro=<SystemWideDevice.device_added_system_wide() done, defined at C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\system_wide_device.py:15> exception=ConfigFileError('No path to trough but device is tagged as drain')>
+Traceback (most recent call last):
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\system_wide_device.py", line 17, in device_added_system_wide
+    await self._initialize()
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\devices\ball_device\ball_device.py", line 90, in _initialize
+    self._configure_targets()
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\devices\ball_device\ball_device.py", line 365, in _configure_targets
+    self._validate_config()
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\devices\ball_device\ball_device.py", line 344, in _validate_config
+    self.raise_config_error("No path to trough but device is tagged as drain", 11)
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\logging.py", line 174, in raise_config_error
+    raise ConfigFileError(msg, error_no, self.log.name if self.log else "", context, self._url_base) \
+mpf.exceptions.config_file_error.ConfigFileError: Config File Error in ball_device.bd_through: No path to trough but device is tagged as drain Error Code: CFE-ball_device-11 (https://missionpinball.org/logs)
+2025-12-17 09:13:40,105 : INFO : EventManager : Event: ======'init_phase_2'====== Args={}
+2025-12-17 09:13:40,105 : INFO : Machine : Starting the main run loop with active modes: []
+2025-12-17 09:13:40,106 : WARNING : Machine : Attract mode is not active, game will not be playable. Please check your attract mode configuration.
+2025-12-17 09:13:40,107 : INFO : Machine : Shutting down...
+2025-12-17 09:13:40,108 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2025-12-17 09:13:40,112 : INFO : ball_device.bd_plunger : BCH: Initial count: 0
+2025-12-17 09:13:40,113 : INFO : ball_device.bd_plunger : State: idle
+2025-12-17 09:13:40,134 : INFO : EventManager : Event: ======'init_phase_3'====== Args={}
+2025-12-17 09:13:40,139 : INFO : EventManager : Event: ======'init_phase_4'====== Args={}
+2025-12-17 09:13:40,140 : ERROR : asyncio : Exception in callback Util.raise_exceptions(<Task finishe...e 'counter'")>) at C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\utility_functions.py:790
+handle: <Handle Util.raise_exceptions(<Task finishe...e 'counter'")>) at C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\utility_functions.py:790>
+Traceback (most recent call last):
+  File "C:\Program Files\Python39\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\utility_functions.py", line 798, in raise_exceptions
+    future.result()
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\ball_controller.py", line 90, in _add_new_balls_to_playfield
+    self.num_balls_known = await self._count_all_balls_in_devices()
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\ball_controller.py", line 129, in _count_all_balls_in_devices
+    futures.append(asyncio.ensure_future(device.ball_count_handler.counter.wait_for_count_stable()))
+AttributeError: 'NoneType' object has no attribute 'counter'
+2025-12-17 09:13:40,213 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_eject'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-17 09:13:40,214 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_shooter_lane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-17 09:13:40,215 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_2'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-17 09:13:40,216 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_1'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-17 09:13:40,216 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_button'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-17 09:13:40,217 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_4'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-17 09:13:40,217 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_button'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-17 09:13:40,218 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_6'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-17 09:13:40,219 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_start_button'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-17 09:13:40,219 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_5'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-17 09:13:40,220 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_3'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-17 09:13:40,220 : INFO : EventManager : Event: ======'machine_var_audits_events_game_started'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-17 09:13:40,221 : INFO : EventManager : Event: ======'machine_var_audits_events_game_ended'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2025-12-17 09:13:40,221 : INFO : EventManager : Event: ======'machine_var_audits_player_score'====== Args={'value': {'top': [], 'average': 0, 'total': 0}, 'prev_value': None, 'change': True}
+2025-12-17 09:13:40,222 : INFO : EventManager : Event: ======'init_phase_5'====== Args={}
+2025-12-17 09:13:40,223 : INFO : EventManager : Event: ======'init_done'====== Args={}
+2025-12-17 09:13:40,224 : INFO : EventManager : Event: ======'machine_reset_phase_1'====== Args={}
+2025-12-17 09:13:40,225 : INFO : EventManager : Event: ======'machine_reset_phase_2'====== Args={}
+2025-12-17 09:13:40,225 : INFO : EventManager : Event: ======'machine_reset_phase_3'====== Args={}
+2025-12-17 09:13:40,226 : INFO : EventManager : Event: ======'reset_complete'====== Args={}
+2025-12-17 09:13:40,227 : INFO : EventManager : Event: ======'mode_attract_will_start'====== Args={}
+2025-12-17 09:13:40,228 : INFO : EventManager : Event: ======'mode_attract_starting'====== Args={}
+2025-12-17 09:13:40,228 : INFO : Mode.attract : Will not start because machine is shutting down.
+2025-12-17 09:13:40,230 : ERROR : asyncio : Task was destroyed but it is pending!
+task: <Task pending name='Task-52' coro=<IocpProactor.accept.<locals>.accept_coro() running at C:\Program Files\Python39\lib\asyncio\windows_events.py:571> wait_for=<_OverlappedFuture cancelled>>
+2025-12-17 09:13:40,231 : ERROR : Machine : Runtime Exception
+Traceback (most recent call last):
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\machine.py", line 808, in _run_loop
+    raise self._exception['exception']
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\system_wide_device.py", line 17, in device_added_system_wide
+    await self._initialize()
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\devices\ball_device\ball_device.py", line 90, in _initialize
+    self._configure_targets()
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\devices\ball_device\ball_device.py", line 365, in _configure_targets
+    self._validate_config()
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\devices\ball_device\ball_device.py", line 344, in _validate_config
+    self.raise_config_error("No path to trough but device is tagged as drain", 11)
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\logging.py", line 174, in raise_config_error
+    raise ConfigFileError(msg, error_no, self.log.name if self.log else "", context, self._url_base) \
+mpf.exceptions.config_file_error.ConfigFileError: Config File Error in ball_device.bd_through: No path to trough but device is tagged as drain Error Code: CFE-ball_device-11 (https://missionpinball.org/logs)
+2025-12-17 09:17:11,805 : ERROR : root : 
+Traceback (most recent call last):
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\machine.py", line 808, in _run_loop
+    raise self._exception['exception']
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\system_wide_device.py", line 17, in device_added_system_wide
+    await self._initialize()
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\devices\ball_device\ball_device.py", line 90, in _initialize
+    self._configure_targets()
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\devices\ball_device\ball_device.py", line 365, in _configure_targets
+    self._validate_config()
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\devices\ball_device\ball_device.py", line 344, in _validate_config
+    self.raise_config_error("No path to trough but device is tagged as drain", 11)
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\logging.py", line 174, in raise_config_error
+    raise ConfigFileError(msg, error_no, self.log.name if self.log else "", context, self._url_base) \
+mpf.exceptions.config_file_error.ConfigFileError: Config File Error in ball_device.bd_through: No path to trough but device is tagged as drain Error Code: CFE-ball_device-11 (https://missionpinball.org/logs)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\commands\game.py", line 240, in __init__
+    self.machine.run()
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\machine.py", line 704, in run
+    self._run_loop()
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\machine.py", line 811, in _run_loop
+    report_crash(self._exception['exception'], "exception_during_run", self.config)
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\crash_reporter.py", line 236, in report_crash
+    response = input("Do you want to report the crash to the MPF team (yes/no/show)? ")
+EOFError
