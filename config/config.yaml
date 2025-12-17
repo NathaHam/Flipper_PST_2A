@@ -24,12 +24,42 @@ slides:
 slide_player:
   init_done: welcome_slide
   mode_attract_started: attract_started
+  ball_started:
+    widgets:
+      type: text
+      text: PLAYER (number) BALL (ball)
   
 keyboard:
   'a':
     switch: s_left_button
-  z:
+  'z':
     switch: s_right_button
+  's':
+    switch: s_start_button
+  'q':
+    switch: s_right_inlane
+  
+  '1':
+    switch: s_through_ball_1
+    toggle: true
+  '2':
+    switch: s_through_ball_2
+    toggle: true
+  '3':
+    switch: s_through_ball_3
+    toggle: true
+  '4':
+    switch: s_through_ball_4
+    toggle: true
+  '5':
+    switch: s_through_ball_5
+    toggle: true
+  '6':
+    switch: s_through_ball_6
+    toggle: true
+  'p':
+    switch: s_shooter_lane
+    toggle: true
   
 hardware:
   platform: p3_roc
@@ -38,41 +68,46 @@ p_roc:
 
 switches:
      
-   s_through_ball_1: #octo
-     number: A0-B0-0
-     type: NC
+  s_through_ball_1: #opto
+    number: A0-B0-0
+    type: NC
    
-   s_through_ball_2:
-     number: A0-B0-1
+  s_through_ball_2:
+    number: A0-B0-1
    
-   s_through_ball_3:
-     number: A0-B0-2
+  s_through_ball_3:
+    number: A0-B0-2
    
-   s_through_ball_4:
-     number: A0-B0-3
+  s_through_ball_4:
+    number: A0-B0-3
    
-   s_through_ball_5:
-     number: A0-B0-4
+  s_through_ball_5:
+    number: A0-B0-4
    
-   s_through_ball_6:
-     number: A0-B0-5
+  s_through_ball_6:
+    number: A0-B0-5
    
-   s_through_eject: #octo
-     number: A0-B0-6
-     type: NC
+  s_through_eject: #opto
+    number: A0-B0-6
+    type: NC
    
-   s_shooter_lane:
-     number: A0-B0-7
+  s_shooter_lane:
+    number: A0-B0-7
    
-   s_left_button:
-     number: A0-B1-0
+  s_left_button:
+    number: A0-B1-0
    
-   s_right_button:
-     number: A0-B1-1
+  s_right_button:
+    number: A0-B1-1
    
-   s_start_button:
-     number: A0-B1-2
-
+  s_start_button:
+    number: A0-B1-2
+    tags: start
+  
+  s_right_inlane:
+    number: A1-B0-1 #à corriger
+    tags: playfield_active
+  
 virtual_platform_start_active_switches: s_through_ball_1,s_through_ball_2,s_through_ball_3,s_through_ball_4,s_through_ball_5,s_through_ball_6,s_through_eject
 
      
@@ -115,7 +150,7 @@ flippers:
 
 ball_devices:
   bd_through:
-    ball_switches: s_through_ball_1, s_through_ball_2, s_through_ball_3, s_through_ball_4, s_through_ball_5, s_through_ball_6, s_through_eject
+    ball_switches: s_through_ball_1, s_through_ball_2, s_through_ball_3, s_through_ball_4, s_through_ball_5, s_through_ball_6,s_through_eject
     eject_coil: c_ball_through
     tags: trough, home #, drain
     jam_switch: s_through_eject
