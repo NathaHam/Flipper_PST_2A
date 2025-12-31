@@ -28,7 +28,7 @@ slide_player:
     widgets:
       type: text
       text: PLAYER (number) BALL (ball)
-  
+
 keyboard:
   'a':
     switch: s_left_button
@@ -164,6 +164,7 @@ ball_devices:
     eject_coil_jam_pulse: 15ms
     #eject_target: bd_plunger
     eject_timeouts: 3s
+    debug: true
   
   bd_plunger:
     ball_switches: s_shooter_lane
