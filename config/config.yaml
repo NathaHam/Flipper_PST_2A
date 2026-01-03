@@ -137,8 +137,18 @@ coils:
   c_auto_launch:
     number: A2-B0-2
     label: "Auto-launch Coil"
+  
+  c_left_slingshot:
+    number: A2-B0-0
+    label: "Left slingshot"
+  
+  c_right_slingshot:
+    number: A2-B0-5
+    label: "Right slingshot"
 
-    
+
+
+
 playfields:
   playfield:
     default_source_device: none
