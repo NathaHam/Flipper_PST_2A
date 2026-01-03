@@ -107,6 +107,12 @@ switches:
     number: A1-B0-1 #à corriger
     tags: playfield_active
   
+  s_left_slingshot:
+    number: A0-B1-3
+  
+  s_right_slingshot:
+    number: A0-B1-4
+  
 virtual_platform_start_active_switches: 
   - s_through_ball_1
   - s_through_ball_2
@@ -146,6 +152,15 @@ coils:
     number: A2-B0-5
     label: "Right slingshot"
 
+
+autofire_coils:
+  left_slingshot:
+    coil: c_left_slingshot
+    switch: s_left_slingshot
+  
+  right_slingshot:
+    coil: c_right_slingshot
+    switch: s_right_slingshot
 
 
 
