@@ -1,0 +1,164 @@
+2026-01-19 10:03:11,230 : INFO : root : Loading config.
+2026-01-19 10:03:11,254 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2026-01-19 10:03:11,254 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\8c3867672ce632ff0216866e56bf7abb.mpf_cache
+2026-01-19 10:03:11,438 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\b35183a2bf7fe1628e41e13e202ac26c.mpf_cache
+2026-01-19 10:03:11,466 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\2e0d296307649cdcf8c06989fc8ff247.mpf_cache
+2026-01-19 10:03:11,485 : INFO : Machine : Mission Pinball Framework Core Engine v0.57.3
+2026-01-19 10:03:11,485 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': False, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2026-01-19-10-03-11-mpf-Secours.log', 'pause': False, 'production': False, 'text_ui': True, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': None, 'syslog_address': None, 'mc_file_name': None, 'no_sound': False}
+2026-01-19 10:03:11,485 : INFO : Machine : MPF path: C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf
+2026-01-19 10:03:11,485 : INFO : Machine : Machine path: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A
+2026-01-19 10:03:11,485 : INFO : Machine : Platform: win32
+2026-01-19 10:03:11,485 : INFO : Machine : Python executable location: C:\Users\Julie\Desktop\nmpfenv\Scripts\python.exe
+2026-01-19 10:03:11,485 : INFO : Machine : Python version: 3.9.13 (64-bit)
+2026-01-19 10:03:11,488 : INFO : Machine : Initializing MPF...
+2026-01-19 10:03:12,147 : INFO : P-Roc : Connecting to P-ROC
+2026-01-19 10:03:12,275 : INFO : P-Roc : Successfully connected to P-ROC/P3-ROC. Firmware Version: 2. Firmware Revision: 18. Hardware Board ID: 3
+2026-01-19 10:03:12,365 : INFO : EventManager : Event: ======'machine_var_p_roc_version'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,365 : INFO : EventManager : Event: ======'machine_var_p_roc_revision'====== Args={'value': 18, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,365 : INFO : EventManager : Event: ======'machine_var_p_roc_hardware_version'====== Args={'value': 3, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,367 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,482 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,482 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.57.3', 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,482 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.57.3, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,482 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.9.13', 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,507 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-10-10.0.26200-SP0', 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,507 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,507 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '10', 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,507 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26200', 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,507 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,507 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2026-01-19 10:03:12,549 : INFO : EventManager : Event: ======'init_phase_2'====== Args={}
+2026-01-19 10:03:12,578 : INFO : SwitchController : Found active switch: (0, <Platform.P3-ROC>) <switch.s_through_ball_1>
+2026-01-19 10:03:12,578 : INFO : SwitchController : Found active switch: (6, <Platform.P3-ROC>) <switch.s_through_eject>
+2026-01-19 10:03:12,582 : INFO : ball_device.bd_through : BCH: Initial count: 2
+2026-01-19 10:03:12,582 : INFO : ball_device.bd_through : State: idle
+2026-01-19 10:03:12,582 : INFO : ball_device.bd_plunger : BCH: Initial count: 0
+2026-01-19 10:03:12,582 : INFO : ball_device.bd_plunger : State: idle
+2026-01-19 10:03:12,624 : INFO : EventManager : Event: ======'init_phase_3'====== Args={}
+2026-01-19 10:03:12,672 : INFO : EventManager : Event: ======'init_phase_4'====== Args={}
+2026-01-19 10:03:12,674 : INFO : BallController : Initial balls found: 2
+2026-01-19 10:03:12,674 : INFO : EventManager : Event: ======'machine_var_audits_events_game_ended'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,674 : INFO : EventManager : Event: ======'machine_var_audits_events_game_started'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,674 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_button'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,674 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_slingshot'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,674 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_button'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,674 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_inlane'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,674 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_slingshot'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,674 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_shooter_lane'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,674 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_start_button'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,674 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_1'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,674 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_2'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,674 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_3'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,674 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_4'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,674 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_5'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,674 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_6'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,674 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_eject'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,674 : INFO : EventManager : Event: ======'machine_var_audits_player_score'====== Args={'value': {'average': 0, 'top': [], 'total': 0}, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,674 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_button'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,674 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_slingshot'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,674 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_button'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,674 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_inlane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,674 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_slingshot'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,674 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_shooter_lane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,674 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_start_button'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,674 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_1'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,674 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_2'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,674 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_3'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,674 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_4'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,674 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_5'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,674 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_6'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,674 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_eject'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-01-19 10:03:12,674 : INFO : EventManager : Event: ======'init_phase_5'====== Args={}
+2026-01-19 10:03:12,764 : INFO : ball_device.bd_through : BCH: Count is unstable. Trying to reorder balls.
+2026-01-19 10:03:12,765 : WARNING : ball_device.bd_through : Cannot reorder device because eject_coil_reorder_pulse is not configured
+2026-01-19 10:03:12,765 : INFO : ball_device.bd_through : BCH: Repulse done. Waiting for balls to settle.
+2026-01-19 10:03:12,765 : INFO : ball_device.bd_through : BCH: Reordered count: 2
+2026-01-19 10:03:12,765 : INFO : EventManager : Event: ======'init_done'====== Args={}
+2026-01-19 10:03:12,767 : INFO : EventManager : Event: ======'machine_reset_phase_1'====== Args={}
+2026-01-19 10:03:12,768 : INFO : EventManager : Event: ======'machine_reset_phase_2'====== Args={}
+2026-01-19 10:03:12,768 : INFO : EventManager : Event: ======'machine_reset_phase_3'====== Args={}
+2026-01-19 10:03:12,772 : INFO : EventManager : Event: ======'reset_complete'====== Args={}
+2026-01-19 10:03:12,772 : INFO : EventManager : Event: ======'mode_attract_will_start'====== Args={}
+2026-01-19 10:03:12,772 : INFO : EventManager : Event: ======'mode_attract_starting'====== Args={}
+2026-01-19 10:03:12,772 : INFO : Mode.attract : Started. Priority: 10
+2026-01-19 10:03:12,772 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-01-19 10:03:12,772 : INFO : EventManager : Event: ======'mode_attract_started'====== Args={}
+2026-01-19 10:03:12,772 : INFO : EventManager : Event: ======'collecting_balls_complete'====== Args={}
+2026-01-19 10:03:12,839 : INFO : Machine : Starting the main run loop with active modes: [<Mode.attract>]
+2026-01-19 10:03:14,509 : INFO : SwitchController : <<<<<<< 's_start_button' active >>>>>>>
+2026-01-19 10:03:14,759 : INFO : SwitchController : <<<<<<< 's_start_button' inactive >>>>>>>
+2026-01-19 10:03:14,760 : INFO : EventManager : Event: ======'request_to_start_game'====== Args={}
+2026-01-19 10:03:14,760 : INFO : EventManager : Event: ======'game_start'====== Args={'buttons': [], 'hold_time': 0.25}
+2026-01-19 10:03:14,761 : INFO : EventManager : Event: ======'mode_game_will_start'====== Args={'buttons': [], 'hold_time': 0.25}
+2026-01-19 10:03:14,761 : INFO : EventManager : Event: ======'mode_game_starting'====== Args={'buttons': [], 'hold_time': 0.25}
+2026-01-19 10:03:14,761 : INFO : EventManager : Event: ======'mode_attract_will_stop'====== Args={}
+2026-01-19 10:03:14,761 : INFO : EventManager : Event: ======'mode_attract_stopping'====== Args={}
+2026-01-19 10:03:14,761 : INFO : Mode.attract : Stopped.
+2026-01-19 10:03:14,761 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-01-19 10:03:14,761 : INFO : EventManager : Event: ======'mode_attract_stopped'====== Args={}
+2026-01-19 10:03:14,761 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'attract'}
+2026-01-19 10:03:14,761 : INFO : Mode.game : Started. Priority: 20
+2026-01-19 10:03:14,761 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-01-19 10:03:14,762 : INFO : EventManager : Event: ======'mode_game_started'====== Args={'buttons': [], 'hold_time': 0.25}
+2026-01-19 10:03:14,775 : INFO : EventManager : Event: ======'game_will_start'====== Args={}
+2026-01-19 10:03:14,777 : INFO : EventManager : Event: ======'game_starting'====== Args={'game': <Mode.game>}
+2026-01-19 10:03:14,779 : INFO : EventManager : Unordered handler for class <Auditor> on event game_ended with priority 1. Handlers: [RegisteredHandler(callback=<bound method Auditor.disable of <Auditor>>, priority=1, kwargs={}, key=UUID('3f3380f2-b353-4e81-8cf5-15f9d76990fe'), condition=None, blocking_facility=None), RegisteredHandler(callback=<bound method Auditor._save_audits of <Auditor>>, priority=1, kwargs={}, key=UUID('d13ed1d4-f9ed-418e-af6a-734fa6e7b22a'), condition=None, blocking_facility=None)]. The order of those handlers is not defined and they will be executed in random order. This might lead to race conditions and potential bugs.
+2026-01-19 10:03:14,779 : INFO : EventManager : Event: ======'player_add_request'====== Args={}
+2026-01-19 10:03:14,779 : INFO : EventManager : Event: ======'player_will_add'====== Args={'number': 1}
+2026-01-19 10:03:14,779 : INFO : EventManager : Event: ======'player_adding'====== Args={'player': <Player 1>, 'number': 1}
+2026-01-19 10:03:14,779 : INFO : EventManager : Event: ======'player_added'====== Args={'player': <Player 1>, 'num': 1}
+2026-01-19 10:03:14,779 : INFO : Mode.game : Player added successfully. Total players: 1
+2026-01-19 10:03:14,779 : INFO : EventManager : Event: ======'player_index'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-01-19 10:03:14,781 : INFO : EventManager : Event: ======'player_number'====== Args={'value': 1, 'prev_value': 1, 'change': 0, 'player_num': 1}
+2026-01-19 10:03:14,781 : INFO : EventManager : Event: ======'player_score'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-01-19 10:03:14,782 : INFO : EventManager : Event: ======'game_started'====== Args={}
+2026-01-19 10:03:14,797 : INFO : EventManager : Event: ======'player_turn_will_start'====== Args={'player': <Player 1>, 'number': 1}
+2026-01-19 10:03:14,797 : INFO : EventManager : Event: ======'player_turn_starting'====== Args={'player': <Player 1>, 'number': 1}
+2026-01-19 10:03:14,797 : INFO : EventManager : Event: ======'player_ball'====== Args={'value': 1, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-01-19 10:03:14,797 : INFO : EventManager : Event: ======'player_turn_started'====== Args={'player': <Player 1>, 'number': 1}
+2026-01-19 10:03:14,799 : INFO : EventManager : Event: ======'ball_will_start'====== Args={'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-01-19 10:03:14,802 : INFO : EventManager : Event: ======'ball_starting'====== Args={'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-01-19 10:03:14,802 : INFO : EventManager : Event: ======'balls_in_play'====== Args={'balls': 1}
+2026-01-19 10:03:14,804 : INFO : EventManager : Event: ======'ball_started'====== Args={'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-01-19 10:03:14,807 : INFO : EventManager : Event: ======'single_player_ball_started'====== Args={}
+2026-01-19 10:03:14,807 : INFO : EventManager : Event: ======'ball_start_target'====== Args={'target': 'playfield'}
+2026-01-19 10:03:14,807 : ERROR : asyncio : Exception in callback AsyncMode._mode_ended(<Task finishe... playfield?')>)
+handle: <Handle AsyncMode._mode_ended(<Task finishe... playfield?')>)>
+Traceback (most recent call last):
+  File "C:\Program Files\Python39\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\async_mode.py", line 48, in _mode_ended
+    future.result()
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\modes\game\code\game.py", line 91, in _run
+    await self._run_ball()
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\modes\game\code\game.py", line 108, in _run_ball
+    await self._start_ball(is_extra_ball)
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\modes\game\code\game.py", line 402, in _start_ball
+    self.machine.playfields[result["target"]].add_ball(player_controlled=True)
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\devices\playfield.py", line 237, in add_ball
+    self.raise_config_error("Missing a source device to request a ball. Did you define a default_source_device "
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\logging.py", line 174, in raise_config_error
+    raise ConfigFileError(msg, error_no, self.log.name if self.log else "", context, self._url_base) \
+mpf.exceptions.config_file_error.ConfigFileError: Config File Error in playfield.playfield: Missing a source device to request a ball. Did you define a default_source_device in your playfield? Error Code: CFE-playfield-1 (https://missionpinball.org/logs)
+2026-01-19 10:03:14,822 : INFO : Machine : Shutting down...
+2026-01-19 10:03:14,824 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2026-01-19 10:03:14,828 : ERROR : Machine : Runtime Exception
+Traceback (most recent call last):
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\machine.py", line 808, in _run_loop
+    raise self._exception['exception']
+  File "C:\Program Files\Python39\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\async_mode.py", line 48, in _mode_ended
+    future.result()
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\modes\game\code\game.py", line 91, in _run
+    await self._run_ball()
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\modes\game\code\game.py", line 108, in _run_ball
+    await self._start_ball(is_extra_ball)
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\modes\game\code\game.py", line 402, in _start_ball
+    self.machine.playfields[result["target"]].add_ball(player_controlled=True)
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\devices\playfield.py", line 237, in add_ball
+    self.raise_config_error("Missing a source device to request a ball. Did you define a default_source_device "
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\logging.py", line 174, in raise_config_error
+    raise ConfigFileError(msg, error_no, self.log.name if self.log else "", context, self._url_base) \
+mpf.exceptions.config_file_error.ConfigFileError: Config File Error in playfield.playfield: Missing a source device to request a ball. Did you define a default_source_device in your playfield? Error Code: CFE-playfield-1 (https://missionpinball.org/logs)
+2026-01-19 10:05:05,515 : INFO : root : MPF run loop ended.
