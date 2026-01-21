@@ -1,0 +1,341 @@
+2026-01-21 17:20:00,129 : kivy : deps: Successfully imported "kivy_deps.gstreamer" 0.3.3
+2026-01-21 17:20:00,145 : kivy : deps: Successfully imported "kivy_deps.angle" 0.3.3
+2026-01-21 17:20:00,145 : kivy : deps: Successfully imported "kivy_deps.glew" 0.3.1
+2026-01-21 17:20:00,145 : kivy : deps: Successfully imported "kivy_deps.sdl2" 0.6.0
+2026-01-21 17:20:00,145 : kivy : Kivy: v2.2.1
+2026-01-21 17:20:00,145 : kivy : Kivy: Installed at "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\kivy\__init__.py"
+2026-01-21 17:20:00,145 : kivy : Python: v3.9.13 (tags/v3.9.13:6de2ca5, May 17 2022, 16:36:42) [MSC v.1929 64 bit (AMD64)]
+2026-01-21 17:20:00,145 : kivy : Python: Interpreter at "C:\Users\Julie\Desktop\nmpfenv\Scripts\python.exe"
+2026-01-21 17:20:00,176 : kivy : Factory: 190 symbols loaded
+2026-01-21 17:20:00,574 : kivy : ImageLoaderFFPy: Using ffpyplayer 4.5.1
+2026-01-21 17:20:00,575 : kivy : Image: Providers: img_tex, img_dds, img_sdl2, img_pil, img_ffpyplayer 
+2026-01-21 17:20:00,991 : kivy : VideoGstplayer: Using Gstreamer 1.18.5.0
+2026-01-21 17:20:00,991 : kivy : Video: Provider: gstplayer
+2026-01-21 17:20:01,061 : root : Loading MPF-MC controller
+2026-01-21 17:20:01,093 : YamlMultifileConfigLoader : Machine config file #1: config
+2026-01-21 17:20:01,094 : ConfigProcessor : Config file in cache changed: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\config\config
+2026-01-21 17:20:01,095 : ConfigProcessor : Loading config from file C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpfmc\mcconfig.yaml.
+2026-01-21 17:20:01,111 : ConfigProcessor : Loading config: C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpfmc\mcconfig.yaml
+2026-01-21 17:20:01,112 : ConfigProcessor : Loading config from file C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\config\config.
+2026-01-21 17:20:01,123 : ConfigProcessor : Loading config: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\config\config
+2026-01-21 17:20:01,125 : ConfigProcessor : Config file cache created: C:\Users\Julie\AppData\Local\Temp\ddff26b76128dcc82bd11bda56e7bb01.mpf_cache
+2026-01-21 17:20:01,127 : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\aec98020908bf7913aab6c900ad964f8.mpf_cache
+2026-01-21 17:20:01,128 : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\2e0d296307649cdcf8c06989fc8ff247.mpf_cache
+2026-01-21 17:20:01,129 : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\83a83f87c71f8f0155be3e4274995f15.mpf_cache
+2026-01-21 17:20:01,130 : mpfmc : Mission Pinball Framework Media Controller (MPF-MC) v0.57.1. Requires MPF v0.57.0 or newer.
+2026-01-21 17:20:01,131 : mpfmc : Found MPF v0.57.3
+2026-01-21 17:20:01,131 : mpfmc : Machine path: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A
+2026-01-21 17:20:01,131 : mpfmc : Starting clock at 60.0Hz
+2026-01-21 17:20:01,164 : kivy : Text: Provider: sdl2
+2026-01-21 17:20:01,258 : kivy : Window: Provider: sdl2
+2026-01-21 17:20:01,781 : kivy : GL: Using the "OpenGL" graphics system
+2026-01-21 17:20:01,784 : kivy : GL: GLEW initialization succeeded
+2026-01-21 17:20:01,785 : kivy : GL: Backend used <glew>
+2026-01-21 17:20:01,785 : kivy : GL: OpenGL version <b'4.6.0 - Build 31.0.101.4255'>
+2026-01-21 17:20:01,785 : kivy : GL: OpenGL vendor <b'Intel'>
+2026-01-21 17:20:01,785 : kivy : GL: OpenGL renderer <b'Intel(R) Iris(R) Xe Graphics'>
+2026-01-21 17:20:01,785 : kivy : GL: OpenGL parsed version: 4, 6
+2026-01-21 17:20:01,785 : kivy : GL: Shading version <b'4.60 - Build 31.0.101.4255'>
+2026-01-21 17:20:01,785 : kivy : GL: Texture max size <16384>
+2026-01-21 17:20:01,786 : kivy : GL: Texture max units <32>
+2026-01-21 17:20:01,830 : kivy : Window: auto add sdl2 input provider
+2026-01-21 17:20:01,830 : kivy : Window: virtual keyboard not allowed, single mode, not docked
+2026-01-21 17:20:02,743 : AudioInterface : Initialized
+2026-01-21 17:20:02,743 : AudioInterface : Loaded SDL 2.26.4
+2026-01-21 17:20:02,743 : AudioInterface : Loaded SDL_Mixer 2.6.3
+2026-01-21 17:20:02,743 : AudioInterface : Loaded GStreamer 1.18.5.0
+2026-01-21 17:20:02,743 : AudioInterface : Loaded GLib 2.62.6
+2026-01-21 17:20:02,743 : AudioInterface : Settings requested - rate: 44100, channels: 1, buffer: 2048 samples
+2026-01-21 17:20:02,743 : AudioInterface : Settings in use - rate: 44100, channels: 1, buffer: 2048 samples (4096 bytes @ 2 bytes per sample)
+2026-01-21 17:20:02,744 : SoundSystem : Setting master volume to 0.0
+2026-01-21 17:20:02,744 : AudioInterface : Enabling audio playback
+2026-01-21 17:20:02,749 : kivy : Base: Start application main loop
+2026-01-21 17:20:02,750 : EventManager : Event: ======'display_window_initialized'====== Args={}
+2026-01-21 17:20:02,779 : mpfmc : Display: Setting 'window' as default display
+2026-01-21 17:20:02,802 : EventManager : Event: ======'displays_initialized'====== Args={}
+2026-01-21 17:20:02,806 : EventManager : Event: ======'slide_window_blank_created'====== Args={}
+2026-01-21 17:20:02,806 : EventManager : Event: ======'display_window_ready'====== Args={}
+2026-01-21 17:20:02,831 : EventManager : Event: ======'init_phase_1'====== Args={}
+2026-01-21 17:20:02,836 : EventManager : Event: ======'mc_ready'====== Args={}
+2026-01-21 17:20:02,836 : EventManager : Event: ======'init_phase_2'====== Args={}
+2026-01-21 17:20:02,840 : EventManager : Event: ======'init_phase_3'====== Args={}
+2026-01-21 17:20:02,842 : EventManager : Event: ======'init_phase_4'====== Args={}
+2026-01-21 17:20:02,843 : EventManager : Event: ======'init_phase_5'====== Args={}
+2026-01-21 17:20:02,843 : EventManager : Event: ======'init_done'====== Args={}
+2026-01-21 17:20:02,844 : MPF-MC BCP Server : Starting up on localhost port 5050
+2026-01-21 17:20:02,851 : MPF-MC BCP Server : Waiting for a connection...
+2026-01-21 17:20:02,858 : kivy : GL: NPOT texture support is available
+2026-01-21 17:20:02,860 : EventManager : Event: ======'slide_welcome_slide_created'====== Args={}
+2026-01-21 17:20:02,865 : EventManager : Event: ======'slide_welcome_slide_active'====== Args={}
+2026-01-21 17:20:02,876 : EventManager : Event: ======'client_disconnected'====== Args={'host': '127.0.0.1', 'port': 5050}
+2026-01-21 17:20:02,980 : MPF-MC BCP Server : Received connection from: 127.0.0.1:49679
+2026-01-21 17:20:02,988 : EventManager : Event: ======'client_connected'====== Args={'host': '127.0.0.1', 'port': 49679}
+2026-01-21 17:20:03,514 : EventManager : Event: ======'machine_var_p_roc_version'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,515 : EventManager : Event: ======'machine_var_p_roc_revision'====== Args={'value': 18, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,516 : EventManager : Event: ======'machine_var_p_roc_hardware_version'====== Args={'value': 3, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,517 : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,517 : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,517 : EventManager : Event: ======'machine_var_player1_score'====== Args={'value': 7000, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,518 : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.57.3', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,518 : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.57.3, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,518 : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.9.13', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,518 : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-10-10.0.26200-SP0', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,518 : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,518 : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '10', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,519 : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26200', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,519 : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,519 : EventManager : Event: ======'machine_var_mc_version'====== Args={'value': 'MPF-MC v0.57.1', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,519 : EventManager : Event: ======'machine_var_mc_extended_version'====== Args={'value': 'MPF-MC v0.57.1 (config_version=6, BCP v1.1,                      Requires MPF API compatibility v0.57.0 or newer)', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,519 : EventManager : Event: ======'machine_var_p_roc_version'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,519 : EventManager : Event: ======'machine_var_p_roc_revision'====== Args={'value': 18, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,519 : EventManager : Event: ======'machine_var_p_roc_hardware_version'====== Args={'value': 3, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,520 : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,520 : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,520 : EventManager : Event: ======'machine_var_player1_score'====== Args={'value': 7000, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,520 : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.57.3', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,520 : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.57.3, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,521 : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.9.13', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,521 : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-10-10.0.26200-SP0', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,521 : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,521 : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '10', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,521 : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26200', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,521 : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,521 : EventManager : Event: ======'machine_var_mc_version'====== Args={'value': 'MPF-MC v0.57.1', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,521 : EventManager : Event: ======'machine_var_mc_extended_version'====== Args={'value': 'MPF-MC v0.57.1 (config_version=6, BCP v1.1,                      Requires MPF API compatibility v0.57.0 or newer)', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,523 : EventManager : Event: ======'machine_var_p_roc_version'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,523 : EventManager : Event: ======'machine_var_p_roc_revision'====== Args={'value': 18, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,523 : EventManager : Event: ======'machine_var_p_roc_hardware_version'====== Args={'value': 3, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,525 : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,526 : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,526 : EventManager : Event: ======'machine_var_player1_score'====== Args={'value': 7000, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,526 : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.57.3', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,526 : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.57.3, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,526 : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.9.13', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,528 : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-10-10.0.26200-SP0', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,528 : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,528 : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '10', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,528 : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26200', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,528 : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,529 : EventManager : Event: ======'machine_var_mc_version'====== Args={'value': 'MPF-MC v0.57.1', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,529 : EventManager : Event: ======'machine_var_mc_extended_version'====== Args={'value': 'MPF-MC v0.57.1 (config_version=6, BCP v1.1,                      Requires MPF API compatibility v0.57.0 or newer)', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,529 : EventManager : Event: ======'machine_var_p_roc_version'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,529 : EventManager : Event: ======'machine_var_p_roc_revision'====== Args={'value': 18, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,529 : EventManager : Event: ======'machine_var_p_roc_hardware_version'====== Args={'value': 3, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,529 : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,529 : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,529 : EventManager : Event: ======'machine_var_player1_score'====== Args={'value': 7000, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,529 : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.57.3', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,530 : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.57.3, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,530 : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.9.13', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,530 : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-10-10.0.26200-SP0', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,530 : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,530 : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '10', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,530 : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26200', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,530 : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,530 : EventManager : Event: ======'machine_var_mc_version'====== Args={'value': 'MPF-MC v0.57.1', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,530 : EventManager : Event: ======'machine_var_mc_extended_version'====== Args={'value': 'MPF-MC v0.57.1 (config_version=6, BCP v1.1,                      Requires MPF API compatibility v0.57.0 or newer)', 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,530 : SoundSystem : Setting master volume to 0.5
+2026-01-21 17:20:03,530 : SoundSystem : Setting master volume to 0.5
+2026-01-21 17:20:03,530 : SoundSystem : Setting master volume to 0.5
+2026-01-21 17:20:03,531 : SoundSystem : Setting master volume to 0.5
+2026-01-21 17:20:03,669 : EventManager : Event: ======'machine_var_audits_events_game_ended'====== Args={'value': 11, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,670 : EventManager : Event: ======'machine_var_audits_events_game_started'====== Args={'value': 39, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,671 : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_button'====== Args={'value': 10, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,671 : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_slingshot'====== Args={'value': 3, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,671 : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_inlane'====== Args={'value': 39, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,671 : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_slingshot'====== Args={'value': 3, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,671 : EventManager : Event: ======'machine_var_audits_missing_switches_s_start_button'====== Args={'value': 3, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,671 : EventManager : Event: ======'machine_var_audits_player_score'====== Args={'value': {'average': 636, 'top': [7000, 0, 0, 0, 0, 0, 0, 0, 0, 0], 'total': 11}, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,671 : EventManager : Event: ======'machine_var_audits_switches_s_left_button'====== Args={'value': 257, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,671 : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 21, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,671 : EventManager : Event: ======'machine_var_audits_switches_s_left_slingshot'====== Args={'value': 67, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,671 : EventManager : Event: ======'machine_var_audits_switches_s_right_button'====== Args={'value': 240, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,671 : EventManager : Event: ======'machine_var_audits_switches_s_right_inlane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,672 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 68, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,672 : EventManager : Event: ======'machine_var_audits_switches_s_right_slingshot'====== Args={'value': 47, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,672 : EventManager : Event: ======'machine_var_audits_switches_s_shooter_lane'====== Args={'value': 60, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,672 : EventManager : Event: ======'machine_var_audits_switches_s_start_button'====== Args={'value': 99, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,672 : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_1'====== Args={'value': 71, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,672 : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_2'====== Args={'value': 55, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,672 : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_3'====== Args={'value': 55, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,672 : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_4'====== Args={'value': 50, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,672 : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_5'====== Args={'value': 48, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,672 : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_6'====== Args={'value': 69, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,672 : EventManager : Event: ======'machine_var_audits_switches_s_through_eject'====== Args={'value': 63, 'prev_value': None, 'change': True}
+2026-01-21 17:20:03,744 : EventManager : Event: ======'slides_play'====== Args={'settings': {'welcome_slide': {'target': None, 'background_color': [0.0, 0.0, 0.0, 1.0], 'priority': None, 'show': True, 'force': False, 'expire': None, 'slide': None, 'tokens': {}, 'action': 'play'}}, 'context': '_global', 'calling_context': 'init_done', 'priority': 0}
+2026-01-21 17:20:03,744 : EventManager : Event: ======'mc_reset_phase_1'====== Args={}
+2026-01-21 17:20:03,745 : EventManager : Event: ======'slide_welcome_slide_removed'====== Args={}
+2026-01-21 17:20:03,750 : EventManager : Event: ======'slide_welcome_slide_created'====== Args={}
+2026-01-21 17:20:03,751 : EventManager : Event: ======'mc_reset_phase_2'====== Args={}
+2026-01-21 17:20:03,752 : EventManager : Event: ======'mc_reset_phase_3'====== Args={}
+2026-01-21 17:20:03,752 : EventManager : Event: ======'mc_reset_complete'====== Args={}
+2026-01-21 17:20:03,754 : EventManager : Event: ======'slide_welcome_slide_active'====== Args={}
+2026-01-21 17:20:03,772 : EventManager : Event: ======'slides_play'====== Args={'settings': {'awesome_slide': {'widgets': [{'type': 'text', 'text': 'YOU ARE AWESOME', 'font_size': 50, '_default_settings': ['type', 'text', 'font_size'], 'x': None, 'y': None, 'anchor_x': 'center', 'anchor_y': 'center', 'round_anchor_x': None, 'round_anchor_y': None, 'opacity': 1.0, 'z': 0, 'reset_animations_events': {}, 'color': [1.0, 1.0, 1.0, 1.0], 'style': [], 'adjust_top': 0, 'adjust_bottom': 0, 'adjust_left': 0, 'adjust_right': 0, 'expire': None, 'key': None, 'widget': None, 'events_when_added': [], 'events_when_removed': [], 'bitmap_font': False, 'font_kerning': True, 'bold': False, 'italic': False, 'number_grouping': False, 'min_digits': 0, 'halign': 'center', 'valign': 'middle', 'rotation': 0, 'scale': 1.0, 'casing': None, 'outline_color': [1.0, 1.0, 1.0, 1.0], 'outline_width': 0, 'animations': None}], 'transition': {'type': 'push', 'duration': 1.0, 'direction': 'left', 'easing': 'out_quad'}, 'target': None, 'background_color': [0.0, 0.0, 0.0, 1.0], 'priority': None, 'show': True, 'force': False, 'expire': None, 'slide': None, 'tokens': {}, 'action': 'play'}}, 'context': 'show_1', 'calling_context': 0, 'priority': 10, 'show_tokens': {}, 'start_time': 181795.421}
+2026-01-21 17:20:03,780 : EventManager : Event: ======'slide_awesome_slide_created'====== Args={}
+2026-01-21 17:20:03,784 : EventManager : Event: ======'slide_awesome_slide_active'====== Args={}
+2026-01-21 17:20:06,722 : EventManager : Event: ======'game_started'====== Args={}
+2026-01-21 17:20:06,736 : EventManager : Event: ======'slides_clear'====== Args={'context': 'show_1'}
+2026-01-21 17:20:06,737 : EventManager : Event: ======'player_added'====== Args={'player': <Player 1>, 'num': 1}
+2026-01-21 17:20:06,737 : EventManager : Event: ======'player_index'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-01-21 17:20:06,737 : EventManager : Event: ======'player_number'====== Args={'value': 1, 'prev_value': 1, 'change': 0, 'player_num': 1}
+2026-01-21 17:20:06,737 : EventManager : Event: ======'player_score'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-01-21 17:20:06,738 : EventManager : Event: ======'slide_awesome_slide_removed'====== Args={}
+2026-01-21 17:20:06,739 : EventManager : Event: ======'slide_welcome_slide_active'====== Args={}
+2026-01-21 17:20:06,763 : EventManager : Event: ======'player_ball'====== Args={'value': 1, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-01-21 17:20:06,763 : EventManager : Event: ======'player_turn_start'====== Args={'number': 1, 'player': <Player 1>}
+2026-01-21 17:20:06,789 : EventManager : Event: ======'slides_play'====== Args={'settings': {'widgets': {'widgets': [{'type': 'text', 'text': '(score)', 'number_grouping': True, 'min_digits': 2, 'font_size': 100, '_default_settings': ['type', 'text', 'number_grouping', 'min_digits', 'font_size'], 'x': None, 'y': None, 'anchor_x': 'center', 'anchor_y': 'center', 'round_anchor_x': None, 'round_anchor_y': None, 'opacity': 1.0, 'z': 0, 'reset_animations_events': {}, 'color': [1.0, 1.0, 1.0, 1.0], 'style': [], 'adjust_top': 0, 'adjust_bottom': 0, 'adjust_left': 0, 'adjust_right': 0, 'expire': None, 'key': None, 'widget': None, 'events_when_added': [], 'events_when_removed': [], 'bitmap_font': False, 'font_kerning': True, 'bold': False, 'italic': False, 'halign': 'center', 'valign': 'middle', 'rotation': 0, 'scale': 1.0, 'casing': None, 'outline_color': [1.0, 1.0, 1.0, 1.0], 'outline_width': 0, 'animations': None}, {'type': 'text', 'text': 'PLAYER (number)', 'y': '10', 'x': '10', 'font_size': 50, 'anchor_x': 'left', 'anchor_y': 'bottom', '_default_settings': ['type', 'text', 'y', 'x', 'font_size', 'anchor_x', 'anchor_y'], 'round_anchor_x': None, 'round_anchor_y': None, 'opacity': 1.0, 'z': 0, 'reset_animations_events': {}, 'color': [1.0, 1.0, 1.0, 1.0], 'style': [], 'adjust_top': 0, 'adjust_bottom': 0, 'adjust_left': 0, 'adjust_right': 0, 'expire': None, 'key': None, 'widget': None, 'events_when_added': [], 'events_when_removed': [], 'bitmap_font': False, 'font_kerning': True, 'bold': False, 'italic': False, 'number_grouping': False, 'min_digits': 0, 'halign': 'center', 'valign': 'middle', 'rotation': 0, 'scale': 1.0, 'casing': None, 'outline_color': [1.0, 1.0, 1.0, 1.0], 'outline_width': 0, 'animations': None}, {'type': 'text', 'text': 'BALL (ball)', 'y': '10', 'x': 'right-10', 'anchor_x': 'right', 'anchor_y': 'bottom', 'font_size': 50, '_default_settings': ['type', 'text', 'y', 'x', 'anchor_x', 'anchor_y', 'font_size'], 'round_anchor_x': None, 'round_anchor_y': None, 'opacity': 1.0, 'z': 0, 'reset_animations_events': {}, 'color': [1.0, 1.0, 1.0, 1.0], 'style': [], 'adjust_top': 0, 'adjust_bottom': 0, 'adjust_left': 0, 'adjust_right': 0, 'expire': None, 'key': None, 'widget': None, 'events_when_added': [], 'events_when_removed': [], 'bitmap_font': False, 'font_kerning': True, 'bold': False, 'italic': False, 'number_grouping': False, 'min_digits': 0, 'halign': 'center', 'valign': 'middle', 'rotation': 0, 'scale': 1.0, 'casing': None, 'outline_color': [1.0, 1.0, 1.0, 1.0], 'outline_width': 0, 'animations': None}], 'target': None, 'background_color': [0.0, 0.0, 0.0, 1.0], 'priority': None, 'show': True, 'force': False, 'expire': None, 'slide': None, 'tokens': {}, 'action': 'play'}}, 'context': 'base', 'calling_context': 'mode_base_started', 'priority': 100, 'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-01-21 17:20:06,804 : EventManager : Event: ======'slide_base.slide_player-mode_base_started_created'====== Args={}
+2026-01-21 17:20:06,808 : EventManager : Event: ======'slide_base.slide_player-mode_base_started_active'====== Args={}
+2026-01-21 17:20:06,929 : EventManager : Event: ======'machine_var_audits_switches_s_through_eject'====== Args={'value': 64, 'prev_value': 63, 'change': 1}
+2026-01-21 17:20:07,140 : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_1'====== Args={'value': 72, 'prev_value': 71, 'change': 1}
+2026-01-21 17:20:07,178 : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_2'====== Args={'value': 56, 'prev_value': 55, 'change': 1}
+2026-01-21 17:20:07,190 : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_4'====== Args={'value': 51, 'prev_value': 50, 'change': 1}
+2026-01-21 17:20:07,191 : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_5'====== Args={'value': 49, 'prev_value': 48, 'change': 1}
+2026-01-21 17:20:07,191 : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_3'====== Args={'value': 56, 'prev_value': 55, 'change': 1}
+2026-01-21 17:20:07,392 : EventManager : Event: ======'machine_var_audits_switches_s_shooter_lane'====== Args={'value': 61, 'prev_value': 60, 'change': 1}
+2026-01-21 17:20:09,955 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 69, 'prev_value': 68, 'change': 1}
+2026-01-21 17:20:09,955 : EventManager : Event: ======'player_score'====== Args={'value': 1000, 'prev_value': 0, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:10,653 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 70, 'prev_value': 69, 'change': 1}
+2026-01-21 17:20:10,654 : EventManager : Event: ======'player_score'====== Args={'value': 2000, 'prev_value': 1000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:11,092 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 71, 'prev_value': 70, 'change': 1}
+2026-01-21 17:20:11,092 : EventManager : Event: ======'player_score'====== Args={'value': 3000, 'prev_value': 2000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:11,463 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 72, 'prev_value': 71, 'change': 1}
+2026-01-21 17:20:11,463 : EventManager : Event: ======'player_score'====== Args={'value': 4000, 'prev_value': 3000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:12,351 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 73, 'prev_value': 72, 'change': 1}
+2026-01-21 17:20:12,355 : EventManager : Event: ======'player_score'====== Args={'value': 5000, 'prev_value': 4000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:12,471 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 74, 'prev_value': 73, 'change': 1}
+2026-01-21 17:20:12,472 : EventManager : Event: ======'player_score'====== Args={'value': 6000, 'prev_value': 5000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:13,061 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 75, 'prev_value': 74, 'change': 1}
+2026-01-21 17:20:13,062 : EventManager : Event: ======'player_score'====== Args={'value': 7000, 'prev_value': 6000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:13,448 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 76, 'prev_value': 75, 'change': 1}
+2026-01-21 17:20:13,450 : EventManager : Event: ======'player_score'====== Args={'value': 8000, 'prev_value': 7000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:13,802 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 77, 'prev_value': 76, 'change': 1}
+2026-01-21 17:20:13,803 : EventManager : Event: ======'player_score'====== Args={'value': 9000, 'prev_value': 8000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:14,158 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 78, 'prev_value': 77, 'change': 1}
+2026-01-21 17:20:14,158 : EventManager : Event: ======'player_score'====== Args={'value': 10000, 'prev_value': 9000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:14,501 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 79, 'prev_value': 78, 'change': 1}
+2026-01-21 17:20:14,501 : EventManager : Event: ======'player_score'====== Args={'value': 11000, 'prev_value': 10000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:15,329 : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 22, 'prev_value': 21, 'change': 1}
+2026-01-21 17:20:15,341 : EventManager : Event: ======'player_score'====== Args={'value': 12000, 'prev_value': 11000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:15,701 : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 23, 'prev_value': 22, 'change': 1}
+2026-01-21 17:20:15,701 : EventManager : Event: ======'player_score'====== Args={'value': 13000, 'prev_value': 12000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:15,837 : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 24, 'prev_value': 23, 'change': 1}
+2026-01-21 17:20:15,837 : EventManager : Event: ======'player_score'====== Args={'value': 14000, 'prev_value': 13000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:15,963 : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 25, 'prev_value': 24, 'change': 1}
+2026-01-21 17:20:15,963 : EventManager : Event: ======'player_score'====== Args={'value': 15000, 'prev_value': 14000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:16,189 : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 26, 'prev_value': 25, 'change': 1}
+2026-01-21 17:20:16,189 : EventManager : Event: ======'player_score'====== Args={'value': 16000, 'prev_value': 15000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:16,479 : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 27, 'prev_value': 26, 'change': 1}
+2026-01-21 17:20:16,479 : EventManager : Event: ======'player_score'====== Args={'value': 17000, 'prev_value': 16000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:16,719 : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 28, 'prev_value': 27, 'change': 1}
+2026-01-21 17:20:16,719 : EventManager : Event: ======'player_score'====== Args={'value': 18000, 'prev_value': 17000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:16,969 : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 29, 'prev_value': 28, 'change': 1}
+2026-01-21 17:20:16,969 : EventManager : Event: ======'player_score'====== Args={'value': 19000, 'prev_value': 18000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:17,346 : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 30, 'prev_value': 29, 'change': 1}
+2026-01-21 17:20:17,346 : EventManager : Event: ======'player_score'====== Args={'value': 20000, 'prev_value': 19000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:17,717 : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 31, 'prev_value': 30, 'change': 1}
+2026-01-21 17:20:17,717 : EventManager : Event: ======'player_score'====== Args={'value': 21000, 'prev_value': 20000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:17,879 : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 32, 'prev_value': 31, 'change': 1}
+2026-01-21 17:20:17,879 : EventManager : Event: ======'player_score'====== Args={'value': 22000, 'prev_value': 21000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:18,116 : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 33, 'prev_value': 32, 'change': 1}
+2026-01-21 17:20:18,116 : EventManager : Event: ======'player_score'====== Args={'value': 23000, 'prev_value': 22000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:18,454 : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 34, 'prev_value': 33, 'change': 1}
+2026-01-21 17:20:18,455 : EventManager : Event: ======'player_score'====== Args={'value': 24000, 'prev_value': 23000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:18,833 : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 35, 'prev_value': 34, 'change': 1}
+2026-01-21 17:20:18,834 : EventManager : Event: ======'player_score'====== Args={'value': 25000, 'prev_value': 24000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:19,369 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 80, 'prev_value': 79, 'change': 1}
+2026-01-21 17:20:19,370 : EventManager : Event: ======'player_score'====== Args={'value': 26000, 'prev_value': 25000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:19,759 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 81, 'prev_value': 80, 'change': 1}
+2026-01-21 17:20:19,761 : EventManager : Event: ======'player_score'====== Args={'value': 27000, 'prev_value': 26000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:20,088 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 82, 'prev_value': 81, 'change': 1}
+2026-01-21 17:20:20,089 : EventManager : Event: ======'player_score'====== Args={'value': 28000, 'prev_value': 27000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:20,353 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 83, 'prev_value': 82, 'change': 1}
+2026-01-21 17:20:20,353 : EventManager : Event: ======'player_score'====== Args={'value': 29000, 'prev_value': 28000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:20,602 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 84, 'prev_value': 83, 'change': 1}
+2026-01-21 17:20:20,602 : EventManager : Event: ======'player_score'====== Args={'value': 30000, 'prev_value': 29000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:20,862 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 85, 'prev_value': 84, 'change': 1}
+2026-01-21 17:20:20,862 : EventManager : Event: ======'player_score'====== Args={'value': 31000, 'prev_value': 30000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:21,135 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 86, 'prev_value': 85, 'change': 1}
+2026-01-21 17:20:21,136 : EventManager : Event: ======'player_score'====== Args={'value': 32000, 'prev_value': 31000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:21,738 : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 36, 'prev_value': 35, 'change': 1}
+2026-01-21 17:20:21,738 : EventManager : Event: ======'player_score'====== Args={'value': 33000, 'prev_value': 32000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:22,672 : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 37, 'prev_value': 36, 'change': 1}
+2026-01-21 17:20:22,672 : EventManager : Event: ======'player_score'====== Args={'value': 34000, 'prev_value': 33000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:22,672 : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 38, 'prev_value': 37, 'change': 1}
+2026-01-21 17:20:22,673 : EventManager : Event: ======'player_score'====== Args={'value': 35000, 'prev_value': 34000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:22,673 : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 39, 'prev_value': 38, 'change': 1}
+2026-01-21 17:20:22,673 : EventManager : Event: ======'player_score'====== Args={'value': 36000, 'prev_value': 35000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:22,685 : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 40, 'prev_value': 39, 'change': 1}
+2026-01-21 17:20:22,685 : EventManager : Event: ======'player_score'====== Args={'value': 37000, 'prev_value': 36000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:22,958 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 87, 'prev_value': 86, 'change': 1}
+2026-01-21 17:20:22,958 : EventManager : Event: ======'player_score'====== Args={'value': 38000, 'prev_value': 37000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:23,206 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 88, 'prev_value': 87, 'change': 1}
+2026-01-21 17:20:23,206 : EventManager : Event: ======'player_score'====== Args={'value': 39000, 'prev_value': 38000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:23,443 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 89, 'prev_value': 88, 'change': 1}
+2026-01-21 17:20:23,444 : EventManager : Event: ======'player_score'====== Args={'value': 40000, 'prev_value': 39000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:23,671 : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 41, 'prev_value': 40, 'change': 1}
+2026-01-21 17:20:23,671 : EventManager : Event: ======'player_score'====== Args={'value': 41000, 'prev_value': 40000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:23,831 : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 42, 'prev_value': 41, 'change': 1}
+2026-01-21 17:20:23,832 : EventManager : Event: ======'player_score'====== Args={'value': 42000, 'prev_value': 41000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:23,874 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 90, 'prev_value': 89, 'change': 1}
+2026-01-21 17:20:23,874 : EventManager : Event: ======'player_score'====== Args={'value': 43000, 'prev_value': 42000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:24,126 : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 43, 'prev_value': 42, 'change': 1}
+2026-01-21 17:20:24,126 : EventManager : Event: ======'player_score'====== Args={'value': 44000, 'prev_value': 43000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:24,229 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 91, 'prev_value': 90, 'change': 1}
+2026-01-21 17:20:24,230 : EventManager : Event: ======'player_score'====== Args={'value': 45000, 'prev_value': 44000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:24,280 : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 44, 'prev_value': 43, 'change': 1}
+2026-01-21 17:20:24,281 : EventManager : Event: ======'player_score'====== Args={'value': 46000, 'prev_value': 45000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:24,941 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 92, 'prev_value': 91, 'change': 1}
+2026-01-21 17:20:24,942 : EventManager : Event: ======'player_score'====== Args={'value': 47000, 'prev_value': 46000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:25,583 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 93, 'prev_value': 92, 'change': 1}
+2026-01-21 17:20:25,584 : EventManager : Event: ======'player_score'====== Args={'value': 48000, 'prev_value': 47000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:26,164 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 94, 'prev_value': 93, 'change': 1}
+2026-01-21 17:20:26,164 : EventManager : Event: ======'player_score'====== Args={'value': 49000, 'prev_value': 48000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:32,473 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 95, 'prev_value': 94, 'change': 1}
+2026-01-21 17:20:32,478 : EventManager : Event: ======'player_score'====== Args={'value': 50000, 'prev_value': 49000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:32,928 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 96, 'prev_value': 95, 'change': 1}
+2026-01-21 17:20:32,929 : EventManager : Event: ======'player_score'====== Args={'value': 51000, 'prev_value': 50000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:33,306 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 97, 'prev_value': 96, 'change': 1}
+2026-01-21 17:20:33,306 : EventManager : Event: ======'player_score'====== Args={'value': 52000, 'prev_value': 51000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:33,658 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 98, 'prev_value': 97, 'change': 1}
+2026-01-21 17:20:33,659 : EventManager : Event: ======'player_score'====== Args={'value': 53000, 'prev_value': 52000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:33,989 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 99, 'prev_value': 98, 'change': 1}
+2026-01-21 17:20:33,989 : EventManager : Event: ======'player_score'====== Args={'value': 54000, 'prev_value': 53000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:34,318 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 100, 'prev_value': 99, 'change': 1}
+2026-01-21 17:20:34,318 : EventManager : Event: ======'player_score'====== Args={'value': 55000, 'prev_value': 54000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:34,716 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 101, 'prev_value': 100, 'change': 1}
+2026-01-21 17:20:34,716 : EventManager : Event: ======'player_score'====== Args={'value': 56000, 'prev_value': 55000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:35,106 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 102, 'prev_value': 101, 'change': 1}
+2026-01-21 17:20:35,106 : EventManager : Event: ======'player_score'====== Args={'value': 57000, 'prev_value': 56000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:37,819 : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 45, 'prev_value': 44, 'change': 1}
+2026-01-21 17:20:37,820 : EventManager : Event: ======'player_score'====== Args={'value': 58000, 'prev_value': 57000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:37,923 : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 46, 'prev_value': 45, 'change': 1}
+2026-01-21 17:20:37,923 : EventManager : Event: ======'player_score'====== Args={'value': 59000, 'prev_value': 58000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:38,309 : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 47, 'prev_value': 46, 'change': 1}
+2026-01-21 17:20:38,309 : EventManager : Event: ======'player_score'====== Args={'value': 60000, 'prev_value': 59000, 'change': 1000, 'player_num': 1}
+2026-01-21 17:20:45,415 : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_6'====== Args={'value': 70, 'prev_value': 69, 'change': 1}
+2026-01-21 17:20:45,935 : EventManager : Event: ======'slides_clear'====== Args={'context': 'base'}
+2026-01-21 17:20:45,938 : EventManager : Event: ======'slide_base.slide_player-mode_base_started_removed'====== Args={}
+2026-01-21 17:20:45,940 : EventManager : Event: ======'slide_welcome_slide_active'====== Args={}
+2026-01-21 17:20:46,030 : EventManager : Event: ======'player_ball'====== Args={'value': 2, 'prev_value': 1, 'change': 1, 'player_num': 1}
+2026-01-21 17:20:46,053 : EventManager : Event: ======'slides_play'====== Args={'settings': {'widgets': {'widgets': [{'type': 'text', 'text': '(score)', 'number_grouping': True, 'min_digits': 2, 'font_size': 100, '_default_settings': ['type', 'text', 'number_grouping', 'min_digits', 'font_size'], 'x': None, 'y': None, 'anchor_x': 'center', 'anchor_y': 'center', 'round_anchor_x': None, 'round_anchor_y': None, 'opacity': 1.0, 'z': 0, 'reset_animations_events': {}, 'color': [1.0, 1.0, 1.0, 1.0], 'style': [], 'adjust_top': 0, 'adjust_bottom': 0, 'adjust_left': 0, 'adjust_right': 0, 'expire': None, 'key': None, 'widget': None, 'events_when_added': [], 'events_when_removed': [], 'bitmap_font': False, 'font_kerning': True, 'bold': False, 'italic': False, 'halign': 'center', 'valign': 'middle', 'rotation': 0, 'scale': 1.0, 'casing': None, 'outline_color': [1.0, 1.0, 1.0, 1.0], 'outline_width': 0, 'animations': None}, {'type': 'text', 'text': 'PLAYER (number)', 'y': '10', 'x': '10', 'font_size': 50, 'anchor_x': 'left', 'anchor_y': 'bottom', '_default_settings': ['type', 'text', 'y', 'x', 'font_size', 'anchor_x', 'anchor_y'], 'round_anchor_x': None, 'round_anchor_y': None, 'opacity': 1.0, 'z': 0, 'reset_animations_events': {}, 'color': [1.0, 1.0, 1.0, 1.0], 'style': [], 'adjust_top': 0, 'adjust_bottom': 0, 'adjust_left': 0, 'adjust_right': 0, 'expire': None, 'key': None, 'widget': None, 'events_when_added': [], 'events_when_removed': [], 'bitmap_font': False, 'font_kerning': True, 'bold': False, 'italic': False, 'number_grouping': False, 'min_digits': 0, 'halign': 'center', 'valign': 'middle', 'rotation': 0, 'scale': 1.0, 'casing': None, 'outline_color': [1.0, 1.0, 1.0, 1.0], 'outline_width': 0, 'animations': None}, {'type': 'text', 'text': 'BALL (ball)', 'y': '10', 'x': 'right-10', 'anchor_x': 'right', 'anchor_y': 'bottom', 'font_size': 50, '_default_settings': ['type', 'text', 'y', 'x', 'anchor_x', 'anchor_y', 'font_size'], 'round_anchor_x': None, 'round_anchor_y': None, 'opacity': 1.0, 'z': 0, 'reset_animations_events': {}, 'color': [1.0, 1.0, 1.0, 1.0], 'style': [], 'adjust_top': 0, 'adjust_bottom': 0, 'adjust_left': 0, 'adjust_right': 0, 'expire': None, 'key': None, 'widget': None, 'events_when_added': [], 'events_when_removed': [], 'bitmap_font': False, 'font_kerning': True, 'bold': False, 'italic': False, 'number_grouping': False, 'min_digits': 0, 'halign': 'center', 'valign': 'middle', 'rotation': 0, 'scale': 1.0, 'casing': None, 'outline_color': [1.0, 1.0, 1.0, 1.0], 'outline_width': 0, 'animations': None}], 'target': None, 'background_color': [0.0, 0.0, 0.0, 1.0], 'priority': None, 'show': True, 'force': False, 'expire': None, 'slide': None, 'tokens': {}, 'action': 'play'}}, 'context': 'base', 'calling_context': 'mode_base_started', 'priority': 100, 'player': 1, 'ball': 2, 'balls_remaining': 1, 'is_extra_ball': False}
+2026-01-21 17:20:46,090 : EventManager : Event: ======'slide_base.slide_player-mode_base_started_created'====== Args={}
+2026-01-21 17:20:46,104 : EventManager : Event: ======'slide_base.slide_player-mode_base_started_active'====== Args={}
+2026-01-21 17:20:46,213 : EventManager : Event: ======'machine_var_audits_switches_s_through_eject'====== Args={'value': 65, 'prev_value': 64, 'change': 1}
+2026-01-21 17:20:46,413 : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_1'====== Args={'value': 73, 'prev_value': 72, 'change': 1}
+2026-01-21 17:20:46,452 : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_5'====== Args={'value': 50, 'prev_value': 49, 'change': 1}
+2026-01-21 17:20:46,452 : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_2'====== Args={'value': 57, 'prev_value': 56, 'change': 1}
+2026-01-21 17:20:46,452 : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_3'====== Args={'value': 57, 'prev_value': 56, 'change': 1}
+2026-01-21 17:20:46,452 : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_4'====== Args={'value': 52, 'prev_value': 51, 'change': 1}
+2026-01-21 17:20:46,649 : mpfmc : Stopping...
+2026-01-21 17:20:46,649 : EventManager : Event: ======'shutdown'====== Args={}
+2026-01-21 17:20:46,650 : AudioInterface : Disabling audio playback
+2026-01-21 17:20:46,914 : mpfmc : Loop rate 75.76 Hz
+2026-01-21 17:20:46,916 : kivy : Base: Leaving application in progress...
+2026-01-21 17:20:46,919 : mpfmc : Stopping...
+2026-01-21 17:20:46,919 : EventManager : Event: ======'shutdown'====== Args={}
+2026-01-21 17:20:46,919 : mpfmc : Loop rate 75.75 Hz
+2026-01-21 17:20:46,919 : root : MC run loop ended.
+2026-01-21 17:20:46,920 : root : Stopping child threads... (2 remaining)
+2026-01-21 17:20:47,109 : MPF-MC BCP Server : Stopping BCP sending thread
+2026-01-21 17:20:47,121 : root : All child threads stopped.

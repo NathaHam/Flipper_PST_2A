@@ -1,0 +1,23 @@
+2026-01-21 17:17:12,495 : INFO : root : Loading config.
+2026-01-21 17:17:12,508 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2026-01-21 17:17:12,509 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\8c3867672ce632ff0216866e56bf7abb.mpf_cache
+2026-01-21 17:17:12,732 : WARNING : ConfigProcessor : Config file in cache changed: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\modes\attract\config\attract.yaml
+2026-01-21 17:17:12,734 : INFO : ConfigProcessor : Loading config from file C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\modes\attract\config\attract.yaml.
+2026-01-21 17:17:12,738 : INFO : ConfigProcessor : Loading config: C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\modes\attract\config\attract.yaml
+2026-01-21 17:17:12,738 : INFO : ConfigProcessor : Loading config from file C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\modes\attract\config\attract.yaml.
+2026-01-21 17:17:12,740 : INFO : ConfigProcessor : Loading config: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\modes\attract\config\attract.yaml
+2026-01-21 17:17:29,362 : ERROR : root : Shutdown because of SIGINT or keyboard interrupt.
+Traceback (most recent call last):
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\commands\game.py", line 231, in __init__
+    config = config_loader.load_mpf_config()
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\config_loader.py", line 166, in load_mpf_config
+    mode_config = self._load_modes(config_spec, machine_config)
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\config_loader.py", line 225, in _load_modes
+    config = self.config_processor.load_config_files_with_cache(mode_config_files, "mode",
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\config_processor.py", line 118, in load_config_files_with_cache
+    file_config, file_subfiles = self._load_config_file_and_return_loaded_files(configfile, config_type,
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\config_processor.py", line 186, in _load_config_file_and_return_loaded_files
+    self._check_sections(config_spec, config, config_type, filename, ignore_unknown_sections)
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\config_processor.py", line 163, in _check_sections
+    raise ConfigFileError('Found a "{}:" section in config file {}, '
+mpf.exceptions.config_file_error.ConfigFileError: Config File Error in ConfigProcessor: Found a "mode_attract_started:" section in config file C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\modes\attract\config\attract.yaml, but that section name is unknown. Did you mean "mode_settings:" instead?. Context: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\modes\attract\config\attract.yaml Error Code: CFE-ConfigProcessor-3 (https://missionpinball.org/logs)

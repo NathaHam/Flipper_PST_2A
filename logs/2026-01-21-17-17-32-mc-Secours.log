@@ -1,0 +1,186 @@
+2026-01-21 17:17:32,702 : kivy : deps: Successfully imported "kivy_deps.gstreamer" 0.3.3
+2026-01-21 17:17:32,702 : kivy : deps: Successfully imported "kivy_deps.angle" 0.3.3
+2026-01-21 17:17:32,702 : kivy : deps: Successfully imported "kivy_deps.glew" 0.3.1
+2026-01-21 17:17:32,702 : kivy : deps: Successfully imported "kivy_deps.sdl2" 0.6.0
+2026-01-21 17:17:32,702 : kivy : Kivy: v2.2.1
+2026-01-21 17:17:32,702 : kivy : Kivy: Installed at "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\kivy\__init__.py"
+2026-01-21 17:17:32,702 : kivy : Python: v3.9.13 (tags/v3.9.13:6de2ca5, May 17 2022, 16:36:42) [MSC v.1929 64 bit (AMD64)]
+2026-01-21 17:17:32,702 : kivy : Python: Interpreter at "C:\Users\Julie\Desktop\nmpfenv\Scripts\python.exe"
+2026-01-21 17:17:32,765 : kivy : Factory: 190 symbols loaded
+2026-01-21 17:17:33,228 : kivy : ImageLoaderFFPy: Using ffpyplayer 4.5.1
+2026-01-21 17:17:33,228 : kivy : Image: Providers: img_tex, img_dds, img_sdl2, img_pil, img_ffpyplayer 
+2026-01-21 17:17:33,614 : kivy : VideoGstplayer: Using Gstreamer 1.18.5.0
+2026-01-21 17:17:33,615 : kivy : Video: Provider: gstplayer
+2026-01-21 17:17:33,731 : root : Loading MPF-MC controller
+2026-01-21 17:17:33,758 : YamlMultifileConfigLoader : Machine config file #1: config
+2026-01-21 17:17:33,758 : ConfigProcessor : Config file in cache changed: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\config\config
+2026-01-21 17:17:33,760 : ConfigProcessor : Loading config from file C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpfmc\mcconfig.yaml.
+2026-01-21 17:17:33,772 : ConfigProcessor : Loading config: C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpfmc\mcconfig.yaml
+2026-01-21 17:17:33,773 : ConfigProcessor : Loading config from file C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\config\config.
+2026-01-21 17:17:33,785 : ConfigProcessor : Loading config: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\config\config
+2026-01-21 17:17:33,787 : ConfigProcessor : Config file cache created: C:\Users\Julie\AppData\Local\Temp\ddff26b76128dcc82bd11bda56e7bb01.mpf_cache
+2026-01-21 17:17:33,789 : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\aec98020908bf7913aab6c900ad964f8.mpf_cache
+2026-01-21 17:17:33,794 : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\2e0d296307649cdcf8c06989fc8ff247.mpf_cache
+2026-01-21 17:17:33,795 : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\83a83f87c71f8f0155be3e4274995f15.mpf_cache
+2026-01-21 17:17:33,797 : mpfmc : Mission Pinball Framework Media Controller (MPF-MC) v0.57.1. Requires MPF v0.57.0 or newer.
+2026-01-21 17:17:33,797 : mpfmc : Found MPF v0.57.3
+2026-01-21 17:17:33,797 : mpfmc : Machine path: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A
+2026-01-21 17:17:33,797 : mpfmc : Starting clock at 60.0Hz
+2026-01-21 17:17:33,850 : kivy : Text: Provider: sdl2
+2026-01-21 17:17:33,965 : kivy : Window: Provider: sdl2
+2026-01-21 17:17:34,426 : kivy : GL: Using the "OpenGL" graphics system
+2026-01-21 17:17:34,431 : kivy : GL: GLEW initialization succeeded
+2026-01-21 17:17:34,432 : kivy : GL: Backend used <glew>
+2026-01-21 17:17:34,432 : kivy : GL: OpenGL version <b'4.6.0 - Build 31.0.101.4255'>
+2026-01-21 17:17:34,432 : kivy : GL: OpenGL vendor <b'Intel'>
+2026-01-21 17:17:34,432 : kivy : GL: OpenGL renderer <b'Intel(R) Iris(R) Xe Graphics'>
+2026-01-21 17:17:34,432 : kivy : GL: OpenGL parsed version: 4, 6
+2026-01-21 17:17:34,433 : kivy : GL: Shading version <b'4.60 - Build 31.0.101.4255'>
+2026-01-21 17:17:34,433 : kivy : GL: Texture max size <16384>
+2026-01-21 17:17:34,433 : kivy : GL: Texture max units <32>
+2026-01-21 17:17:34,472 : kivy : Window: auto add sdl2 input provider
+2026-01-21 17:17:34,473 : kivy : Window: virtual keyboard not allowed, single mode, not docked
+2026-01-21 17:17:35,478 : AudioInterface : Initialized
+2026-01-21 17:17:35,479 : AudioInterface : Loaded SDL 2.26.4
+2026-01-21 17:17:35,479 : AudioInterface : Loaded SDL_Mixer 2.6.3
+2026-01-21 17:17:35,479 : AudioInterface : Loaded GStreamer 1.18.5.0
+2026-01-21 17:17:35,479 : AudioInterface : Loaded GLib 2.62.6
+2026-01-21 17:17:35,479 : AudioInterface : Settings requested - rate: 44100, channels: 1, buffer: 2048 samples
+2026-01-21 17:17:35,479 : AudioInterface : Settings in use - rate: 44100, channels: 1, buffer: 2048 samples (4096 bytes @ 2 bytes per sample)
+2026-01-21 17:17:35,479 : SoundSystem : Setting master volume to 0.0
+2026-01-21 17:17:35,479 : AudioInterface : Enabling audio playback
+2026-01-21 17:17:35,483 : kivy : Base: Start application main loop
+2026-01-21 17:17:35,483 : EventManager : Event: ======'display_window_initialized'====== Args={}
+2026-01-21 17:17:35,504 : mpfmc : Display: Setting 'window' as default display
+2026-01-21 17:17:35,521 : EventManager : Event: ======'displays_initialized'====== Args={}
+2026-01-21 17:17:35,523 : EventManager : Event: ======'slide_window_blank_created'====== Args={}
+2026-01-21 17:17:35,523 : EventManager : Event: ======'display_window_ready'====== Args={}
+2026-01-21 17:17:35,545 : EventManager : Event: ======'init_phase_1'====== Args={}
+2026-01-21 17:17:35,555 : EventManager : Event: ======'mc_ready'====== Args={}
+2026-01-21 17:17:35,555 : EventManager : Event: ======'init_phase_2'====== Args={}
+2026-01-21 17:17:35,563 : EventManager : Event: ======'init_phase_3'====== Args={}
+2026-01-21 17:17:35,566 : EventManager : Event: ======'init_phase_4'====== Args={}
+2026-01-21 17:17:35,567 : EventManager : Event: ======'init_phase_5'====== Args={}
+2026-01-21 17:17:35,567 : EventManager : Event: ======'init_done'====== Args={}
+2026-01-21 17:17:35,567 : MPF-MC BCP Server : Starting up on localhost port 5050
+2026-01-21 17:17:35,574 : MPF-MC BCP Server : Waiting for a connection...
+2026-01-21 17:17:35,581 : kivy : GL: NPOT texture support is available
+2026-01-21 17:17:35,583 : EventManager : Event: ======'slide_welcome_slide_created'====== Args={}
+2026-01-21 17:17:35,588 : EventManager : Event: ======'slide_welcome_slide_active'====== Args={}
+2026-01-21 17:17:35,599 : EventManager : Event: ======'client_disconnected'====== Args={'host': '127.0.0.1', 'port': 5050}
+2026-01-21 17:17:35,695 : MPF-MC BCP Server : Received connection from: 127.0.0.1:55954
+2026-01-21 17:17:35,701 : EventManager : Event: ======'client_connected'====== Args={'host': '127.0.0.1', 'port': 55954}
+2026-01-21 17:17:36,226 : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,226 : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,226 : EventManager : Event: ======'machine_var_player1_score'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,226 : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.57.3', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,226 : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.57.3, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,226 : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.9.13', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,228 : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-10-10.0.26200-SP0', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,228 : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,228 : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '10', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,228 : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26200', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,228 : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,228 : EventManager : Event: ======'machine_var_mc_version'====== Args={'value': 'MPF-MC v0.57.1', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,228 : EventManager : Event: ======'machine_var_mc_extended_version'====== Args={'value': 'MPF-MC v0.57.1 (config_version=6, BCP v1.1,                      Requires MPF API compatibility v0.57.0 or newer)', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,229 : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,229 : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,229 : EventManager : Event: ======'machine_var_player1_score'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,229 : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.57.3', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,229 : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.57.3, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,229 : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.9.13', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,229 : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-10-10.0.26200-SP0', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,229 : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,229 : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '10', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,229 : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26200', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,229 : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,229 : EventManager : Event: ======'machine_var_mc_version'====== Args={'value': 'MPF-MC v0.57.1', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,231 : EventManager : Event: ======'machine_var_mc_extended_version'====== Args={'value': 'MPF-MC v0.57.1 (config_version=6, BCP v1.1,                      Requires MPF API compatibility v0.57.0 or newer)', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,231 : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,231 : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,231 : EventManager : Event: ======'machine_var_player1_score'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,232 : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.57.3', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,232 : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.57.3, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,232 : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.9.13', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,232 : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-10-10.0.26200-SP0', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,232 : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,232 : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '10', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,232 : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26200', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,232 : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,233 : EventManager : Event: ======'machine_var_mc_version'====== Args={'value': 'MPF-MC v0.57.1', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,233 : EventManager : Event: ======'machine_var_mc_extended_version'====== Args={'value': 'MPF-MC v0.57.1 (config_version=6, BCP v1.1,                      Requires MPF API compatibility v0.57.0 or newer)', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,233 : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,233 : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,233 : EventManager : Event: ======'machine_var_player1_score'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,233 : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.57.3', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,233 : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.57.3, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,233 : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.9.13', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,234 : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-10-10.0.26200-SP0', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,234 : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,234 : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '10', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,234 : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26200', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,234 : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,234 : EventManager : Event: ======'machine_var_mc_version'====== Args={'value': 'MPF-MC v0.57.1', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,234 : EventManager : Event: ======'machine_var_mc_extended_version'====== Args={'value': 'MPF-MC v0.57.1 (config_version=6, BCP v1.1,                      Requires MPF API compatibility v0.57.0 or newer)', 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,234 : SoundSystem : Setting master volume to 0.5
+2026-01-21 17:17:36,234 : SoundSystem : Setting master volume to 0.5
+2026-01-21 17:17:36,234 : SoundSystem : Setting master volume to 0.5
+2026-01-21 17:17:36,234 : SoundSystem : Setting master volume to 0.5
+2026-01-21 17:17:36,360 : EventManager : Event: ======'machine_var_audits_events_game_ended'====== Args={'value': 10, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,372 : EventManager : Event: ======'machine_var_audits_events_game_started'====== Args={'value': 38, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,372 : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_button'====== Args={'value': 9, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,372 : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_jet'====== Args={'value': 3, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,372 : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_slingshot'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,372 : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_button'====== Args={'value': 10, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,373 : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_inlane'====== Args={'value': 38, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,373 : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_jet'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,373 : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_slingshot'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,373 : EventManager : Event: ======'machine_var_audits_missing_switches_s_shooter_lane'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,373 : EventManager : Event: ======'machine_var_audits_missing_switches_s_start_button'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,373 : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_1'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,373 : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_2'====== Args={'value': 3, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,373 : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_3'====== Args={'value': 3, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,373 : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_4'====== Args={'value': 3, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,373 : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_5'====== Args={'value': 15, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,373 : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_6'====== Args={'value': 3, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,373 : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_eject'====== Args={'value': 3, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,373 : EventManager : Event: ======'machine_var_audits_player_score'====== Args={'value': {'average': 0, 'top': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 'total': 10}, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,374 : EventManager : Event: ======'machine_var_audits_switches_s_left_button'====== Args={'value': 257, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,374 : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 19, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,374 : EventManager : Event: ======'machine_var_audits_switches_s_left_slingshot'====== Args={'value': 67, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,374 : EventManager : Event: ======'machine_var_audits_switches_s_right_button'====== Args={'value': 239, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,374 : EventManager : Event: ======'machine_var_audits_switches_s_right_inlane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,374 : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 63, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,374 : EventManager : Event: ======'machine_var_audits_switches_s_right_slingshot'====== Args={'value': 47, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,374 : EventManager : Event: ======'machine_var_audits_switches_s_shooter_lane'====== Args={'value': 57, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,374 : EventManager : Event: ======'machine_var_audits_switches_s_start_button'====== Args={'value': 99, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,374 : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_1'====== Args={'value': 68, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,374 : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_2'====== Args={'value': 52, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,375 : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_3'====== Args={'value': 52, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,375 : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_4'====== Args={'value': 47, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,375 : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_5'====== Args={'value': 45, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,376 : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_6'====== Args={'value': 66, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,376 : EventManager : Event: ======'machine_var_audits_switches_s_through_eject'====== Args={'value': 60, 'prev_value': None, 'change': True}
+2026-01-21 17:17:36,470 : EventManager : Event: ======'slides_play'====== Args={'settings': {'welcome_slide': {'target': None, 'background_color': [0.0, 0.0, 0.0, 1.0], 'priority': None, 'show': True, 'force': False, 'expire': None, 'slide': None, 'tokens': {}, 'action': 'play'}}, 'context': '_global', 'calling_context': 'init_done', 'priority': 0}
+2026-01-21 17:17:36,470 : EventManager : Event: ======'mc_reset_phase_1'====== Args={}
+2026-01-21 17:17:36,471 : EventManager : Event: ======'slide_welcome_slide_removed'====== Args={}
+2026-01-21 17:17:36,475 : EventManager : Event: ======'slide_welcome_slide_created'====== Args={}
+2026-01-21 17:17:36,477 : EventManager : Event: ======'mc_reset_phase_2'====== Args={}
+2026-01-21 17:17:36,477 : EventManager : Event: ======'mc_reset_phase_3'====== Args={}
+2026-01-21 17:17:36,477 : EventManager : Event: ======'mc_reset_complete'====== Args={}
+2026-01-21 17:17:36,478 : EventManager : Event: ======'slide_welcome_slide_active'====== Args={}
+2026-01-21 17:17:36,495 : EventManager : Event: ======'slides_play'====== Args={'settings': {'awesome_slide': {'widgets': [{'type': 'text', 'text': 'YOU ARE AWESOME', 'font_size': 50, '_default_settings': ['type', 'text', 'font_size'], 'x': None, 'y': None, 'anchor_x': 'center', 'anchor_y': 'center', 'round_anchor_x': None, 'round_anchor_y': None, 'opacity': 1.0, 'z': 0, 'reset_animations_events': {}, 'color': [1.0, 1.0, 1.0, 1.0], 'style': [], 'adjust_top': 0, 'adjust_bottom': 0, 'adjust_left': 0, 'adjust_right': 0, 'expire': None, 'key': None, 'widget': None, 'events_when_added': [], 'events_when_removed': [], 'bitmap_font': False, 'font_kerning': True, 'bold': False, 'italic': False, 'number_grouping': False, 'min_digits': 0, 'halign': 'center', 'valign': 'middle', 'rotation': 0, 'scale': 1.0, 'casing': None, 'outline_color': [1.0, 1.0, 1.0, 1.0], 'outline_width': 0, 'animations': None}], 'transition': {'type': 'push', 'duration': 1.0, 'direction': 'left', 'easing': 'out_quad'}, 'target': None, 'background_color': [0.0, 0.0, 0.0, 1.0], 'priority': None, 'show': True, 'force': False, 'expire': None, 'slide': None, 'tokens': {}, 'action': 'play'}}, 'context': 'show_1', 'calling_context': 0, 'priority': 10, 'show_tokens': {}, 'start_time': 181648.14}
+2026-01-21 17:17:36,503 : EventManager : Event: ======'slide_awesome_slide_created'====== Args={}
+2026-01-21 17:17:36,505 : EventManager : Event: ======'slide_awesome_slide_active'====== Args={}
+2026-01-21 17:17:38,785 : kivy : Base: Leaving application in progress...
+2026-01-21 17:17:39,118 : mpfmc : Stopping...
+2026-01-21 17:17:39,118 : EventManager : Event: ======'shutdown'====== Args={}
+2026-01-21 17:17:39,119 : AudioInterface : Disabling audio playback
+2026-01-21 17:17:39,119 : mpfmc : Loop rate 70.66 Hz
+2026-01-21 17:17:39,119 : root : MC run loop ended.
+2026-01-21 17:17:39,120 : root : Stopping child threads... (3 remaining)
+2026-01-21 17:17:39,393 : mpfmc : Stopping...
+2026-01-21 17:17:39,393 : EventManager : Event: ======'shutdown'====== Args={}
+2026-01-21 17:17:39,394 : mpfmc : Loop rate 65.7 Hz
+2026-01-21 17:17:39,394 : MPF-MC BCP Server : Stopping BCP sending thread
+2026-01-21 17:17:39,522 : root : All child threads stopped.

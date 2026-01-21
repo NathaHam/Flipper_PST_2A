@@ -225,3 +225,21 @@ sound_system:
       type: standard
       simultaneous_sounds: 8
       volume: 0.4
+
+assets:
+  sounds:
+    default:
+      load: on_demand
+    music:
+      track: music
+    sfx:
+      track: sfx
+    voice:
+      track: voice
+      
+machine_vars:
+  master_volume:
+    initial_value: 0.25   # Set this to any value you want
+    value_type: float
+    persist: true         # If false, the volume will reset to default
+                          # each time the machine boots up
