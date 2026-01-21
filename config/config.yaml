@@ -174,14 +174,17 @@ autofire_coils:
     coil: c_right_slingshot
     switch: s_right_slingshot
     
-  lef_jet:
+  left_jet:
     coil: c_left_jet_bumper
     switch: s_left_jet
     
   right_jet:
     coil: c_right_jet_bumper
     switch: s_right_jet
-
+  
+  bottom_jet:
+    coil:
+    switch:
 
 
 playfields:
