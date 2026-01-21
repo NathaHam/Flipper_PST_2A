@@ -1,0 +1,54 @@
+2026-01-21 09:30:09,921 : INFO : root : Loading config.
+2026-01-21 09:30:09,933 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2026-01-21 09:30:09,935 : WARNING : ConfigProcessor : Config file in cache changed: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\config\config.yaml
+2026-01-21 09:30:09,935 : INFO : ConfigProcessor : Loading config from file C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\mpfconfig.yaml.
+2026-01-21 09:30:09,965 : INFO : ConfigProcessor : Loading config: C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\mpfconfig.yaml
+2026-01-21 09:30:09,966 : INFO : ConfigProcessor : Loading config from file C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\config\config.yaml.
+2026-01-21 09:30:09,976 : INFO : ConfigProcessor : Loading config: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\config\config.yaml
+2026-01-21 09:30:09,982 : INFO : ConfigProcessor : Config file cache created: C:\Users\Julie\AppData\Local\Temp\8c3867672ce632ff0216866e56bf7abb.mpf_cache
+2026-01-21 09:30:10,223 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\b35183a2bf7fe1628e41e13e202ac26c.mpf_cache
+2026-01-21 09:30:10,225 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\2e0d296307649cdcf8c06989fc8ff247.mpf_cache
+2026-01-21 09:30:10,227 : INFO : Machine : Mission Pinball Framework Core Engine v0.57.3
+2026-01-21 09:30:10,227 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': False, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2026-01-21-09-30-09-mpf-Secours.log', 'pause': False, 'production': False, 'text_ui': True, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': None, 'syslog_address': None, 'mc_file_name': None, 'no_sound': False}
+2026-01-21 09:30:10,227 : INFO : Machine : MPF path: C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf
+2026-01-21 09:30:10,227 : INFO : Machine : Machine path: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A
+2026-01-21 09:30:10,227 : INFO : Machine : Platform: win32
+2026-01-21 09:30:10,227 : INFO : Machine : Python executable location: C:\Users\Julie\Desktop\nmpfenv\Scripts\python.exe
+2026-01-21 09:30:10,227 : INFO : Machine : Python version: 3.9.13 (64-bit)
+2026-01-21 09:30:10,229 : INFO : Machine : Initializing MPF...
+2026-01-21 09:30:11,002 : INFO : P-Roc : Connecting to P-ROC
+2026-01-21 09:30:11,012 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2026-01-21 09:30:11,012 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2026-01-21 09:30:12,019 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2026-01-21 09:30:12,020 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2026-01-21 09:30:13,038 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2026-01-21 09:30:13,038 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2026-01-21 09:30:14,050 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2026-01-21 09:30:14,051 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2026-01-21 09:30:15,053 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2026-01-21 09:30:15,053 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2026-01-21 09:30:16,061 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2026-01-21 09:30:16,062 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2026-01-21 09:30:17,064 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2026-01-21 09:30:17,064 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2026-01-21 09:30:18,069 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2026-01-21 09:30:18,069 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2026-01-21 09:30:19,080 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2026-01-21 09:30:19,080 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2026-01-21 09:30:19,502 : INFO : Machine : Starting the main run loop with active modes: []
+2026-01-21 09:30:19,502 : ERROR : root : 'attract'
+Traceback (most recent call last):
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\commands\game.py", line 240, in __init__
+    self.machine.run()
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\machine.py", line 701, in run
+    if not self.modes['attract'] in self.mode_controller.active_modes:
+KeyError: 'attract'
