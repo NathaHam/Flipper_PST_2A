@@ -1,0 +1,13 @@
+2026-01-21 15:14:31,587 : INFO : root : Loading config.
+2026-01-21 15:14:31,617 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2026-01-21 15:14:31,617 : WARNING : ConfigProcessor : Config file in cache changed: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\config\config.yaml
+2026-01-21 15:14:31,617 : INFO : ConfigProcessor : Loading config from file C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\mpfconfig.yaml.
+2026-01-21 15:14:31,665 : INFO : ConfigProcessor : Loading config: C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\mpfconfig.yaml
+2026-01-21 15:14:31,665 : INFO : ConfigProcessor : Loading config from file C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\config\config.yaml.
+2026-01-21 15:14:31,665 : INFO : ConfigProcessor : Loading config: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\config\config.yaml
+2026-01-21 15:14:31,681 : INFO : ConfigProcessor : Config file cache created: C:\Users\Julie\AppData\Local\Temp\8c3867672ce632ff0216866e56bf7abb.mpf_cache
+2026-01-21 15:14:31,857 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\b35183a2bf7fe1628e41e13e202ac26c.mpf_cache
+2026-01-21 15:14:31,857 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\2e0d296307649cdcf8c06989fc8ff247.mpf_cache
+2026-01-21 15:14:31,857 : WARNING : ConfigProcessor : Config file in cache changed: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\modes\base\config\base.yaml
+2026-01-21 15:14:31,857 : INFO : ConfigProcessor : Loading config from file C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\modes\base\config\base.yaml.
+2026-01-21 15:14:31,857 : INFO : ConfigProcessor : Loading config: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\modes\base\config\base.yaml

@@ -1,0 +1,109 @@
+2026-01-21 15:24:23,166 : kivy : deps: Successfully imported "kivy_deps.gstreamer" 0.3.3
+2026-01-21 15:24:23,166 : kivy : deps: Successfully imported "kivy_deps.angle" 0.3.3
+2026-01-21 15:24:23,166 : kivy : deps: Successfully imported "kivy_deps.glew" 0.3.1
+2026-01-21 15:24:23,166 : kivy : deps: Successfully imported "kivy_deps.sdl2" 0.6.0
+2026-01-21 15:24:23,166 : kivy : Kivy: v2.2.1
+2026-01-21 15:24:23,166 : kivy : Kivy: Installed at "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\kivy\__init__.py"
+2026-01-21 15:24:23,166 : kivy : Python: v3.9.13 (tags/v3.9.13:6de2ca5, May 17 2022, 16:36:42) [MSC v.1929 64 bit (AMD64)]
+2026-01-21 15:24:23,166 : kivy : Python: Interpreter at "C:\Users\Julie\Desktop\nmpfenv\Scripts\python.exe"
+2026-01-21 15:24:23,225 : kivy : Factory: 190 symbols loaded
+2026-01-21 15:24:23,684 : kivy : ImageLoaderFFPy: Using ffpyplayer 4.5.1
+2026-01-21 15:24:23,685 : kivy : Image: Providers: img_tex, img_dds, img_sdl2, img_pil, img_ffpyplayer 
+2026-01-21 15:24:24,053 : kivy : VideoGstplayer: Using Gstreamer 1.18.5.0
+2026-01-21 15:24:24,054 : kivy : Video: Provider: gstplayer
+2026-01-21 15:24:24,119 : root : Loading MPF-MC controller
+2026-01-21 15:24:24,143 : YamlMultifileConfigLoader : Machine config file #1: config
+2026-01-21 15:24:24,146 : ConfigProcessor : Config file in cache changed: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\config\config
+2026-01-21 15:24:24,146 : ConfigProcessor : Loading config from file C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpfmc\mcconfig.yaml.
+2026-01-21 15:24:24,159 : ConfigProcessor : Loading config: C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpfmc\mcconfig.yaml
+2026-01-21 15:24:24,160 : ConfigProcessor : Loading config from file C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\config\config.
+2026-01-21 15:24:24,166 : ConfigProcessor : Loading config: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\config\config
+2026-01-21 15:24:24,168 : ConfigProcessor : Config file cache created: C:\Users\Julie\AppData\Local\Temp\ddff26b76128dcc82bd11bda56e7bb01.mpf_cache
+2026-01-21 15:24:24,169 : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\b35183a2bf7fe1628e41e13e202ac26c.mpf_cache
+2026-01-21 15:24:24,170 : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\2e0d296307649cdcf8c06989fc8ff247.mpf_cache
+2026-01-21 15:24:24,172 : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\83a83f87c71f8f0155be3e4274995f15.mpf_cache
+2026-01-21 15:24:24,173 : mpfmc : Mission Pinball Framework Media Controller (MPF-MC) v0.57.1. Requires MPF v0.57.0 or newer.
+2026-01-21 15:24:24,173 : mpfmc : Found MPF v0.57.3
+2026-01-21 15:24:24,173 : mpfmc : Machine path: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A
+2026-01-21 15:24:24,173 : mpfmc : Starting clock at 60.0Hz
+2026-01-21 15:24:24,205 : kivy : Text: Provider: sdl2
+2026-01-21 15:24:24,307 : kivy : Window: Provider: sdl2
+2026-01-21 15:24:24,805 : kivy : GL: Using the "OpenGL" graphics system
+2026-01-21 15:24:24,808 : kivy : GL: GLEW initialization succeeded
+2026-01-21 15:24:24,808 : kivy : GL: Backend used <glew>
+2026-01-21 15:24:24,808 : kivy : GL: OpenGL version <b'4.6.0 - Build 31.0.101.4255'>
+2026-01-21 15:24:24,808 : kivy : GL: OpenGL vendor <b'Intel'>
+2026-01-21 15:24:24,808 : kivy : GL: OpenGL renderer <b'Intel(R) Iris(R) Xe Graphics'>
+2026-01-21 15:24:24,809 : kivy : GL: OpenGL parsed version: 4, 6
+2026-01-21 15:24:24,809 : kivy : GL: Shading version <b'4.60 - Build 31.0.101.4255'>
+2026-01-21 15:24:24,809 : kivy : GL: Texture max size <16384>
+2026-01-21 15:24:24,809 : kivy : GL: Texture max units <32>
+2026-01-21 15:24:24,850 : kivy : Window: auto add sdl2 input provider
+2026-01-21 15:24:24,851 : kivy : Window: virtual keyboard not allowed, single mode, not docked
+2026-01-21 15:24:24,872 : SoundSystem : SoundSystem: Using default 'sound_system' settings
+2026-01-21 15:24:25,882 : AudioInterface : Initialized
+2026-01-21 15:24:25,882 : AudioInterface : Loaded SDL 2.26.4
+2026-01-21 15:24:25,882 : AudioInterface : Loaded SDL_Mixer 2.6.3
+2026-01-21 15:24:25,882 : AudioInterface : Loaded GStreamer 1.18.5.0
+2026-01-21 15:24:25,882 : AudioInterface : Loaded GLib 2.62.6
+2026-01-21 15:24:25,882 : AudioInterface : Settings requested - rate: 44100, channels: 1, buffer: 2048 samples
+2026-01-21 15:24:25,882 : AudioInterface : Settings in use - rate: 44100, channels: 1, buffer: 2048 samples (4096 bytes @ 2 bytes per sample)
+2026-01-21 15:24:25,883 : SoundSystem : No audio tracks are specified in your machine config file. a track named 'default' has been created.
+2026-01-21 15:24:25,883 : SoundSystem : Setting master volume to 0.0
+2026-01-21 15:24:25,883 : AudioInterface : Enabling audio playback
+2026-01-21 15:24:25,886 : kivy : Base: Start application main loop
+2026-01-21 15:24:25,887 : EventManager : Event: ======'display_window_initialized'====== Args={}
+2026-01-21 15:24:25,913 : mpfmc : Display: Setting 'window' as default display
+2026-01-21 15:24:25,932 : EventManager : Event: ======'displays_initialized'====== Args={}
+2026-01-21 15:24:25,933 : EventManager : Event: ======'slide_window_blank_created'====== Args={}
+2026-01-21 15:24:25,934 : EventManager : Event: ======'display_window_ready'====== Args={}
+2026-01-21 15:24:25,955 : EventManager : Event: ======'init_phase_1'====== Args={}
+2026-01-21 15:24:25,959 : kivy : Base: Leaving application in progress...
+2026-01-21 15:24:25,959 : root : Exception while processing RegisteredHandler(callback=<bound method McConfigPlayer._initialize_system_wide of McConfigPlayer.slides>, priority=1, kwargs={}, key=UUID('3510af9f-4f4b-4ec7-bf86-aad0fe2e7e96'), condition=None, blocking_facility=None) for event init_phase_1. Slide welcome_slide not found
+Traceback (most recent call last):
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\events.py", line 755, in _run_handlers
+    result = handler.callback(**merged_kwargs)
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpfmc\core\mc_config_player.py", line 35, in _initialize_system_wide
+    self.validate_config(
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpfmc\config_players\slide_player.py", line 269, in validate_config
+    self._validate_config_item(slide, slide_settings))
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpfmc\config_players\slide_player.py", line 291, in _validate_config_item
+    raise AssertionError("Slide {} not found".format(slide))
+AssertionError: Slide welcome_slide not found
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpfmc\commands\mc.py", line 215, in __init__
+    MpfMc(options=vars(args),
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\kivy\app.py", line 956, in run
+    runTouchApp()
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\kivy\base.py", line 574, in runTouchApp
+    EventLoop.mainloop()
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\kivy\base.py", line 339, in mainloop
+    self.idle()
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\kivy\base.py", line 379, in idle
+    Clock.tick()
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\kivy\clock.py", line 733, in tick
+    self.post_idle(ts, self.idle())
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\kivy\clock.py", line 776, in post_idle
+    self._process_events()
+  File "kivy\_clock.pyx", line 620, in kivy._clock.CyClockBase._process_events
+  File "kivy\_clock.pyx", line 653, in kivy._clock.CyClockBase._process_events
+  File "kivy\_clock.pyx", line 649, in kivy._clock.CyClockBase._process_events
+  File "kivy\_clock.pyx", line 218, in kivy._clock.ClockEvent.tick
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpfmc\uix\display.py", line 211, in _displays_initialized
+    self.mc.displays_initialized()
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpfmc\core\mc.py", line 347, in displays_initialized
+    self._init()
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpfmc\core\mc.py", line 372, in _init
+    self.events.process_event_queue()
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\events.py", line 846, in process_event_queue
+    self._process_event(event=event[0],
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\events.py", line 808, in _process_event
+    result = self._run_handlers(event, ev_type, kwargs)
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\events.py", line 757, in _run_handlers
+    raise EventHandlerException(
+mpf.core.events.EventHandlerException: Exception while processing RegisteredHandler(callback=<bound method McConfigPlayer._initialize_system_wide of McConfigPlayer.slides>, priority=1, kwargs={}, key=UUID('3510af9f-4f4b-4ec7-bf86-aad0fe2e7e96'), condition=None, blocking_facility=None) for event init_phase_1. Slide welcome_slide not found
+2026-01-21 15:24:25,967 : root : Stopping child threads... (1 remaining)
+2026-01-21 15:24:26,972 : root : All child threads stopped.
