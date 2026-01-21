@@ -19,14 +19,9 @@ slides:
         width: 240
         height: 60
         color: blue
-  attract_started:
-    widgets:
-     - type: text
-       text: ATTRACT MODE
         
 slide_player:
   init_done: welcome_slide
-  mode_attract_started: attract_started
 
 keyboard:
   'a':
@@ -215,3 +210,18 @@ ball_devices:
     ball_switches: s_shooter_lane
     mechanical_eject: true
     eject_timeouts: 5s
+
+sound_system:
+  tracks:
+    music:
+      type: standard
+      simultaneous_sounds: 1
+      volume: 0.5
+    voice:
+      type: standard
+      simultaneous_sounds: 1
+      volume: 0.7
+    sfx:
+      type: standard
+      simultaneous_sounds: 8
+      volume: 0.4

@@ -1,13 +1,17 @@
 events:
   game_ended: 10
-  game_started: 35
+  game_started: 36
 missing_switches:
-  s_left_button: 6
-  s_right_button: 7
-  s_right_inlane: 35
-  s_shooter_lane: 7
-  s_start_button: 7
-  s_through_ball_5: 12
+  s_left_button: 7
+  s_left_jet: 1
+  s_right_button: 8
+  s_right_inlane: 36
+  s_through_ball_2: 1
+  s_through_ball_3: 1
+  s_through_ball_4: 1
+  s_through_ball_5: 13
+  s_through_ball_6: 1
+  s_through_eject: 1
 player:
   score:
     average: 0
@@ -26,14 +30,14 @@ player:
 switches:
   s_left_button: 257
   s_left_jet: 19
-  s_left_slingshot: 66
+  s_left_slingshot: 67
   s_right_button: 239
   s_right_inlane: 0
-  s_right_jet: 51
-  s_right_slingshot: 46
-  s_shooter_lane: 55
-  s_start_button: 93
-  s_through_ball_1: 64
+  s_right_jet: 63
+  s_right_slingshot: 47
+  s_shooter_lane: 57
+  s_start_button: 99
+  s_through_ball_1: 68
   s_through_ball_2: 52
   s_through_ball_3: 52
   s_through_ball_4: 47
