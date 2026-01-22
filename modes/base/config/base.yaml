@@ -6,12 +6,15 @@ mode:
 
 
 variable_player:
-  s_right_jet_active:
-    score: 1000
-  
   s_left_jet_active:
     score: 1000
     
+  s_right_jet_active:
+    score: 1000
+  
+  s_bottom_jet_active:
+    score: 1000  
+  
   s_left_slingshot_active:
     score: 500
   

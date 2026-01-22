@@ -113,6 +113,9 @@ switches:
   s_right_jet:
     number: A0-B1-7
   
+  s_bottom_jet:
+    number: A0-B2-0
+    
 virtual_platform_start_active_switches: 
   - s_through_ball_1
   - s_through_ball_2
@@ -157,6 +160,9 @@ coils:
   
   c_right_jet_bumper:
     number: A2-B0-7
+  
+  c_bottom_jet_bumper:
+    number: A2-B1-1
 
 
 autofire_coils:
