@@ -182,9 +182,9 @@ autofire_coils:
     coil: c_right_jet_bumper
     switch: s_right_jet
   
-  #bottom_jet:
-  #  coil:
-  # switch:
+  bottom_jet:
+    coil: c_bottom_jet_bumper
+    switch: s_bottom_jet
 
 
 playfields:
