@@ -46,3 +46,12 @@ slide_player:
         anchor_y: bottom
         font_size: 50
         
+sound_player:
+  mode_base_started:
+    untitled:
+      action: play
+      loops: -1
+
+  mode_base_stopped:
+    untitled:
+      action: stop

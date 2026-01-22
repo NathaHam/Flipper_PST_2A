@@ -3,6 +3,7 @@
 modes:
   - base
 
+
 displays:
   window:
     width: 800
@@ -96,6 +97,10 @@ switches:
   s_start_button:
     number: A0-B1-2
     tags: start
+  
+  s_left_inlane:
+    number: A0-B2-1
+    tags: playfield_active
   
   s_right_inlane:
     number: A0-B1-3

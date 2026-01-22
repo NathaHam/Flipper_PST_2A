@@ -1,0 +1,10 @@
+2026-01-22 13:50:35,303 : INFO : root : Loading MPF Monitor Version 0.57.1
+2026-01-22 13:50:35,408 : INFO : Core : Looking for MPF at localhost:5051
+2026-01-22 13:50:36,420 : INFO : BCP Client : Connected to MPF
+2026-01-22 14:12:21,770 : INFO : BCP Client : Connected to MPF
+2026-01-22 14:13:04,752 : INFO : BCP Client : Connected to MPF
+2026-01-22 14:45:36,975 : INFO : BCP Client : Connected to MPF
+2026-01-22 14:56:46,571 : INFO : BCP Client : Connected to MPF
+2026-01-22 14:57:34,641 : INFO : root : MPF Monitor run loop ended.
+2026-01-22 14:57:34,641 : INFO : root : Stopping child threads... (0 remaining)
+2026-01-22 14:57:34,645 : INFO : root : All child threads stopped.

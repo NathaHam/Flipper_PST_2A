@@ -1,0 +1,264 @@
+2026-01-22 14:45:05,879 : INFO : root : Loading config.
+2026-01-22 14:45:05,911 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2026-01-22 14:45:05,919 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\8c3867672ce632ff0216866e56bf7abb.mpf_cache
+2026-01-22 14:45:06,183 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\aec98020908bf7913aab6c900ad964f8.mpf_cache
+2026-01-22 14:45:06,209 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\2e0d296307649cdcf8c06989fc8ff247.mpf_cache
+2026-01-22 14:45:06,239 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\83a83f87c71f8f0155be3e4274995f15.mpf_cache
+2026-01-22 14:45:06,266 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\8db6d23d4ff251ecb088cb746d79e24a.mpf_cache
+2026-01-22 14:45:06,269 : INFO : Machine : Mission Pinball Framework Core Engine v0.57.3
+2026-01-22 14:45:06,269 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': True, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2026-01-22-14-45-05-mpf-Secours.log', 'pause': False, 'production': False, 'text_ui': True, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': 'virtual', 'syslog_address': None, 'mc_file_name': None, 'no_sound': False}
+2026-01-22 14:45:06,269 : INFO : Machine : MPF path: C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf
+2026-01-22 14:45:06,269 : INFO : Machine : Machine path: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A
+2026-01-22 14:45:06,269 : INFO : Machine : Platform: win32
+2026-01-22 14:45:06,269 : INFO : Machine : Python executable location: C:\Users\Julie\Desktop\nmpfenv\Scripts\python.exe
+2026-01-22 14:45:06,269 : INFO : Machine : Python version: 3.9.13 (64-bit)
+2026-01-22 14:45:06,279 : INFO : Machine : Initializing MPF...
+2026-01-22 14:45:07,639 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2026-01-22 14:45:07,864 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2026-01-22 14:45:07,864 : INFO : EventManager : Event: ======'machine_var_player1_score'====== Args={'value': 7000, 'prev_value': None, 'change': True}
+2026-01-22 14:45:07,864 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.57.3', 'prev_value': None, 'change': True}
+2026-01-22 14:45:07,864 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.57.3, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2026-01-22 14:45:07,864 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.9.13', 'prev_value': None, 'change': True}
+2026-01-22 14:45:07,895 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-10-10.0.26200-SP0', 'prev_value': None, 'change': True}
+2026-01-22 14:45:07,895 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2026-01-22 14:45:07,895 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '10', 'prev_value': None, 'change': True}
+2026-01-22 14:45:07,895 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26200', 'prev_value': None, 'change': True}
+2026-01-22 14:45:07,895 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2026-01-22 14:45:07,895 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2026-01-22 14:45:07,990 : INFO : EventManager : Event: ======'init_phase_2'====== Args={}
+2026-01-22 14:45:07,990 : INFO : SwitchController : Found active switch: ('A0-B0-0', <Platform.Virtual>) <switch.s_through_ball_1>
+2026-01-22 14:45:07,990 : INFO : SwitchController : Found active switch: ('A0-B0-1', <Platform.Virtual>) <switch.s_through_ball_2>
+2026-01-22 14:45:07,990 : INFO : SwitchController : Found active switch: ('A0-B0-2', <Platform.Virtual>) <switch.s_through_ball_3>
+2026-01-22 14:45:07,990 : INFO : SwitchController : Found active switch: ('A0-B0-3', <Platform.Virtual>) <switch.s_through_ball_4>
+2026-01-22 14:45:07,990 : INFO : SwitchController : Found active switch: ('A0-B0-4', <Platform.Virtual>) <switch.s_through_ball_5>
+2026-01-22 14:45:07,990 : INFO : SwitchController : Found active switch: ('A0-B0-5', <Platform.Virtual>) <switch.s_through_ball_6>
+2026-01-22 14:45:07,990 : INFO : SwitchController : Found active switch: ('A0-B0-6', <Platform.Virtual>) <switch.s_through_eject>
+2026-01-22 14:45:08,006 : INFO : EventManager : Event: ======'bcp_connection_attempt'====== Args={'name': 'local_display', 'host': 'localhost', 'port': 5050}
+2026-01-22 14:45:08,022 : INFO : BCPClientSocket : Connecting BCP to 'local_display' at localhost:5050...
+2026-01-22 14:45:35,231 : INFO : BCPClientSocket : Connected BCP to 'local_display' localhost:5050
+2026-01-22 14:45:35,233 : INFO : EventManager : Event: ======'bcp_clients_connected'====== Args={}
+2026-01-22 14:45:35,972 : INFO : EventManager : Event: ======'machine_var_mc_version'====== Args={'value': 'MPF-MC v0.57.1', 'prev_value': None, 'change': True}
+2026-01-22 14:45:35,973 : INFO : EventManager : Event: ======'machine_var_mc_extended_version'====== Args={'value': 'MPF-MC v0.57.1 (config_version=6, BCP v1.1,                      Requires MPF API compatibility v0.57.0 or newer)', 'prev_value': None, 'change': True}
+2026-01-22 14:45:35,982 : INFO : ball_device.bd_through : BCH: Initial count: 7
+2026-01-22 14:45:36,151 : INFO : ball_device.bd_through : State: idle
+2026-01-22 14:45:36,153 : INFO : ball_device.bd_plunger : BCH: Initial count: 0
+2026-01-22 14:45:36,154 : INFO : ball_device.bd_plunger : State: idle
+2026-01-22 14:45:36,222 : INFO : EventManager : Event: ======'init_phase_3'====== Args={}
+2026-01-22 14:45:36,233 : INFO : EventManager : Event: ======'init_phase_4'====== Args={}
+2026-01-22 14:45:36,235 : INFO : BallController : Initial balls found: 7
+2026-01-22 14:45:36,238 : INFO : EventManager : Event: ======'machine_var_audits_events_game_ended'====== Args={'value': 36, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,240 : INFO : EventManager : Event: ======'machine_var_audits_events_game_started'====== Args={'value': 72, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,240 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_bottom_jet'====== Args={'value': 28, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,241 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_button'====== Args={'value': 4, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,242 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_inlane'====== Args={'value': 28, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,242 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_jet'====== Args={'value': 4, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,243 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_slingshot'====== Args={'value': 28, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,243 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_button'====== Args={'value': 4, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,244 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_inlane'====== Args={'value': 72, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,244 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_jet'====== Args={'value': 4, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,244 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_slingshot'====== Args={'value': 28, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,245 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_shooter_lane'====== Args={'value': 4, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,245 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_start_button'====== Args={'value': 5, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,246 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_1'====== Args={'value': 3, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,247 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_2'====== Args={'value': 4, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,248 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_3'====== Args={'value': 4, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,248 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_4'====== Args={'value': 4, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,249 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_5'====== Args={'value': 4, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,249 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_6'====== Args={'value': 4, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,250 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_eject'====== Args={'value': 4, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,250 : INFO : EventManager : Event: ======'machine_var_audits_player_score'====== Args={'value': {'average': 3053, 'top': [27000, 12000, 10000, 7000, 7000, 7000, 7000, 7000, 7000, 6500], 'total': 41}, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,250 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 8, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,251 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_button'====== Args={'value': 585, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,251 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_inlane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,252 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 118, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,253 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_slingshot'====== Args={'value': 71, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,253 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_button'====== Args={'value': 582, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,254 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_inlane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,254 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 157, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,255 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_slingshot'====== Args={'value': 52, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,256 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_shooter_lane'====== Args={'value': 168, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,256 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_start_button'====== Args={'value': 123, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,258 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_1'====== Args={'value': 203, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,259 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_2'====== Args={'value': 148, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,259 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_3'====== Args={'value': 148, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,260 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_4'====== Args={'value': 143, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,261 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_5'====== Args={'value': 141, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,261 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_6'====== Args={'value': 164, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,262 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_eject'====== Args={'value': 167, 'prev_value': None, 'change': True}
+2026-01-22 14:45:36,264 : INFO : EventManager : Event: ======'init_phase_5'====== Args={}
+2026-01-22 14:45:36,369 : INFO : ball_device.bd_through : BCH: Count is unstable. Trying to reorder balls.
+2026-01-22 14:45:36,369 : WARNING : ball_device.bd_through : Cannot reorder device because eject_coil_reorder_pulse is not configured
+2026-01-22 14:45:36,369 : INFO : ball_device.bd_through : BCH: Repulse done. Waiting for balls to settle.
+2026-01-22 14:45:36,370 : INFO : ball_device.bd_through : BCH: Reordered count: 7
+2026-01-22 14:45:36,370 : INFO : EventManager : Event: ======'init_done'====== Args={}
+2026-01-22 14:45:36,372 : INFO : EventManager : Event: ======'machine_reset_phase_1'====== Args={}
+2026-01-22 14:45:36,383 : INFO : EventManager : Event: ======'slide_welcome_slide_removed'====== Args={'_from_bcp': True}
+2026-01-22 14:45:36,387 : INFO : EventManager : Event: ======'slide_welcome_slide_created'====== Args={'_from_bcp': True}
+2026-01-22 14:45:36,389 : INFO : EventManager : Event: ======'machine_reset_phase_2'====== Args={}
+2026-01-22 14:45:36,389 : INFO : EventManager : Event: ======'machine_reset_phase_3'====== Args={}
+2026-01-22 14:45:36,390 : INFO : EventManager : Event: ======'reset_complete'====== Args={}
+2026-01-22 14:45:36,390 : INFO : EventManager : Event: ======'mode_attract_will_start'====== Args={}
+2026-01-22 14:45:36,392 : INFO : EventManager : Event: ======'mode_attract_starting'====== Args={}
+2026-01-22 14:45:36,392 : INFO : Mode.attract : Started. Priority: 10
+2026-01-22 14:45:36,392 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-01-22 14:45:36,392 : INFO : EventManager : Event: ======'mode_attract_started'====== Args={}
+2026-01-22 14:45:36,394 : INFO : EventManager : Event: ======'collecting_balls_complete'====== Args={}
+2026-01-22 14:45:36,499 : INFO : EventManager : Event: ======'slide_welcome_slide_active'====== Args={'_from_bcp': True}
+2026-01-22 14:45:36,500 : INFO : EventManager : Event: ======'slide_awesome_slide_created'====== Args={'_from_bcp': True}
+2026-01-22 14:45:36,501 : INFO : EventManager : Event: ======'slide_awesome_slide_active'====== Args={'_from_bcp': True}
+2026-01-22 14:45:36,501 : INFO : Machine : Starting the main run loop with active modes: [<Mode.attract>]
+2026-01-22 14:45:36,975 : INFO : BcpServer : New client connected.
+2026-01-22 14:45:39,440 : INFO : EventManager : Event: ======'slide_press_start_created'====== Args={'_from_bcp': True}
+2026-01-22 14:45:39,442 : INFO : EventManager : Event: ======'slide_press_start_active'====== Args={'_from_bcp': True}
+2026-01-22 14:45:40,964 : INFO : SwitchController : <<<<<<< 's_start_button' active >>>>>>>
+2026-01-22 14:45:41,000 : INFO : SwitchController : <<<<<<< 's_start_button' inactive >>>>>>>
+2026-01-22 14:45:41,001 : INFO : EventManager : Event: ======'request_to_start_game'====== Args={}
+2026-01-22 14:45:41,003 : INFO : EventManager : Event: ======'game_start'====== Args={'buttons': [], 'hold_time': 0.046000000002095476}
+2026-01-22 14:45:41,003 : INFO : EventManager : Event: ======'mode_game_will_start'====== Args={'buttons': [], 'hold_time': 0.046000000002095476}
+2026-01-22 14:45:41,005 : INFO : EventManager : Event: ======'mode_game_starting'====== Args={'buttons': [], 'hold_time': 0.046000000002095476}
+2026-01-22 14:45:41,005 : INFO : EventManager : Event: ======'mode_attract_will_stop'====== Args={}
+2026-01-22 14:45:41,006 : INFO : EventManager : Event: ======'mode_attract_stopping'====== Args={}
+2026-01-22 14:45:41,006 : INFO : Mode.attract : Stopped.
+2026-01-22 14:45:41,006 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-01-22 14:45:41,007 : INFO : EventManager : Event: ======'mode_attract_stopped'====== Args={}
+2026-01-22 14:45:41,007 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'attract'}
+2026-01-22 14:45:41,008 : INFO : Mode.game : Started. Priority: 20
+2026-01-22 14:45:41,008 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-01-22 14:45:41,008 : INFO : EventManager : Event: ======'mode_game_started'====== Args={'buttons': [], 'hold_time': 0.046000000002095476}
+2026-01-22 14:45:41,023 : INFO : EventManager : Event: ======'game_will_start'====== Args={}
+2026-01-22 14:45:41,025 : INFO : EventManager : Event: ======'game_starting'====== Args={'game': <Mode.game>}
+2026-01-22 14:45:41,027 : INFO : EventManager : Unordered handler for class <Auditor> on event game_ended with priority 1. Handlers: [RegisteredHandler(callback=<bound method Auditor.disable of <Auditor>>, priority=1, kwargs={}, key=UUID('da881397-454a-49e4-9502-dcb2c2c43a5e'), condition=None, blocking_facility=None), RegisteredHandler(callback=<bound method Auditor._save_audits of <Auditor>>, priority=1, kwargs={}, key=UUID('ff85a70a-677c-42be-b613-7b3b19b2b658'), condition=None, blocking_facility=None)]. The order of those handlers is not defined and they will be executed in random order. This might lead to race conditions and potential bugs.
+2026-01-22 14:45:41,027 : INFO : EventManager : Event: ======'player_add_request'====== Args={}
+2026-01-22 14:45:41,028 : INFO : EventManager : Event: ======'player_will_add'====== Args={'number': 1}
+2026-01-22 14:45:41,029 : INFO : EventManager : Event: ======'player_adding'====== Args={'player': <Player 1>, 'number': 1}
+2026-01-22 14:45:41,029 : INFO : EventManager : Event: ======'player_added'====== Args={'player': <Player 1>, 'num': 1}
+2026-01-22 14:45:41,030 : INFO : Mode.game : Player added successfully. Total players: 1
+2026-01-22 14:45:41,031 : INFO : EventManager : Event: ======'player_index'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-01-22 14:45:41,031 : INFO : EventManager : Event: ======'player_number'====== Args={'value': 1, 'prev_value': 1, 'change': 0, 'player_num': 1}
+2026-01-22 14:45:41,032 : INFO : EventManager : Event: ======'player_score'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-01-22 14:45:41,034 : INFO : EventManager : Event: ======'game_started'====== Args={}
+2026-01-22 14:45:41,079 : INFO : EventManager : Event: ======'player_turn_will_start'====== Args={'player': <Player 1>, 'number': 1}
+2026-01-22 14:45:41,081 : INFO : EventManager : Event: ======'slide_awesome_slide_removed'====== Args={'_from_bcp': True}
+2026-01-22 14:45:41,082 : INFO : EventManager : Event: ======'slide_press_start_removed'====== Args={'_from_bcp': True}
+2026-01-22 14:45:41,083 : INFO : EventManager : Event: ======'slide_welcome_slide_active'====== Args={'_from_bcp': True}
+2026-01-22 14:45:41,084 : INFO : EventManager : Event: ======'player_turn_starting'====== Args={'player': <Player 1>, 'number': 1}
+2026-01-22 14:45:41,085 : INFO : EventManager : Event: ======'player_ball'====== Args={'value': 1, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-01-22 14:45:41,087 : INFO : EventManager : Event: ======'player_turn_started'====== Args={'player': <Player 1>, 'number': 1}
+2026-01-22 14:45:41,088 : INFO : EventManager : Event: ======'ball_will_start'====== Args={'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-01-22 14:45:41,099 : INFO : EventManager : Event: ======'ball_starting'====== Args={'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-01-22 14:45:41,101 : INFO : EventManager : Event: ======'balls_in_play'====== Args={'balls': 1}
+2026-01-22 14:45:41,102 : INFO : EventManager : Event: ======'ball_started'====== Args={'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-01-22 14:45:41,104 : INFO : EventManager : Event: ======'mode_base_will_start'====== Args={'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-01-22 14:45:41,106 : INFO : EventManager : Event: ======'mode_base_starting'====== Args={'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-01-22 14:45:41,108 : INFO : Mode.base : Started. Priority: 100
+2026-01-22 14:45:41,109 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-01-22 14:45:41,109 : INFO : EventManager : Event: ======'mode_base_started'====== Args={'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-01-22 14:45:41,112 : INFO : EventManager : Event: ======'single_player_ball_started'====== Args={}
+2026-01-22 14:45:41,184 : INFO : EventManager : Event: ======'ball_start_target'====== Args={'target': 'playfield'}
+2026-01-22 14:45:41,185 : INFO : EventManager : Event: ======'slide_base.slide_player-mode_base_started_created'====== Args={'_from_bcp': True}
+2026-01-22 14:45:41,186 : INFO : EventManager : Event: ======'slide_base.slide_player-mode_base_started_active'====== Args={'_from_bcp': True}
+2026-01-22 14:45:41,187 : INFO : ball_device.bd_plunger : Setting up player-controlled eject. Balls: 1, Target: <playfield.playfield>, player_controlled_eject_event: None
+2026-01-22 14:45:41,188 : INFO : EventManager : Event: ======'balldevice_balls_available'====== Args={}
+2026-01-22 14:45:41,191 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-01-22 14:45:41,191 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 0}
+2026-01-22 14:45:41,192 : INFO : ball_device.bd_plunger : State: waiting_for_ball
+2026-01-22 14:45:41,193 : INFO : ball_device.bd_through : State: ejecting
+2026-01-22 14:45:41,194 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-01-22 14:45:41,195 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 0}
+2026-01-22 14:45:41,196 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-01-22 14:45:41,197 : INFO : coil.c_ball_through : Pulsing Driver for 15ms (1.0 pulse_power)
+2026-01-22 14:45:44,215 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 1}
+2026-01-22 14:45:44,216 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-01-22 14:45:44,216 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 1}
+2026-01-22 14:45:44,217 : INFO : ball_device.bd_through : State: ejecting
+2026-01-22 14:45:44,218 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-01-22 14:45:44,218 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 1}
+2026-01-22 14:45:44,219 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-01-22 14:45:44,220 : INFO : coil.c_ball_through : Pulsing Driver for 15ms (1.0 pulse_power)
+2026-01-22 14:45:47,232 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 2}
+2026-01-22 14:45:47,233 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-01-22 14:45:47,235 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 2}
+2026-01-22 14:45:47,236 : INFO : ball_device.bd_through : State: ejecting
+2026-01-22 14:45:47,236 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-01-22 14:45:47,236 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 2}
+2026-01-22 14:45:47,238 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-01-22 14:45:47,239 : INFO : coil.c_ball_through : Pulsing Driver for 15ms (1.0 pulse_power)
+2026-01-22 14:45:50,239 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 3}
+2026-01-22 14:45:50,243 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-01-22 14:45:50,244 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 3}
+2026-01-22 14:45:50,245 : INFO : ball_device.bd_through : State: ejecting
+2026-01-22 14:45:50,246 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-01-22 14:45:50,246 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 3}
+2026-01-22 14:45:50,248 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-01-22 14:45:50,249 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-01-22 14:45:53,250 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 4}
+2026-01-22 14:45:53,253 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-01-22 14:45:53,253 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 4}
+2026-01-22 14:45:53,254 : INFO : ball_device.bd_through : State: ejecting
+2026-01-22 14:45:53,255 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-01-22 14:45:53,255 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 4}
+2026-01-22 14:45:53,256 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-01-22 14:45:53,256 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-01-22 14:45:56,238 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 5}
+2026-01-22 14:45:56,240 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-01-22 14:45:56,241 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 5}
+2026-01-22 14:45:56,242 : INFO : ball_device.bd_through : State: ejecting
+2026-01-22 14:45:56,243 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-01-22 14:45:56,243 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 5}
+2026-01-22 14:45:56,244 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-01-22 14:45:56,245 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-01-22 14:45:59,254 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 6}
+2026-01-22 14:45:59,256 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-01-22 14:45:59,257 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 6}
+2026-01-22 14:45:59,258 : INFO : ball_device.bd_through : State: ejecting
+2026-01-22 14:45:59,258 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-01-22 14:45:59,258 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 6}
+2026-01-22 14:45:59,259 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-01-22 14:45:59,260 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-01-22 14:46:02,239 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 7}
+2026-01-22 14:46:02,241 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-01-22 14:46:02,242 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 7}
+2026-01-22 14:46:02,243 : INFO : ball_device.bd_through : State: ejecting
+2026-01-22 14:46:02,243 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-01-22 14:46:02,244 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 7}
+2026-01-22 14:46:02,245 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-01-22 14:46:02,245 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-01-22 14:46:05,245 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 8}
+2026-01-22 14:46:05,247 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-01-22 14:46:05,248 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 8}
+2026-01-22 14:46:05,249 : INFO : ball_device.bd_through : State: ejecting
+2026-01-22 14:46:05,250 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-01-22 14:46:05,250 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 8}
+2026-01-22 14:46:05,251 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-01-22 14:46:05,252 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-01-22 14:46:08,252 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 9}
+2026-01-22 14:46:08,254 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-01-22 14:46:08,255 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 9}
+2026-01-22 14:46:08,257 : INFO : ball_device.bd_through : State: ejecting
+2026-01-22 14:46:08,258 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-01-22 14:46:08,259 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 9}
+2026-01-22 14:46:08,261 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-01-22 14:46:08,261 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-01-22 14:46:11,251 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 10}
+2026-01-22 14:46:11,252 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-01-22 14:46:11,253 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 10}
+2026-01-22 14:46:11,254 : INFO : ball_device.bd_through : State: ejecting
+2026-01-22 14:46:11,255 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-01-22 14:46:11,255 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 10}
+2026-01-22 14:46:11,258 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-01-22 14:46:11,259 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-01-22 14:46:13,839 : INFO : Machine : Shutting down...
+2026-01-22 14:46:13,839 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2026-01-22 14:46:13,844 : INFO : EventManager : Event: ======'mode_game_will_stop'====== Args={}
+2026-01-22 14:46:13,844 : INFO : EventManager : Event: ======'mode_game_stopping'====== Args={}
+2026-01-22 14:46:13,846 : INFO : EventManager : Event: ======'mode_base_will_stop'====== Args={}
+2026-01-22 14:46:13,847 : INFO : EventManager : Event: ======'mode_base_stopping'====== Args={}
+2026-01-22 14:46:13,848 : INFO : Mode.base : Stopped.
+2026-01-22 14:46:13,848 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-01-22 14:46:13,848 : INFO : EventManager : Event: ======'mode_base_stopped'====== Args={}
+2026-01-22 14:46:13,848 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'base'}
+2026-01-22 14:46:13,850 : INFO : Mode.game : Stopped.
+2026-01-22 14:46:13,850 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-01-22 14:46:13,850 : INFO : EventManager : Event: ======'mode_game_stopped'====== Args={}
+2026-01-22 14:46:13,851 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'game'}
+2026-01-22 14:46:13,856 : INFO : root : MPF run loop ended.
