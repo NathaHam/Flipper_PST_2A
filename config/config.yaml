@@ -97,15 +97,10 @@ switches:
   s_start_button:
     number: A0-B1-2
     tags: start
-  
-  s_left_inlane:
-    number: A0-B2-1
-    tags: playfield_active
-  
-  s_right_inlane:
+    
+  s_bottom_jet:
     number: A0-B1-3
-    tags: playfield_active
-  
+    
   s_left_slingshot:
     number: A0-B1-4
   
@@ -118,8 +113,18 @@ switches:
   s_right_jet:
     number: A0-B1-7
   
-  s_bottom_jet:
-    number: A0-B2-0
+  
+    
+  
+  s_left_inlane:
+    number: A1-B0-0
+    tags: playfield_active
+  
+  s_right_inlane:
+    number: A1-B1-1
+    tags: playfield_active
+  
+  
     
 virtual_platform_start_active_switches: 
   - s_through_ball_1
