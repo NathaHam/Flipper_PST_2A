@@ -13,6 +13,21 @@ variable_player:
   
   s_bottom_jet_active:
     score: 1000
+
+counters:
+  stop_counter:
+    count_events: #élements incrémentants le compteur
+      - s_left_jet_active
+      - s_right_jet_active
+      - s_bottom_jet_active
+    starting_count: 0
+    count_complete_value: 5
+    reset_on_complete: false
+    events_when_complete: #quand le compteur vaut 10 le mode double est lancé
+      - stop_double_mode
+    reset_events:
+      - ball_started
+      - start_double_mode
     
 slide_player:
   mode_double_started:

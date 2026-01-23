@@ -1,21 +1,18 @@
 #config_version=6
 
+#inclusion des différents modes
 modes:
   - base
   - double
 
-player_vars:
-  double_used_this_ball:
-    initial_value: 0
-  
-  nb_bumpers:
-    initial_value: 0
 
+#affichage
 displays:
   window:
     width: 800
     height: 600
 
+#Slide Accueil
 slides:
   welcome_slide:
     widgets:
@@ -28,9 +25,11 @@ slides:
         height: 60
         color: blue
         
+#Affichage Slide accueil
 slide_player:
   init_done: welcome_slide
 
+#Contrôle au clavier
 keyboard:
   'a':
     switch: s_left_button
@@ -65,13 +64,14 @@ keyboard:
     event: start_double_mode
   
   
+#platforme
 hardware:
   platform: p3_roc
 p_roc:
   driverboards: pdb
 
+#déclaration switches
 switches:
-     
   s_through_ball_1: #opto
     number: A0-B0-0
     type: NC
@@ -133,6 +133,7 @@ switches:
   
   
     
+#Activation des switch nécessaires sur la platform virtuelle
 virtual_platform_start_active_switches: 
   - s_through_ball_1
   - s_through_ball_2
@@ -141,7 +142,8 @@ virtual_platform_start_active_switches:
   - s_through_ball_5
   - s_through_ball_6
 
-     
+
+#déclaration des bobines     
 coils:
   c_flipper_left_main:
     number: A2-B0-3
@@ -186,6 +188,7 @@ coils:
     default_pulse_ms: 20
 
 
+#déclaration des bobines à déclenchement automatique (bumper, slingshot etc)
 autofire_coils:
   left_slingshot:
     coil: c_left_slingshot
@@ -208,11 +211,13 @@ autofire_coils:
     switch: s_bottom_jet
 
 
+#déclaration du plateau
 playfields:
   playfield:
     default_source_device: bd_plunger
     tags: default
 
+#déclaration batteurs
 flippers:   
   left_flipper:
     main_coil: c_flipper_left_main
@@ -222,6 +227,7 @@ flippers:
     main_coil: c_flipper_right_main
     activation_switch: s_right_button
 
+#déclaration des éléments de gestion des billes
 ball_devices:
   bd_through:
     ball_switches: s_through_ball_1, s_through_ball_2, s_through_ball_3, s_through_ball_4, s_through_ball_5, s_through_ball_6, s_through_eject
@@ -238,6 +244,8 @@ ball_devices:
     mechanical_eject: true
     eject_timeouts: 5s
 
+
+#paramétrage audio
 sound_system:
   tracks:
     music:

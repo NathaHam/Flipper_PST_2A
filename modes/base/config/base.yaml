@@ -1,17 +1,13 @@
 #config_version=6
 
+#définitiondu mode
 mode:
-  start_events: ball_started
+  start_events: ball_started #le mode se lance quand une balle est lancée
   priority: 100
 
+#déclaration des différentes variables du mode (système de points)
 variable_player:
-  
-  mode_base_started:
-    base_double_used: 0
-  
-  mode_double_started:
-    base_double_used: 1
-  
+
   s_left_jet_active:
     score: 1000
     
@@ -27,23 +23,24 @@ variable_player:
   s_right_slingshot_active:
     score: 500
 
-
+#compteur qui conditionne le lancement du mode double (cf. modes/double/config/double.yaml)
 counters:
   bumper_counter:
-    count_events:
+    count_events: #élements incrémentants le compteur
       - s_left_jet_active
       - s_right_jet_active
       - s_bottom_jet_active
     starting_count: 0
     count_complete_value: 10
     reset_on_complete: false
-    events_when_complete:
+    events_when_complete: #quand le compteur vaut 10 le mode double est lancé
       - start_double_mode
     reset_events:
       - ball_started
       - stop_double_mode
 
 
+#affichage de l'interface du mode
 slide_player:
   mode_base_started:
     widgets:
@@ -70,7 +67,7 @@ slide_player:
         font_size: 50
         
 
-
+#bande son du mode
 sound_player:
   mode_base_started:
     untitled:
