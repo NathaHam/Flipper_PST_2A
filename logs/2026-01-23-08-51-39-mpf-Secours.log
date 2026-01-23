@@ -1,0 +1,262 @@
+2026-01-23 08:51:39,625 : INFO : root : Loading config.
+2026-01-23 08:51:39,636 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2026-01-23 08:51:39,636 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\8c3867672ce632ff0216866e56bf7abb.mpf_cache
+2026-01-23 08:51:39,850 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\aec98020908bf7913aab6c900ad964f8.mpf_cache
+2026-01-23 08:51:39,850 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\2e0d296307649cdcf8c06989fc8ff247.mpf_cache
+2026-01-23 08:51:39,854 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\83a83f87c71f8f0155be3e4274995f15.mpf_cache
+2026-01-23 08:51:39,891 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\e934997bb52f59800fe449c333f9b2d6.mpf_cache
+2026-01-23 08:51:39,892 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\8db6d23d4ff251ecb088cb746d79e24a.mpf_cache
+2026-01-23 08:51:39,896 : INFO : Machine : Mission Pinball Framework Core Engine v0.57.3
+2026-01-23 08:51:39,896 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': True, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2026-01-23-08-51-39-mpf-Secours.log', 'pause': False, 'production': False, 'text_ui': True, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': 'virtual', 'syslog_address': None, 'mc_file_name': None, 'no_sound': False}
+2026-01-23 08:51:39,896 : INFO : Machine : MPF path: C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf
+2026-01-23 08:51:39,896 : INFO : Machine : Machine path: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A
+2026-01-23 08:51:39,896 : INFO : Machine : Platform: win32
+2026-01-23 08:51:39,896 : INFO : Machine : Python executable location: C:\Users\Julie\Desktop\nmpfenv\Scripts\python.exe
+2026-01-23 08:51:39,896 : INFO : Machine : Python version: 3.9.13 (64-bit)
+2026-01-23 08:51:39,902 : INFO : Machine : Initializing MPF...
+2026-01-23 08:51:40,593 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2026-01-23 08:51:40,728 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2026-01-23 08:51:40,728 : INFO : EventManager : Event: ======'machine_var_player1_score'====== Args={'value': 13000, 'prev_value': None, 'change': True}
+2026-01-23 08:51:40,728 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.57.3', 'prev_value': None, 'change': True}
+2026-01-23 08:51:40,728 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.57.3, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2026-01-23 08:51:40,728 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.9.13', 'prev_value': None, 'change': True}
+2026-01-23 08:51:40,754 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-10-10.0.26200-SP0', 'prev_value': None, 'change': True}
+2026-01-23 08:51:40,754 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2026-01-23 08:51:40,755 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '10', 'prev_value': None, 'change': True}
+2026-01-23 08:51:40,755 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26200', 'prev_value': None, 'change': True}
+2026-01-23 08:51:40,755 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2026-01-23 08:51:40,755 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2026-01-23 08:51:40,787 : INFO : EventManager : Event: ======'init_phase_2'====== Args={}
+2026-01-23 08:51:40,787 : INFO : SwitchController : Found active switch: ('A0-B0-0', <Platform.Virtual>) <switch.s_through_ball_1>
+2026-01-23 08:51:40,787 : INFO : SwitchController : Found active switch: ('A0-B0-1', <Platform.Virtual>) <switch.s_through_ball_2>
+2026-01-23 08:51:40,787 : INFO : SwitchController : Found active switch: ('A0-B0-2', <Platform.Virtual>) <switch.s_through_ball_3>
+2026-01-23 08:51:40,787 : INFO : SwitchController : Found active switch: ('A0-B0-3', <Platform.Virtual>) <switch.s_through_ball_4>
+2026-01-23 08:51:40,787 : INFO : SwitchController : Found active switch: ('A0-B0-4', <Platform.Virtual>) <switch.s_through_ball_5>
+2026-01-23 08:51:40,789 : INFO : SwitchController : Found active switch: ('A0-B0-5', <Platform.Virtual>) <switch.s_through_ball_6>
+2026-01-23 08:51:40,795 : INFO : EventManager : Event: ======'bcp_connection_attempt'====== Args={'name': 'local_display', 'host': 'localhost', 'port': 5050}
+2026-01-23 08:51:40,797 : INFO : BCPClientSocket : Connecting BCP to 'local_display' at localhost:5050...
+2026-01-23 08:51:44,378 : INFO : BCPClientSocket : Connected BCP to 'local_display' localhost:5050
+2026-01-23 08:51:44,381 : INFO : EventManager : Event: ======'bcp_clients_connected'====== Args={}
+2026-01-23 08:51:44,954 : INFO : EventManager : Event: ======'machine_var_mc_version'====== Args={'value': 'MPF-MC v0.57.1', 'prev_value': None, 'change': True}
+2026-01-23 08:51:44,954 : INFO : EventManager : Event: ======'machine_var_mc_extended_version'====== Args={'value': 'MPF-MC v0.57.1 (config_version=6, BCP v1.1,                      Requires MPF API compatibility v0.57.0 or newer)', 'prev_value': None, 'change': True}
+2026-01-23 08:51:44,959 : INFO : ball_device.bd_through : BCH: Initial count: 6
+2026-01-23 08:51:45,069 : INFO : ball_device.bd_through : State: idle
+2026-01-23 08:51:45,088 : INFO : ball_device.bd_plunger : BCH: Initial count: 0
+2026-01-23 08:51:45,088 : INFO : ball_device.bd_plunger : State: idle
+2026-01-23 08:51:45,125 : INFO : EventManager : Event: ======'init_phase_3'====== Args={}
+2026-01-23 08:51:45,135 : INFO : EventManager : Event: ======'init_phase_4'====== Args={}
+2026-01-23 08:51:45,136 : INFO : BallController : Initial balls found: 6
+2026-01-23 08:51:45,138 : INFO : EventManager : Event: ======'machine_var_audits_events_game_ended'====== Args={'value': 44, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,140 : INFO : EventManager : Event: ======'machine_var_audits_events_game_started'====== Args={'value': 90, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,140 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_bottom_jet'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,141 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_button'====== Args={'value': 6, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,141 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_inlane'====== Args={'value': 13, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,142 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_slingshot'====== Args={'value': 13, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,142 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_button'====== Args={'value': 6, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,142 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_inlane'====== Args={'value': 13, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,143 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_jet'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,144 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_slingshot'====== Args={'value': 13, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,144 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_shooter_lane'====== Args={'value': 6, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,144 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_start_button'====== Args={'value': 7, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,145 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_2'====== Args={'value': 6, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,145 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_3'====== Args={'value': 6, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,146 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_4'====== Args={'value': 6, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,146 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_5'====== Args={'value': 6, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,147 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_6'====== Args={'value': 6, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,147 : INFO : EventManager : Event: ======'machine_var_audits_player_score'====== Args={'value': {'average': 7346, 'top': [92000, 83000, 27000, 23000, 19000, 13000, 12000, 10000, 7000, 7000], 'total': 49}, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,147 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 131, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,148 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_button'====== Args={'value': 671, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,148 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_inlane'====== Args={'value': 4, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,150 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 300, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,151 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_slingshot'====== Args={'value': 73, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,152 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_button'====== Args={'value': 664, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,152 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_inlane'====== Args={'value': 21, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,153 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 229, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,153 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_slingshot'====== Args={'value': 54, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,154 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_shooter_lane'====== Args={'value': 192, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,154 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_start_button'====== Args={'value': 123, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,155 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_1'====== Args={'value': 237, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,155 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_2'====== Args={'value': 178, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,156 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_3'====== Args={'value': 168, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,156 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_4'====== Args={'value': 163, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,157 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_5'====== Args={'value': 161, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,157 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_6'====== Args={'value': 183, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,158 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_eject'====== Args={'value': 198, 'prev_value': None, 'change': True}
+2026-01-23 08:51:45,160 : INFO : EventManager : Event: ======'init_phase_5'====== Args={}
+2026-01-23 08:51:45,239 : INFO : EventManager : Event: ======'init_done'====== Args={}
+2026-01-23 08:51:45,243 : INFO : EventManager : Event: ======'machine_reset_phase_1'====== Args={}
+2026-01-23 08:51:45,246 : INFO : EventManager : Event: ======'slide_welcome_slide_removed'====== Args={'_from_bcp': True}
+2026-01-23 08:51:45,253 : INFO : EventManager : Event: ======'slide_welcome_slide_created'====== Args={'_from_bcp': True}
+2026-01-23 08:51:45,255 : INFO : EventManager : Event: ======'machine_reset_phase_2'====== Args={}
+2026-01-23 08:51:45,255 : INFO : EventManager : Event: ======'machine_reset_phase_3'====== Args={}
+2026-01-23 08:51:45,255 : INFO : EventManager : Event: ======'reset_complete'====== Args={}
+2026-01-23 08:51:45,255 : INFO : EventManager : Event: ======'mode_attract_will_start'====== Args={}
+2026-01-23 08:51:45,258 : INFO : EventManager : Event: ======'mode_attract_starting'====== Args={}
+2026-01-23 08:51:45,258 : INFO : Mode.attract : Started. Priority: 10
+2026-01-23 08:51:45,258 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-01-23 08:51:45,258 : INFO : EventManager : Event: ======'mode_attract_started'====== Args={}
+2026-01-23 08:51:45,260 : INFO : EventManager : Event: ======'collecting_balls_complete'====== Args={}
+2026-01-23 08:51:45,347 : INFO : EventManager : Event: ======'slide_welcome_slide_active'====== Args={'_from_bcp': True}
+2026-01-23 08:51:45,348 : INFO : EventManager : Event: ======'slide_awesome_slide_created'====== Args={'_from_bcp': True}
+2026-01-23 08:51:45,348 : INFO : EventManager : Event: ======'slide_awesome_slide_active'====== Args={'_from_bcp': True}
+2026-01-23 08:51:45,348 : INFO : Machine : Starting the main run loop with active modes: [<Mode.attract>]
+2026-01-23 08:51:48,269 : INFO : EventManager : Event: ======'slide_press_start_created'====== Args={'_from_bcp': True}
+2026-01-23 08:51:48,275 : INFO : EventManager : Event: ======'slide_press_start_active'====== Args={'_from_bcp': True}
+2026-01-23 08:51:50,397 : INFO : BcpServer : New client connected.
+2026-01-23 08:51:51,283 : INFO : EventManager : Event: ======'slide_mission_pinball_created'====== Args={'_from_bcp': True}
+2026-01-23 08:51:51,284 : INFO : EventManager : Event: ======'slide_mission_pinball_active'====== Args={'_from_bcp': True}
+2026-01-23 08:51:54,253 : INFO : EventManager : Event: ======'slide_last_game_score_slide_created'====== Args={'_from_bcp': True}
+2026-01-23 08:51:54,256 : INFO : EventManager : Event: ======'slide_last_game_score_slide_active'====== Args={'_from_bcp': True}
+2026-01-23 08:51:57,054 : INFO : SwitchController : <<<<<<< 's_start_button' active >>>>>>>
+2026-01-23 08:51:57,115 : INFO : SwitchController : <<<<<<< 's_start_button' inactive >>>>>>>
+2026-01-23 08:51:57,116 : INFO : EventManager : Event: ======'request_to_start_game'====== Args={}
+2026-01-23 08:51:57,117 : INFO : EventManager : Event: ======'game_start'====== Args={'buttons': [], 'hold_time': 0.06300000000192085}
+2026-01-23 08:51:57,118 : INFO : EventManager : Event: ======'mode_game_will_start'====== Args={'buttons': [], 'hold_time': 0.06300000000192085}
+2026-01-23 08:51:57,119 : INFO : EventManager : Event: ======'mode_game_starting'====== Args={'buttons': [], 'hold_time': 0.06300000000192085}
+2026-01-23 08:51:57,119 : INFO : EventManager : Event: ======'mode_attract_will_stop'====== Args={}
+2026-01-23 08:51:57,119 : INFO : EventManager : Event: ======'mode_attract_stopping'====== Args={}
+2026-01-23 08:51:57,120 : INFO : Mode.attract : Stopped.
+2026-01-23 08:51:57,120 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-01-23 08:51:57,121 : INFO : EventManager : Event: ======'mode_attract_stopped'====== Args={}
+2026-01-23 08:51:57,121 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'attract'}
+2026-01-23 08:51:57,121 : INFO : Mode.game : Started. Priority: 20
+2026-01-23 08:51:57,121 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-01-23 08:51:57,122 : INFO : EventManager : Event: ======'mode_game_started'====== Args={'buttons': [], 'hold_time': 0.06300000000192085}
+2026-01-23 08:51:57,147 : INFO : EventManager : Event: ======'game_will_start'====== Args={}
+2026-01-23 08:51:57,149 : INFO : EventManager : Event: ======'game_starting'====== Args={'game': <Mode.game>}
+2026-01-23 08:51:57,152 : INFO : EventManager : Unordered handler for class <Auditor> on event game_ended with priority 1. Handlers: [RegisteredHandler(callback=<bound method Auditor.disable of <Auditor>>, priority=1, kwargs={}, key=UUID('7ba65e06-9da9-4da8-a465-b8c12dca29cf'), condition=None, blocking_facility=None), RegisteredHandler(callback=<bound method Auditor._save_audits of <Auditor>>, priority=1, kwargs={}, key=UUID('17b44b7d-6612-40c3-9a8f-c34131fb27c2'), condition=None, blocking_facility=None)]. The order of those handlers is not defined and they will be executed in random order. This might lead to race conditions and potential bugs.
+2026-01-23 08:51:57,152 : INFO : EventManager : Event: ======'player_add_request'====== Args={}
+2026-01-23 08:51:57,154 : INFO : EventManager : Event: ======'player_will_add'====== Args={'number': 1}
+2026-01-23 08:51:57,154 : INFO : EventManager : Event: ======'player_adding'====== Args={'player': <Player 1>, 'number': 1}
+2026-01-23 08:51:57,155 : INFO : EventManager : Event: ======'player_added'====== Args={'player': <Player 1>, 'num': 1}
+2026-01-23 08:51:57,155 : INFO : Mode.game : Player added successfully. Total players: 1
+2026-01-23 08:51:57,156 : INFO : EventManager : Event: ======'player_index'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-01-23 08:51:57,156 : INFO : EventManager : Event: ======'player_number'====== Args={'value': 1, 'prev_value': 1, 'change': 0, 'player_num': 1}
+2026-01-23 08:51:57,157 : INFO : EventManager : Event: ======'player_double_used_this_ball'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-01-23 08:51:57,157 : INFO : EventManager : Event: ======'player_nb_bumpers'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-01-23 08:51:57,157 : INFO : EventManager : Event: ======'player_score'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-01-23 08:51:57,160 : INFO : EventManager : Event: ======'slide_awesome_slide_removed'====== Args={'_from_bcp': True}
+2026-01-23 08:51:57,161 : INFO : EventManager : Event: ======'game_started'====== Args={}
+2026-01-23 08:51:57,222 : INFO : EventManager : Event: ======'player_turn_will_start'====== Args={'player': <Player 1>, 'number': 1}
+2026-01-23 08:51:57,224 : INFO : EventManager : Event: ======'slide_press_start_removed'====== Args={'_from_bcp': True}
+2026-01-23 08:51:57,225 : INFO : EventManager : Event: ======'slide_mission_pinball_removed'====== Args={'_from_bcp': True}
+2026-01-23 08:51:57,225 : INFO : EventManager : Event: ======'slide_last_game_score_slide_removed'====== Args={'_from_bcp': True}
+2026-01-23 08:51:57,225 : INFO : EventManager : Event: ======'slide_welcome_slide_active'====== Args={'_from_bcp': True}
+2026-01-23 08:51:57,227 : INFO : EventManager : Event: ======'player_turn_starting'====== Args={'player': <Player 1>, 'number': 1}
+2026-01-23 08:51:57,228 : INFO : EventManager : Event: ======'player_ball'====== Args={'value': 1, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-01-23 08:51:57,231 : INFO : EventManager : Event: ======'player_turn_started'====== Args={'player': <Player 1>, 'number': 1}
+2026-01-23 08:51:57,234 : INFO : EventManager : Event: ======'ball_will_start'====== Args={'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-01-23 08:51:57,242 : INFO : EventManager : Event: ======'ball_starting'====== Args={'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-01-23 08:51:57,243 : INFO : EventManager : Event: ======'balls_in_play'====== Args={'balls': 1}
+2026-01-23 08:51:57,244 : INFO : EventManager : Event: ======'ball_started'====== Args={'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-01-23 08:51:57,245 : INFO : EventManager : Event: ======'mode_base_will_start'====== Args={'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-01-23 08:51:57,245 : ERROR : asyncio : Exception in callback EventManager.process_event_queue()
+handle: <Handle EventManager.process_event_queue()>
+Traceback (most recent call last):
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\events.py", line 755, in _run_handlers
+    result = handler.callback(**merged_kwargs)
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\mode.py", line 218, in start
+    result = item.method(config=self.config.get(item.config_section, self.config),
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\config_player.py", line 221, in mode_start
+    event_keys = self.register_player_events(config, mode, priority)
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\config_player.py", line 315, in register_player_events
+    self.machine.events.add_handler(
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\events.py", line 235, in add_handler
+    event, condition, additional_priority = self.get_event_and_condition_from_string(event)
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\events.py", line 94, in get_event_and_condition_from_string
+    raise ValueError('Cannot handle events with spaces in the event name, '
+ValueError: Cannot handle events with spaces in the event name, please remedy "player_nb_bumpers"{value == 3 and player.base_double_used == 0}""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Program Files\Python39\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\events.py", line 846, in process_event_queue
+    self._process_event(event=event[0],
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\events.py", line 808, in _process_event
+    result = self._run_handlers(event, ev_type, kwargs)
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\events.py", line 757, in _run_handlers
+    raise EventHandlerException(
+mpf.core.events.EventHandlerException: Exception while processing RegisteredHandler(callback=<bound method Mode.start of <Mode.base>>, priority=100, kwargs={}, key=UUID('d90038b0-1ac1-4654-9667-16b69dfa4fd5'), condition=None, blocking_facility=None) for event ball_started. Cannot handle events with spaces in the event name, please remedy "player_nb_bumpers"{value == 3 and player.base_double_used == 0}""
+2026-01-23 08:51:57,258 : INFO : Machine : Shutting down...
+2026-01-23 08:51:57,258 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2026-01-23 08:51:57,262 : INFO : EventManager : Event: ======'mode_game_will_stop'====== Args={}
+2026-01-23 08:51:57,263 : INFO : EventManager : Event: ======'mode_game_stopping'====== Args={}
+2026-01-23 08:51:57,264 : INFO : Mode.game : Stopped.
+2026-01-23 08:51:57,265 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-01-23 08:51:57,266 : INFO : EventManager : Event: ======'mode_game_stopped'====== Args={}
+2026-01-23 08:51:57,267 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'game'}
+2026-01-23 08:51:57,272 : ERROR : Machine : Runtime Exception
+Traceback (most recent call last):
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\events.py", line 755, in _run_handlers
+    result = handler.callback(**merged_kwargs)
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\mode.py", line 218, in start
+    result = item.method(config=self.config.get(item.config_section, self.config),
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\config_player.py", line 221, in mode_start
+    event_keys = self.register_player_events(config, mode, priority)
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\config_player.py", line 315, in register_player_events
+    self.machine.events.add_handler(
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\events.py", line 235, in add_handler
+    event, condition, additional_priority = self.get_event_and_condition_from_string(event)
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\events.py", line 94, in get_event_and_condition_from_string
+    raise ValueError('Cannot handle events with spaces in the event name, '
+ValueError: Cannot handle events with spaces in the event name, please remedy "player_nb_bumpers"{value == 3 and player.base_double_used == 0}""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\machine.py", line 808, in _run_loop
+    raise self._exception['exception']
+  File "C:\Program Files\Python39\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\events.py", line 846, in process_event_queue
+    self._process_event(event=event[0],
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\events.py", line 808, in _process_event
+    result = self._run_handlers(event, ev_type, kwargs)
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\events.py", line 757, in _run_handlers
+    raise EventHandlerException(
+mpf.core.events.EventHandlerException: Exception while processing RegisteredHandler(callback=<bound method Mode.start of <Mode.base>>, priority=100, kwargs={}, key=UUID('d90038b0-1ac1-4654-9667-16b69dfa4fd5'), condition=None, blocking_facility=None) for event ball_started. Cannot handle events with spaces in the event name, please remedy "player_nb_bumpers"{value == 3 and player.base_double_used == 0}""
+2026-01-23 08:52:08,248 : ERROR : root : 
+Traceback (most recent call last):
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\events.py", line 755, in _run_handlers
+    result = handler.callback(**merged_kwargs)
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\mode.py", line 218, in start
+    result = item.method(config=self.config.get(item.config_section, self.config),
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\config_player.py", line 221, in mode_start
+    event_keys = self.register_player_events(config, mode, priority)
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\config_player.py", line 315, in register_player_events
+    self.machine.events.add_handler(
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\events.py", line 235, in add_handler
+    event, condition, additional_priority = self.get_event_and_condition_from_string(event)
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\events.py", line 94, in get_event_and_condition_from_string
+    raise ValueError('Cannot handle events with spaces in the event name, '
+ValueError: Cannot handle events with spaces in the event name, please remedy "player_nb_bumpers"{value == 3 and player.base_double_used == 0}""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\machine.py", line 808, in _run_loop
+    raise self._exception['exception']
+  File "C:\Program Files\Python39\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\events.py", line 846, in process_event_queue
+    self._process_event(event=event[0],
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\events.py", line 808, in _process_event
+    result = self._run_handlers(event, ev_type, kwargs)
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\events.py", line 757, in _run_handlers
+    raise EventHandlerException(
+mpf.core.events.EventHandlerException: Exception while processing RegisteredHandler(callback=<bound method Mode.start of <Mode.base>>, priority=100, kwargs={}, key=UUID('d90038b0-1ac1-4654-9667-16b69dfa4fd5'), condition=None, blocking_facility=None) for event ball_started. Cannot handle events with spaces in the event name, please remedy "player_nb_bumpers"{value == 3 and player.base_double_used == 0}""
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\commands\game.py", line 240, in __init__
+    self.machine.run()
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\machine.py", line 704, in run
+    self._run_loop()
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\machine.py", line 811, in _run_loop
+    report_crash(self._exception['exception'], "exception_during_run", self.config)
+  File "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\core\crash_reporter.py", line 236, in report_crash
+    response = input("Do you want to report the crash to the MPF team (yes/no/show)? ")
+EOFError

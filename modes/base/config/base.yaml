@@ -33,7 +33,7 @@ variable_player:
   
 
 event_player:
-  player_nb_bumpers{value == 3 and player.base_double_used == 0}:
+  player_nb_bumpers{value == 3, player.base_double_used == 0}:
     - start_double_mode
   
 

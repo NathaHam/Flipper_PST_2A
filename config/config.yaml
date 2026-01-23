@@ -166,10 +166,12 @@ coils:
   c_left_slingshot:
     number: A2-B1-0
     label: "Left slingshot"
+    default_pulse_ms: 20
   
   c_right_slingshot:
     number: A2-B1-5
     label: "Right slingshot"
+    default_pulse_ms: 20
   
   c_left_jet_bumper:
     number: A2-B0-6
