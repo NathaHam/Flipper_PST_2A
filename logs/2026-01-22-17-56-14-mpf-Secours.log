@@ -1,0 +1,14 @@
+2026-01-22 17:56:14,464 : INFO : root : Loading config.
+2026-01-22 17:56:14,485 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2026-01-22 17:56:14,487 : WARNING : ConfigProcessor : Config file in cache changed: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\config\config.yaml
+2026-01-22 17:56:14,487 : INFO : ConfigProcessor : Loading config from file C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\mpfconfig.yaml.
+2026-01-22 17:56:14,506 : INFO : ConfigProcessor : Loading config: C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpf\mpfconfig.yaml
+2026-01-22 17:56:14,508 : INFO : ConfigProcessor : Loading config from file C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\config\config.yaml.
+2026-01-22 17:56:14,512 : INFO : ConfigProcessor : Loading config: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\config\config.yaml
+2026-01-22 17:56:14,512 : INFO : ConfigProcessor : Config file cache created: C:\Users\Julie\AppData\Local\Temp\8c3867672ce632ff0216866e56bf7abb.mpf_cache
+2026-01-22 17:56:14,756 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\aec98020908bf7913aab6c900ad964f8.mpf_cache
+2026-01-22 17:56:14,758 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\2e0d296307649cdcf8c06989fc8ff247.mpf_cache
+2026-01-22 17:56:14,758 : WARNING : ConfigProcessor : Config file in cache changed: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\modes\base\config\base.yaml
+2026-01-22 17:56:14,758 : INFO : ConfigProcessor : Loading config from file C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\modes\base\config\base.yaml.
+2026-01-22 17:56:14,758 : INFO : ConfigProcessor : Loading config: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\modes\base\config\base.yaml
+2026-01-22 17:56:14,766 : INFO : ConfigProcessor : Config file cache created: C:\Users\Julie\AppData\Local\Temp\83a83f87c71f8f0155be3e4274995f15.mpf_cache

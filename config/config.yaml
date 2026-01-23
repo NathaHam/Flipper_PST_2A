@@ -2,7 +2,14 @@
 
 modes:
   - base
+  - double
 
+player_vars:
+  double_used_this_ball:
+    initial_value: 0
+  
+  nb_bumpers:
+    initial_value: 0
 
 displays:
   window:
@@ -54,6 +61,9 @@ keyboard:
   'p':
     switch: s_shooter_lane
     toggle: true
+  'd':
+    event: start_double_mode
+  
   
 hardware:
   platform: p3_roc

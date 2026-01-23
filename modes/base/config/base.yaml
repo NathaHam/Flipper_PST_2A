@@ -4,16 +4,26 @@ mode:
   start_events: ball_started
   priority: 100
 
-
 variable_player:
+  
+  mode_base_started:
+    nb_bumpers: 0
+    base_double_used: 0
+  
+  mode_double_started:
+    base_double_used: 1
+  
   s_left_jet_active:
     score: 1000
+    nb_bumpers: nb_bumpers+1
     
   s_right_jet_active:
     score: 1000
+    nb_bumpers: nb_bumpers+1
   
   s_bottom_jet_active:
-    score: 1000  
+    score: 1000
+    nb_bumpers: nb_bumpers+1    
   
   s_left_slingshot_active:
     score: 500
@@ -21,6 +31,12 @@ variable_player:
   s_right_slingshot_active:
     score: 500
   
+
+event_player:
+  player_nb_bumpers{value == 3 and player.base_double_used == 0}:
+    - start_double_mode
+  
+
 slide_player:
   mode_base_started:
     widgets:
@@ -46,6 +62,8 @@ slide_player:
         anchor_y: bottom
         font_size: 50
         
+
+
 sound_player:
   mode_base_started:
     untitled:
