@@ -1,9 +1,13 @@
 #config_version=6
 
+#définition du mode
 mode:
   start_events: start_double_mode
+  stop_events: timer_fin_mode_complete
   priority: 300
 
+
+#variables utilsiées (active signifie que le switch est activé (collision entre la bille et l'objet sur le plateau))
 variable_player:
   s_left_jet_active:
     score: 1000
@@ -14,21 +18,15 @@ variable_player:
   s_bottom_jet_active:
     score: 1000
 
-counters:
-  stop_counter:
-    count_events: #élements incrémentants le compteur
-      - s_left_jet_active
-      - s_right_jet_active
-      - s_bottom_jet_active
-    starting_count: 0
-    count_complete_value: 5
-    reset_on_complete: false
-    events_when_complete: #quand le compteur vaut 10 le mode double est lancé
-      - stop_double_mode
-    reset_events:
-      - ball_started
-      - start_double_mode
-    
+#désactivation après 10s (unité par défaut : secondes)
+timers:
+  fin_mode:
+    start_value: 10
+    end_value: 0
+    direction: down
+    start_running: true
+
+#affichage  
 slide_player:
   mode_double_started:
     widgets:
