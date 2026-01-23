@@ -7,7 +7,6 @@ mode:
 variable_player:
   
   mode_base_started:
-    nb_bumpers: 0
     base_double_used: 0
   
   mode_double_started:
@@ -15,27 +14,35 @@ variable_player:
   
   s_left_jet_active:
     score: 1000
-    nb_bumpers: nb_bumpers+1
     
   s_right_jet_active:
     score: 1000
-    nb_bumpers: nb_bumpers+1
   
   s_bottom_jet_active:
-    score: 1000
-    nb_bumpers: nb_bumpers+1    
+    score: 1000 
   
   s_left_slingshot_active:
     score: 500
   
   s_right_slingshot_active:
     score: 500
-  
 
-event_player:
-  player_nb_bumpers{value == 3, player.base_double_used == 0}:
-    - start_double_mode
-  
+
+counters:
+  bumper_counter:
+    count_events:
+      - s_left_jet_active
+      - s_right_jet_active
+      - s_bottom_jet_active
+    starting_count: 0
+    count_complete_value: 10
+    reset_on_complete: false
+    events_when_complete:
+      - start_double_mode
+    reset_events:
+      - ball_started
+      - stop_double_mode
+
 
 slide_player:
   mode_base_started:
