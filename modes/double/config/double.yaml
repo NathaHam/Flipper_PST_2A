@@ -26,6 +26,11 @@ timers:
     direction: down
     start_running: true
 
+
+event_player:
+  timer_fin_mode_complete:
+    mode_double_stopped: {}
+
 #affichage  
 slide_player:
   mode_double_started:

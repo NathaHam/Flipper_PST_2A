@@ -1,0 +1,81 @@
+2026-01-23 15:56:28,438 : kivy : deps: Successfully imported "kivy_deps.gstreamer" 0.3.3
+2026-01-23 15:56:28,438 : kivy : deps: Successfully imported "kivy_deps.angle" 0.3.3
+2026-01-23 15:56:28,438 : kivy : deps: Successfully imported "kivy_deps.glew" 0.3.1
+2026-01-23 15:56:28,438 : kivy : deps: Successfully imported "kivy_deps.sdl2" 0.6.0
+2026-01-23 15:56:28,438 : kivy : Kivy: v2.2.1
+2026-01-23 15:56:28,438 : kivy : Kivy: Installed at "C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\kivy\__init__.py"
+2026-01-23 15:56:28,438 : kivy : Python: v3.9.13 (tags/v3.9.13:6de2ca5, May 17 2022, 16:36:42) [MSC v.1929 64 bit (AMD64)]
+2026-01-23 15:56:28,438 : kivy : Python: Interpreter at "C:\Users\Julie\Desktop\nmpfenv\Scripts\python.exe"
+2026-01-23 15:56:28,486 : kivy : Factory: 190 symbols loaded
+2026-01-23 15:56:28,996 : kivy : ImageLoaderFFPy: Using ffpyplayer 4.5.1
+2026-01-23 15:56:28,996 : kivy : Image: Providers: img_tex, img_dds, img_sdl2, img_pil, img_ffpyplayer 
+2026-01-23 15:56:29,346 : kivy : VideoGstplayer: Using Gstreamer 1.18.5.0
+2026-01-23 15:56:29,346 : kivy : Video: Provider: gstplayer
+2026-01-23 15:56:29,467 : root : Loading MPF-MC controller
+2026-01-23 15:56:29,495 : YamlMultifileConfigLoader : Machine config file #1: config
+2026-01-23 15:56:29,496 : ConfigProcessor : Config file in cache changed: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\config\config
+2026-01-23 15:56:29,497 : ConfigProcessor : Loading config from file C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpfmc\mcconfig.yaml.
+2026-01-23 15:56:29,516 : ConfigProcessor : Loading config: C:\Users\Julie\Desktop\nmpfenv\lib\site-packages\mpfmc\mcconfig.yaml
+2026-01-23 15:56:29,517 : ConfigProcessor : Loading config from file C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\config\config.
+2026-01-23 15:56:29,526 : ConfigProcessor : Loading config: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\config\config
+2026-01-23 15:56:29,529 : ConfigProcessor : Config file cache created: C:\Users\Julie\AppData\Local\Temp\ddff26b76128dcc82bd11bda56e7bb01.mpf_cache
+2026-01-23 15:56:29,532 : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\aec98020908bf7913aab6c900ad964f8.mpf_cache
+2026-01-23 15:56:29,533 : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\2e0d296307649cdcf8c06989fc8ff247.mpf_cache
+2026-01-23 15:56:29,535 : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\83a83f87c71f8f0155be3e4274995f15.mpf_cache
+2026-01-23 15:56:29,537 : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\e934997bb52f59800fe449c333f9b2d6.mpf_cache
+2026-01-23 15:56:29,539 : mpfmc : Mission Pinball Framework Media Controller (MPF-MC) v0.57.1. Requires MPF v0.57.0 or newer.
+2026-01-23 15:56:29,539 : mpfmc : Found MPF v0.57.3
+2026-01-23 15:56:29,540 : mpfmc : Machine path: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A
+2026-01-23 15:56:29,540 : mpfmc : Starting clock at 60.0Hz
+2026-01-23 15:56:29,579 : kivy : Text: Provider: sdl2
+2026-01-23 15:56:29,705 : kivy : Window: Provider: sdl2
+2026-01-23 15:56:30,137 : kivy : GL: Using the "OpenGL" graphics system
+2026-01-23 15:56:30,139 : kivy : GL: GLEW initialization succeeded
+2026-01-23 15:56:30,141 : kivy : GL: Backend used <glew>
+2026-01-23 15:56:30,141 : kivy : GL: OpenGL version <b'4.6.0 - Build 31.0.101.4255'>
+2026-01-23 15:56:30,141 : kivy : GL: OpenGL vendor <b'Intel'>
+2026-01-23 15:56:30,141 : kivy : GL: OpenGL renderer <b'Intel(R) Iris(R) Xe Graphics'>
+2026-01-23 15:56:30,141 : kivy : GL: OpenGL parsed version: 4, 6
+2026-01-23 15:56:30,141 : kivy : GL: Shading version <b'4.60 - Build 31.0.101.4255'>
+2026-01-23 15:56:30,141 : kivy : GL: Texture max size <16384>
+2026-01-23 15:56:30,141 : kivy : GL: Texture max units <32>
+2026-01-23 15:56:30,188 : kivy : Window: auto add sdl2 input provider
+2026-01-23 15:56:30,189 : kivy : Window: virtual keyboard not allowed, single mode, not docked
+2026-01-23 15:56:31,158 : AudioInterface : Initialized
+2026-01-23 15:56:31,158 : AudioInterface : Loaded SDL 2.26.4
+2026-01-23 15:56:31,158 : AudioInterface : Loaded SDL_Mixer 2.6.3
+2026-01-23 15:56:31,158 : AudioInterface : Loaded GStreamer 1.18.5.0
+2026-01-23 15:56:31,158 : AudioInterface : Loaded GLib 2.62.6
+2026-01-23 15:56:31,158 : AudioInterface : Settings requested - rate: 44100, channels: 1, buffer: 2048 samples
+2026-01-23 15:56:31,158 : AudioInterface : Settings in use - rate: 44100, channels: 1, buffer: 2048 samples (4096 bytes @ 2 bytes per sample)
+2026-01-23 15:56:31,159 : SoundSystem : Setting master volume to 0.0
+2026-01-23 15:56:31,160 : AudioInterface : Enabling audio playback
+2026-01-23 15:56:31,165 : kivy : Base: Start application main loop
+2026-01-23 15:56:31,167 : EventManager : Event: ======'display_window_initialized'====== Args={}
+2026-01-23 15:56:31,196 : mpfmc : Display: Setting 'window' as default display
+2026-01-23 15:56:31,219 : EventManager : Event: ======'displays_initialized'====== Args={}
+2026-01-23 15:56:31,221 : EventManager : Event: ======'slide_window_blank_created'====== Args={}
+2026-01-23 15:56:31,221 : EventManager : Event: ======'display_window_ready'====== Args={}
+2026-01-23 15:56:31,242 : EventManager : Event: ======'init_phase_1'====== Args={}
+2026-01-23 15:56:31,247 : EventManager : Event: ======'mc_ready'====== Args={}
+2026-01-23 15:56:31,247 : EventManager : Event: ======'init_phase_2'====== Args={}
+2026-01-23 15:56:31,252 : EventManager : Event: ======'init_phase_3'====== Args={}
+2026-01-23 15:56:31,255 : EventManager : Event: ======'init_phase_4'====== Args={}
+2026-01-23 15:56:31,256 : EventManager : Event: ======'init_phase_5'====== Args={}
+2026-01-23 15:56:31,256 : EventManager : Event: ======'init_done'====== Args={}
+2026-01-23 15:56:31,256 : MPF-MC BCP Server : Starting up on localhost port 5050
+2026-01-23 15:56:31,264 : MPF-MC BCP Server : Waiting for a connection...
+2026-01-23 15:56:31,270 : kivy : GL: NPOT texture support is available
+2026-01-23 15:56:31,272 : EventManager : Event: ======'slide_welcome_slide_created'====== Args={}
+2026-01-23 15:56:31,278 : EventManager : Event: ======'slide_welcome_slide_active'====== Args={}
+2026-01-23 15:56:31,287 : EventManager : Event: ======'client_disconnected'====== Args={'host': '127.0.0.1', 'port': 5050}
+2026-01-23 15:56:45,772 : kivy : Base: Leaving application in progress...
+2026-01-23 15:56:46,088 : mpfmc : Stopping...
+2026-01-23 15:56:46,089 : EventManager : Event: ======'shutdown'====== Args={}
+2026-01-23 15:56:46,089 : AudioInterface : Disabling audio playback
+2026-01-23 15:56:46,089 : mpfmc : Loop rate 70.35 Hz
+2026-01-23 15:56:46,089 : root : MC run loop ended.
+2026-01-23 15:56:46,089 : root : Stopping child threads... (3 remaining)
+2026-01-23 15:56:46,342 : MPF-MC BCP Server : Stopping BCP listener thread
+2026-01-23 15:56:46,389 : MPF-MC BCP Server : Stopping BCP sending thread
+2026-01-23 15:56:46,500 : root : All child threads stopped.

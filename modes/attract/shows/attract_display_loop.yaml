@@ -40,18 +40,6 @@
 
 - duration: 3
   slides:
-    mission_pinball:
-      widgets:
-      - type: Text
-        text: MISSION PINBALL
-        color: red
-      transition:
-        type: move_in
-        duration: 1s
-        direction: top
-
-- duration: 3
-  slides:
     last_game_score_slide:
       widgets:
       - type: text

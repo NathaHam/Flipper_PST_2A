@@ -164,6 +164,7 @@ coils:
   c_auto_launch:
     number: A2-B0-2
     label: "Auto-launch Coil"
+    default_pulse_ms: 20
   
   c_left_slingshot:
     number: A2-B1-0
@@ -214,7 +215,7 @@ autofire_coils:
 #déclaration du plateau
 playfields:
   playfield:
-    default_source_device: bd_plunger
+    default_source_device: bd_through
     tags: default
 
 #déclaration batteurs
@@ -236,13 +237,14 @@ ball_devices:
     jam_switch: s_through_eject
     eject_coil_jam_pulse: 15ms
     eject_targets: bd_plunger
-    eject_timeouts: 3s
+    eject_timeouts: 0.5s
     debug: true
   
   bd_plunger:
     ball_switches: s_shooter_lane
-    mechanical_eject: true
-    eject_timeouts: 5s
+    eject_coil: c_auto_launch
+    mechanical_eject: false
+    eject_timeouts: 0.5s
 
 
 #paramétrage audio

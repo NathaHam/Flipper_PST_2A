@@ -67,6 +67,20 @@ slide_player:
         font_size: 50
         
 
+multiballs:
+  six_ball_multiball:
+    ball_count: 6
+    ball_count_type: total
+    shoot_again: 5s
+    enable_events: start_double_mode
+    disable_events: six_ball_multiball_started
+    start_events: mode_double_stopped
+    
+    
+    
+    
+
+
 #bande son du mode
 sound_player:
   mode_base_started:
