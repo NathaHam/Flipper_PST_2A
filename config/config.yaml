@@ -215,7 +215,7 @@ autofire_coils:
 #déclaration du plateau
 playfields:
   playfield:
-    default_source_device: bd_through
+    default_source_device: bd_plunger
     tags: default
 
 #déclaration batteurs
@@ -243,7 +243,7 @@ ball_devices:
   bd_plunger:
     ball_switches: s_shooter_lane
     eject_coil: c_auto_launch
-    mechanical_eject: false
+    mechanical_eject: true
     eject_timeouts: 0.5s
 
 
