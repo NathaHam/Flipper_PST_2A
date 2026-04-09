@@ -1,0 +1,32 @@
+#config_version=6
+
+mode:
+  start_events: start_mode_slingshots
+  stop_events: stop_mode_slingshots
+  priority: 200
+
+
+event_player:
+  slingshot_left_hit: start_mode_hurryup
+  slingshot_right_hit: start_mode_hurryup
+  mode_hurryup_stopped: mode_base_started
+
+
+shots:
+  slingshot_left:
+   switch: s_left_slingshot
+  slingshot_right:
+   switch: s_right_slingshot
+  
+shot_groups:
+ slingshots:
+  shots: slingshot_left, slingshot_right
+
+variable_player:
+  slingshots_hit:
+    score: 500
+
+sound_player:
+  slingshots_hit: 
+    slingshot_effect:
+      bus: effects

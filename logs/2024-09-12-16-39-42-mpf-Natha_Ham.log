@@ -1,6 +1,0 @@
-2024-09-12 16:39:42,514 : INFO : root : Loading config.
-2024-09-12 16:39:42,518 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
-2024-09-12 16:39:42,518 : WARNING : ConfigProcessor : Config file in cache changed: C:\Users\natha\Desktop\MPF\disco\config\config.yaml
-2024-09-12 16:39:42,518 : INFO : ConfigProcessor : Loading config from file c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf\mpfconfig.yaml.
-2024-09-12 16:39:42,524 : INFO : ConfigProcessor : Loading config: c:\users\natha\desktop\mpf\mpfenv\lib\site-packages\mpf\mpfconfig.yaml
-2024-09-12 16:39:42,524 : INFO : ConfigProcessor : Loading config from file C:\Users\natha\Desktop\MPF\disco\config\config.yaml.

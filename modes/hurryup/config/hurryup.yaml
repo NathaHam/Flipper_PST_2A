@@ -1,0 +1,44 @@
+#config_version=6
+
+mode:
+  start_events: start_mode_hurryup
+  stop_events: stop_mode_hurryup
+  priority: 1000
+
+event_player:
+  timer_hurryup_timer_complete: stop_mode_hurryup
+  hurryup_left_hit: stop_mode_hurryup
+  hurryup_right_hit: stop_mode_hurryup
+  timer_hurryup_timer_tick:
+    hurryup_value:
+      current_hurryup:
+        type: int
+        value: 100_000 - ticks * 1_000
+
+shots:
+  hurryup_left:
+   switch: s_left_slingshot
+  hurryup_right:
+   switch: s_right_slingshot
+
+slide_player:
+  mode_hurryup_started: hurryup_slide
+
+timers:
+  hurryup_timer:
+    end_value: 100
+    start_running: true
+    tick_interval: 100ms
+
+variable_player:
+  hurryup_left_hit:
+    score: 100_000 - device.timers.hurryup_timer.ticks * 1_000
+  hurryup_right_hit:
+    score: 100_000 - device.timers.hurryup_timer.ticks * 1_000
+
+sound_player:
+  mode_hurryup_started: 
+    Hurryup:
+      bus: music
+    Hit_the_slingshot_to_collect:
+      bus: voice

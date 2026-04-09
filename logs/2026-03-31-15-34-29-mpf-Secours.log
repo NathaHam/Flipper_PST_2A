@@ -1,0 +1,83 @@
+2026-03-31 15:34:29,246 : INFO : root : Loading config.
+2026-03-31 15:34:29,256 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2026-03-31 15:34:29,258 : WARNING : ConfigProcessor : Config file in cache changed: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine_godot\pst\config\config.yaml
+2026-03-31 15:34:29,258 : INFO : ConfigProcessor : Loading config from file C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\mpfconfig.yaml.
+2026-03-31 15:34:29,280 : INFO : ConfigProcessor : Loading config: C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\mpfconfig.yaml
+2026-03-31 15:34:29,280 : INFO : ConfigProcessor : Loading config from file C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine_godot\pst\config\config.yaml.
+2026-03-31 15:34:29,284 : INFO : ConfigProcessor : Loading config: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine_godot\pst\config\config.yaml
+2026-03-31 15:34:29,287 : INFO : ConfigProcessor : Loading config: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine_godot\pst\config\config_switches.yaml
+2026-03-31 15:34:29,290 : INFO : ConfigProcessor : Loading config: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine_godot\pst\config\config_ball_devices.yaml
+2026-03-31 15:34:29,293 : INFO : ConfigProcessor : Loading config: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine_godot\pst\config\config_coils.yaml
+2026-03-31 15:34:29,295 : INFO : ConfigProcessor : Loading config: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine_godot\pst\config\config_flippers.yaml
+2026-03-31 15:34:29,299 : INFO : ConfigProcessor : Config file cache created: C:\Users\Julie\AppData\Local\Temp\32fc6c398eb2cf76db49dd7cd841d9cc.mpf_cache
+2026-03-31 15:34:29,479 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\869794d2edeed0caeb170889ffc06bde.mpf_cache
+2026-03-31 15:34:29,481 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\724b0e9d68b249d904bd47c677fcbcf2.mpf_cache
+2026-03-31 15:34:29,482 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\869794d2edeed0caeb170889ffc06bde.mpf_cache
+2026-03-31 15:34:29,484 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\733464f78534e80ea588cf2ac6933748.mpf_cache
+2026-03-31 15:34:29,486 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\35df9fe5cb9138561cb16fcea1b9f452.mpf_cache
+2026-03-31 15:34:29,487 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\caf3723935924a6918a41bc0e3b7da4a.mpf_cache
+2026-03-31 15:34:29,488 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\19fabade47921d8f5cb22cb5e41fa97b.mpf_cache
+2026-03-31 15:34:29,490 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\746164d85dbf02a6a6e418802c92653d.mpf_cache
+2026-03-31 15:34:29,491 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\3e5c2d78602805b7c62149bbf3e29eff.mpf_cache
+2026-03-31 15:34:29,493 : INFO : Machine : Mission Pinball Framework Core Engine v0.80.0.dev13
+2026-03-31 15:34:29,493 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': True, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2026-03-31-15-34-29-mpf-Secours.log', 'pause': False, 'production': False, 'text_ui': True, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': None, 'syslog_address': None, 'full_logfile_path': 'C:\\Users\\Julie\\OneDrive\\Documents\\ESIEA\\2A_2025_2026\\PST\\machine_godot\\pst\\logs\\2026-03-31-15-34-29-mpf-Secours.log'}
+2026-03-31 15:34:29,493 : INFO : Machine : MPF path: C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf
+2026-03-31 15:34:29,493 : INFO : Machine : Machine path: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine_godot\pst
+2026-03-31 15:34:29,493 : INFO : Machine : Platform: win32
+2026-03-31 15:34:29,493 : INFO : Machine : Python executable location: C:\Users\Julie\Desktop\mpf080_env\Scripts\python.exe
+2026-03-31 15:34:29,493 : INFO : Machine : Python version: 3.12.3 (64-bit)
+2026-03-31 15:34:29,496 : INFO : Machine : Initializing MPF...
+2026-03-31 15:34:30,375 : INFO : P-Roc : Connecting to P-ROC
+2026-03-31 15:34:30,479 : INFO : P-Roc : Successfully connected to P-ROC/P3-ROC. Firmware Version: 2. Firmware Revision: 18. Hardware Board ID: 3
+2026-03-31 15:34:30,533 : INFO : EventManager : Event: ======'machine_var_p_roc_version'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2026-03-31 15:34:30,533 : INFO : EventManager : Event: ======'machine_var_p_roc_revision'====== Args={'value': 18, 'prev_value': None, 'change': True}
+2026-03-31 15:34:30,533 : INFO : EventManager : Event: ======'machine_var_p_roc_hardware_version'====== Args={'value': 3, 'prev_value': None, 'change': True}
+2026-03-31 15:34:30,533 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2026-03-31 15:34:30,580 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2026-03-31 15:34:30,580 : INFO : EventManager : Event: ======'machine_var_player1_score'====== Args={'value': 364500, 'prev_value': None, 'change': True}
+2026-03-31 15:34:30,580 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.80.0.dev13', 'prev_value': None, 'change': True}
+2026-03-31 15:34:30,580 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.80.0.dev13, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2026-03-31 15:34:30,582 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.12.3', 'prev_value': None, 'change': True}
+2026-03-31 15:34:30,757 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-11-10.0.26200-SP0', 'prev_value': None, 'change': True}
+2026-03-31 15:34:30,757 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2026-03-31 15:34:30,757 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '11', 'prev_value': None, 'change': True}
+2026-03-31 15:34:30,757 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26200', 'prev_value': None, 'change': True}
+2026-03-31 15:34:30,757 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2026-03-31 15:34:30,757 : INFO : EventManager : Event: ======'machine_var_log_file_path'====== Args={'value': 'C:\\Users\\Julie\\OneDrive\\Documents\\ESIEA\\2A_2025_2026\\PST\\machine_godot\\pst\\logs\\2026-03-31-15-34-29-mpf-Secours.log', 'prev_value': None, 'change': True}
+2026-03-31 15:34:30,757 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2026-03-31 15:34:30,841 : ERROR : asyncio : Exception in callback EventManager._queue_task_done(<Task finishe...ute 'items'")>)
+handle: <Handle EventManager._queue_task_done(<Task finishe...ute 'items'")>)>
+Traceback (most recent call last):
+  File "C:\Users\Julie\AppData\Local\Programs\Python\Python312\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\core\events.py", line 795, in _queue_task_done
+    future.result()
+  File "C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\core\events.py", line 708, in _run_handlers_sequential
+    handler.callback(queue=queue, **merged_kwargs)
+  File "C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\core\config_player.py", line 90, in _initialize_system_wide
+    self.validate_config(
+  File "C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\core\config_player.py", line 112, in validate_config
+    for event, settings in config.items():
+                           ^^^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+2026-03-31 15:34:30,845 : INFO : Machine : Starting the main run loop with active modes: []
+2026-03-31 15:34:30,846 : WARNING : Machine : Attract mode is not active, game will not be playable. Please check your attract mode configuration.
+2026-03-31 15:34:30,847 : INFO : Machine : Shutting down...
+2026-03-31 15:34:30,847 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2026-03-31 15:34:31,856 : ERROR : Machine : Runtime Exception
+Traceback (most recent call last):
+  File "C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\core\machine.py", line 810, in _run_loop
+    raise self._exception['exception']
+  File "C:\Users\Julie\AppData\Local\Programs\Python\Python312\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\core\events.py", line 795, in _queue_task_done
+    future.result()
+  File "C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\core\events.py", line 708, in _run_handlers_sequential
+    handler.callback(queue=queue, **merged_kwargs)
+  File "C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\core\config_player.py", line 90, in _initialize_system_wide
+    self.validate_config(
+  File "C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\core\config_player.py", line 112, in validate_config
+    for event, settings in config.items():
+                           ^^^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+2026-03-31 15:34:31,861 : INFO : root : MPF run loop ended.

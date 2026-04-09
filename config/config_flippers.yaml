@@ -1,0 +1,10 @@
+#config_version=6
+
+flippers:   
+  left_flipper:
+    main_coil: c_flipper_left_main
+    activation_switch: s_left_button
+
+  right_flipper:
+    main_coil: c_flipper_right_main
+    activation_switch: s_right_button

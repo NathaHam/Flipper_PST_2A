@@ -1,0 +1,33 @@
+2025-10-07 15:29:23,972 : INFO : root : Loading config.
+2025-10-07 15:29:23,975 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2025-10-07 15:29:23,975 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\a8ff484aa5b95b399a7a66e0d9147365.mpf_cache
+2025-10-07 15:29:24,053 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\33a1dba7105aa0738925142ef3f3fb1c.mpf_cache
+2025-10-07 15:29:24,055 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\982fa584a6c6d4908c59bccbe524f2fe.mpf_cache
+2025-10-07 15:29:24,055 : INFO : Machine : Mission Pinball Framework Core Engine v0.80.0.dev11
+2025-10-07 15:29:24,055 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': True, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2025-10-07-15-29-23-mpf-MSI.log', 'pause': False, 'production': False, 'text_ui': False, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': 'virtual', 'syslog_address': None, 'full_logfile_path': 'C:\\Users\\natha\\OneDrive\\Bureau\\MPF\\PST\\logs\\2025-10-07-15-29-23-mpf-MSI.log'}
+2025-10-07 15:29:24,055 : INFO : Machine : MPF path: C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf
+2025-10-07 15:29:24,056 : INFO : Machine : Machine path: C:\Users\natha\OneDrive\Bureau\MPF\PST
+2025-10-07 15:29:24,056 : INFO : Machine : Platform: win32
+2025-10-07 15:29:24,056 : INFO : Machine : Python executable location: C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Scripts\python.exe
+2025-10-07 15:29:24,056 : INFO : Machine : Python version: 3.12.3 (64-bit)
+2025-10-07 15:29:24,057 : INFO : Machine : Initializing MPF...
+2025-10-07 15:29:24,142 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2025-10-07 15:29:24,162 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2025-10-07 15:29:24,162 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.80.0.dev11', 'prev_value': None, 'change': True}
+2025-10-07 15:29:24,162 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.80.0.dev11, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2025-10-07 15:29:24,163 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.12.3', 'prev_value': None, 'change': True}
+2025-10-07 15:29:24,342 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-11-10.0.26100-SP0', 'prev_value': None, 'change': True}
+2025-10-07 15:29:24,342 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2025-10-07 15:29:24,342 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '11', 'prev_value': None, 'change': True}
+2025-10-07 15:29:24,342 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26100', 'prev_value': None, 'change': True}
+2025-10-07 15:29:24,342 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2025-10-07 15:29:24,342 : INFO : EventManager : Event: ======'machine_var_log_file_path'====== Args={'value': 'C:\\Users\\natha\\OneDrive\\Bureau\\MPF\\PST\\logs\\2025-10-07-15-29-23-mpf-MSI.log', 'prev_value': None, 'change': True}
+2025-10-07 15:29:24,342 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2025-10-07 15:29:24,353 : INFO : EventManager : Event: ======'init_phase_2'====== Args={}
+2025-10-07 15:29:24,354 : INFO : EventManager : Event: ======'bcp_connection_attempt'====== Args={'name': 'local_display', 'host': 'localhost', 'port': 5050}
+2025-10-07 15:29:24,355 : INFO : BCPClientSocket : Connecting BCP to 'local_display' at localhost:5050...
+2025-10-07 15:45:08,153 : INFO : Machine : Starting the main run loop with active modes: []
+2025-10-07 15:45:08,153 : WARNING : Machine : Attract mode is not active, game will not be playable. Please check your attract mode configuration.
+2025-10-07 15:45:08,156 : INFO : Machine : Shutting down...
+2025-10-07 15:45:08,156 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2025-10-07 15:45:09,162 : INFO : root : MPF run loop ended.

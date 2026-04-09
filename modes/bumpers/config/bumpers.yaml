@@ -1,0 +1,27 @@
+#config_version=6
+
+mode:
+  start_events: start_mode_bumpers
+  stop_events: stop_mode_bumpers
+  priority: 200
+
+shots:
+  bumper_left:
+   switch: s_left_jet
+  bumper_right:
+   switch: s_right_jet
+  bumper_bottom:
+   switch: s_bottom_jet
+  
+shot_groups:
+ bumpers:
+  shots: bumper_left, bumper_right, bumper_bottom
+
+variable_player:
+  bumpers_hit:
+    score: 1_000
+
+sound_player:
+  bumpers_hit: 
+    bumper_effect:
+      bus: effects

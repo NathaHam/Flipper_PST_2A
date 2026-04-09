@@ -1,12 +1,40 @@
 #config_version=6
-##! show: attract_display_loop
-#! - duration: .1
-#!   events: ok_super
-##! mode: attract
 
-show_player:
-  mode_attract_started: attract_display_loop
-##! test
-#! mock_event ok_super
-#! advance_time_and_run .1
-#! assert_event_called ok_super
+mode_settings:
+  selectable_items:
+    - title
+    - gameover
+    - credits
+    - flipdream_logo
+    - mpf_logo
+    - last_scores_1p{machine.player1_score and not machine.player2_score}
+    - last_scores_2p{machine.player2_score and not machine.player3_score}
+    - last_scores_3p{machine.player3_score and not machine.player4_score}
+    - last_scores_4p{machine.player4_score}
+    - Grand_Champion
+    - High_Scores
+  next_item_events: s_right_button_active, timer_attract_carousel_timer_complete
+  previous_item_events: s_left_button_active
+   
+slide_player:
+  mode_attract_started: attract
+
+sound_player:
+  mode_attract_started: 
+    Intro_demarrage:
+      bus: music
+      
+
+timers:
+  attract_carousel_timer:
+    end_value: 1
+    tick_interval: 5s
+    start_running: true
+    control_events:
+      - event: carousel_item_highlighted
+        action: restart
+      - event: flipper_cradle
+        action: stop
+      - event: flipper_cradle_release
+        action: restart
+

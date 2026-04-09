@@ -1,93 +1,34 @@
 #config_version=6
 
-#définitiondu mode
+#mode de base qui demarre au debut de chaque partie
 mode:
-  start_events: ball_started #le mode se lance quand une balle est lancée
+  start_events: ball_starting #le mode se lance quand une balle est lancée
+  stop_events: ball_will_end
   priority: 100
 
-#déclaration des différentes variables du mode (système de points)
-variable_player:
+event_player:
+  mode_base_started:
+    - start_mode_bumpers
+    - start_mode_slingshots
+  mode_base_will_stop:
+    - stop_mode_bumpers
+    - stop_mode_slingshots
 
-  s_left_jet_active:
-    score: 1000
-    
-  s_right_jet_active:
-    score: 1000
-  
-  s_bottom_jet_active:
-    score: 1000 
-  
-  s_left_slingshot_active:
-    score: 500
-  
-  s_right_slingshot_active:
-    score: 500
-
-#compteur qui conditionne le lancement du mode double (cf. modes/double/config/double.yaml)
-counters:
-  bumper_counter:
-    count_events: #élements incrémentants le compteur
-      - s_left_jet_active
-      - s_right_jet_active
-      - s_bottom_jet_active
-    starting_count: 0
-    count_complete_value: 10
-    reset_on_complete: false
-    events_when_complete: #quand le compteur vaut 10 le mode double est lancé
-      - start_double_mode
-    reset_events:
-      - ball_started
-      - stop_double_mode
+  #integration d'un mode hurryup
+  #left_slingshot_hit: start_mode_hurryup
+  #mode_hurryup_stopped: mode_base_started
 
 
-#affichage de l'interface du mode
+
+# shots:
+#   left_slingshot:
+#     switches: s_left_slingshot
+
 slide_player:
-  mode_base_started:
-    widgets:
-      - type: text
-        text: (score)
-        number_grouping: true
-        min_digits: 2
-        font_size: 100
-      
-      - type: text
-        text: PLAYER (number)
-        y: 10
-        x: 10
-        font_size: 50
-        anchor_x: left
-        anchor_y: bottom
-        
-      - type: text
-        text: BALL (ball)
-        y: 10
-        x: right-10
-        anchor_x: right
-        anchor_y: bottom
-        font_size: 50
-        
-
-multiballs:
-  six_ball_multiball:
-    ball_count: 6
-    ball_count_type: total
-    shoot_again: 5s
-    enable_events: start_double_mode
-    disable_events: six_ball_multiball_started
-    start_events: mode_double_stopped
-    
-    
-    
-    
+  mode_base_started: base_slide
 
 
-#bande son du mode
 sound_player:
-  mode_base_started:
-    untitled:
-      action: play
-      loops: -1
-
-  mode_base_stopped:
-    untitled:
-      action: stop
+  mode_base_started: 
+    Base:
+      bus: music

@@ -1,0 +1,63 @@
+[gd_scene load_steps=4 format=3 uid="uid://cxnmtkfgxh1gi"]
+
+[ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_rh3nf"]
+[ext_resource type="Script" uid="uid://bfvhmv2eirpua" path="res://addons/mpf-gmc/classes/mpf_variable.gd" id="2_00qqn"]
+[ext_resource type="Script" uid="uid://6pmpikbrmjdk" path="res://slides/label.gd" id="2_4lih5"]
+
+[node name="HurryupSlide" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+script = ExtResource("1_rh3nf")
+metadata/_custom_type_script = "uid://dru3usokwlhd3"
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(1, 0, 0, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 120
+alignment = 1
+
+[node name="Label" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_constants/shadow_outline_size = 76
+theme_override_font_sizes/font_size = 300
+text = "Hurry Up !"
+horizontal_alignment = 1
+script = ExtResource("2_4lih5")
+
+[node name="MPFVariable" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_constants/shadow_outline_size = 20
+theme_override_font_sizes/font_size = 200
+text = "100,000"
+horizontal_alignment = 1
+script = ExtResource("2_00qqn")
+variable_type = 1
+variable_name = "current_hurryup"
+comma_separate = true
+initialize_empty = false
+update_event = "hurryup_value"
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Label2" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 80
+text = "Hit the slingshots to complete"
+horizontal_alignment = 1

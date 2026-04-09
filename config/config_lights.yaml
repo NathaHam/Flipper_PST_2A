@@ -1,0 +1,13 @@
+#config_version=6
+
+#déclaration des leds     
+lights:
+  led0:
+    type: rgb
+    number: 1-2-3-4
+    subtype: led
+  
+  flash:
+    type: rgb
+    number: 1-7-8-9
+    subtype: led

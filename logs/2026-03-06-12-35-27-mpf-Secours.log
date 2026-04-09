@@ -1,0 +1,68 @@
+2026-03-06 12:35:27,965 : INFO : root : Loading config.
+2026-03-06 12:35:28,386 : INFO : ConfigProcessor : Config spec file cache created: C:\Users\Julie\AppData\Local\Temp\config_spec.mpf_cache
+2026-03-06 12:35:28,387 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2026-03-06 12:35:28,389 : WARNING : ConfigProcessor : Config file in cache changed: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\pst\config\config.yaml
+2026-03-06 12:35:28,389 : INFO : ConfigProcessor : Loading config from file C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\mpfconfig.yaml.
+2026-03-06 12:35:28,510 : INFO : ConfigProcessor : Loading config: C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\mpfconfig.yaml
+2026-03-06 12:35:28,511 : INFO : ConfigProcessor : Loading config from file C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\pst\config\config.yaml.
+2026-03-06 12:35:28,525 : INFO : ConfigProcessor : Loading config: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\pst\config\config.yaml
+2026-03-06 12:35:28,537 : INFO : ConfigProcessor : Loading config: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\pst\config\config_switches.yaml
+2026-03-06 12:35:28,542 : INFO : ConfigProcessor : Loading config: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\pst\config\config_ball_devices.yaml
+2026-03-06 12:35:28,555 : INFO : ConfigProcessor : Loading config: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\pst\config\config_coils.yaml
+2026-03-06 12:35:28,559 : INFO : ConfigProcessor : Loading config: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\pst\config\config_flippers.yaml
+2026-03-06 12:35:28,561 : INFO : ConfigProcessor : Config file cache created: C:\Users\Julie\AppData\Local\Temp\03413f49076587000c12c23bfca13214.mpf_cache
+2026-03-06 12:35:28,766 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\6af70e7a2dc3bdf37bee66bb99373976.mpf_cache
+2026-03-06 12:35:28,769 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\724b0e9d68b249d904bd47c677fcbcf2.mpf_cache
+2026-03-06 12:35:28,771 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\6af70e7a2dc3bdf37bee66bb99373976.mpf_cache
+2026-03-06 12:35:28,773 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\5a89193ed5069e2133a5de235db7f2b6.mpf_cache
+2026-03-06 12:35:28,775 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\50207f8e780a939a212c72039e05ca50.mpf_cache
+2026-03-06 12:35:28,777 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\a21e54b784b941aeadd5c27dc7cd4a29.mpf_cache
+2026-03-06 12:35:28,779 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\17b2d49b614b4b2bb828b83e64b0b74e.mpf_cache
+2026-03-06 12:35:28,780 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\746164d85dbf02a6a6e418802c92653d.mpf_cache
+2026-03-06 12:35:28,782 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\a529514c6b3bf64d30f41011c8c9537e.mpf_cache
+2026-03-06 12:35:28,784 : INFO : Machine : Mission Pinball Framework Core Engine v0.80.0.dev13
+2026-03-06 12:35:28,784 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': False, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2026-03-06-12-35-27-mpf-Secours.log', 'pause': False, 'production': False, 'text_ui': True, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': None, 'syslog_address': None, 'full_logfile_path': 'C:\\Users\\Julie\\OneDrive\\Documents\\ESIEA\\2A_2025_2026\\PST\\pst\\logs\\2026-03-06-12-35-27-mpf-Secours.log'}
+2026-03-06 12:35:28,784 : INFO : Machine : MPF path: C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf
+2026-03-06 12:35:28,785 : INFO : Machine : Machine path: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\pst
+2026-03-06 12:35:28,785 : INFO : Machine : Platform: win32
+2026-03-06 12:35:28,785 : INFO : Machine : Python executable location: C:\Users\Julie\Desktop\mpf080_env\Scripts\python.exe
+2026-03-06 12:35:28,785 : INFO : Machine : Python version: 3.14.3 (64-bit)
+2026-03-06 12:35:28,790 : INFO : Machine : Initializing MPF...
+2026-03-06 12:35:28,824 : ERROR : Machine : Failed to initialize MPF
+Traceback (most recent call last):
+  File "C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\platforms\p_roc_common.py", line 31, in <module>
+    import pinproc
+ModuleNotFoundError: No module named 'pinproc'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\platforms\p_roc_common.py", line 39, in <module>
+    from mpf.platforms.pinproc.windows import pinproc
+ImportError: cannot import name 'pinproc' from 'mpf.platforms.pinproc.windows' (unknown location)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\core\machine.py", line 688, in initialize_mpf
+    raise init.exception()
+  File "C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\core\machine.py", line 250, in initialize
+    await self.initialize_core_and_hardware()
+  File "C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\core\machine.py", line 236, in initialize_core_and_hardware
+    self._load_hardware_platforms()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\core\machine.py", line 492, in _load_hardware_platforms
+    self.add_platform(hardware_platform)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\core\machine.py", line 622, in add_platform
+    self.hardware_platforms[name] = hardware_platform(self)
+                                    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\platforms\p3_roc.py", line 113, in __init__
+    super().__init__(machine)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\platforms\p_roc_common.py", line 180, in __init__
+    raise MpfRuntimeError('Could not import "pinproc". Either the library is not installed or is missing '
+    ...<2 lines>...
+                          'hardware in the meantime.', 3, 'P-Roc') from IMPORT_ERROR
+mpf.exceptions.runtime_error.MpfRuntimeError: Runtime Error in P-Roc: Could not import "pinproc". Either the library is not installed or is missing some of its dependencies. Check the install instructions for your OS in Multimorphic section of the MPF docs. You can run mpf with "-X" to use virtual hardware in the meantime. Error Code: RE-P-Roc-3 (https://missionpinball.org/latest/logs)
+2026-03-06 12:35:28,832 : INFO : root : MPF run loop ended.

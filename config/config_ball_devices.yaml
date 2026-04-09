@@ -1,0 +1,19 @@
+#config_version=6
+
+#déclaration des éléments de gestion des billes
+ball_devices:
+  bd_through:
+    ball_switches: s_through_ball_1, s_through_ball_2, s_through_ball_3, s_through_ball_4, s_through_ball_5, s_through_ball_6, s_through_eject
+    eject_coil: c_ball_through
+    tags: trough, home, drain
+    jam_switch: s_through_eject
+    eject_coil_jam_pulse: 15ms
+    eject_targets: bd_plunger
+    eject_timeouts: 0.5s
+    debug: true
+  
+  bd_plunger:
+    ball_switches: s_shooter_lane
+    eject_coil: c_auto_launch
+    mechanical_eject: true
+    eject_timeouts: 0.5s

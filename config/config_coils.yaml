@@ -1,0 +1,69 @@
+#config_version=6
+
+#déclaration des bobines     
+coils:
+  c_flipper_left_main:
+    number: A2-B0-3
+    label: "Left Main Flipper Coil"
+    allow_enable: true
+    default_pulse_ms: 20
+
+  c_flipper_right_main:
+    number: A2-B0-4
+    label: "Right Main Flipper Coil"
+    allow_enable: true
+    
+  c_ball_through:
+    number: A2-B0-1
+    label: "Trough Eject Coil"
+    default_pulse_ms: 20
+   
+  c_auto_launch:
+    number: A2-B0-2
+    label: "Auto-launch Coil"
+    default_pulse_ms: 20
+  
+  c_left_slingshot:
+    number: A2-B1-0
+    label: "Left slingshot"
+    default_pulse_ms: 20
+  
+  c_right_slingshot:
+    number: A2-B1-5
+    label: "Right slingshot"
+    default_pulse_ms: 20
+  
+  c_left_jet_bumper:
+    number: A2-B0-6
+    default_pulse_ms: 20
+  
+  c_right_jet_bumper:
+    number: A2-B0-7
+    default_pulse_ms: 20
+  
+  c_bottom_jet_bumper:
+    number: A2-B1-1
+    default_pulse_ms: 20
+
+
+#déclaration des bobines à déclenchement automatique (bumper, slingshot etc)
+autofire_coils:
+  left_slingshot:
+    coil: c_left_slingshot
+    switch: s_left_slingshot
+  
+  right_slingshot:
+    coil: c_right_slingshot
+    switch: s_right_slingshot
+    
+  left_jet:
+    coil: c_left_jet_bumper
+    switch: s_left_jet
+    
+  right_jet:
+    coil: c_right_jet_bumper
+    switch: s_right_jet
+  
+  bottom_jet:
+    coil: c_bottom_jet_bumper
+    switch: s_bottom_jet

@@ -1,0 +1,52 @@
+#config_version=6
+
+mode:
+  start_events: game_ending, start_high_score
+  use_wait_queue: true
+  priority: 500
+
+high_score:
+  _overwrite: true
+  enter_initials_timeout: 60
+  award_slide_display_time: 4s
+
+  # define your high score categories and the awards
+  categories: !!omap
+    - score:
+        - GRAND CHAMPION
+        - HIGH SCORE 1
+        - HIGH SCORE 2
+        - HIGH SCORE 3
+        - HIGH SCORE 4
+
+  # set the defaults
+  defaults:
+    score:
+      - MPF: 1000000
+      - BRI: 500000
+      - JAN: 400000
+      - QUI: 300000
+      - MAR: 200000
+
+# optional: change the slides (you can omit all the following)
+# slide_player:
+  # _overwrite: true
+  # high_score_enter_initials: high_score_enter_initials
+  # high_score_award_display: high_score_award_display
+
+
+event_player:
+  s_left_button_active:
+    text_input:
+      action: left
+      repeat: false
+  
+  s_right_button_active:
+    text_input:
+      action: right
+      repeat: false
+  
+  s_start_button_active:
+    text_input:
+      action: select
+      repeat: false
