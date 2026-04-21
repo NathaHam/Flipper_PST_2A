@@ -38,3 +38,5 @@ timers:
       - event: flipper_cradle_release
         action: restart
 
+show_player:
+  mode_attract_started: attract_led

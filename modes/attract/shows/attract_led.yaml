@@ -1,0 +1,16 @@
+#show_version=6
+
+- duration: 2s
+  lights:
+    led0: red
+    flash: green
+
+- duration: 2s
+  lights:
+    led0: green
+    flash: blue
+
+- duration: 2s
+  lights:
+    led0: blue
+    flash: red
