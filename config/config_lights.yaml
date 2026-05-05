@@ -4,8 +4,21 @@
 lights:
   led0:
     type: rgb
-    number: 1-2-3-4
+    number: 1-0-1-2
+    platform_settings:
+      polarity: true
   
   flash:
     type: rgb
-    number: 1-7-8-9
+    number: 1-12-13-14
+    platform_settings:
+      polarity: true
+
+# light_settings:
+  # default_color_correction_profile: correction_profile_less_red
+  # color_correction_profiles:
+    # correction_profile_less_red:
+      # whitepoint: [0.9, 1.0, 1.0]
+      # gamma: 2.5
+      # linear_slope: 1.0
+      # linear_cutoff: 0.0

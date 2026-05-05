@@ -1,0 +1,30 @@
+2026-05-04 15:27:30,976 : INFO : root : Loading MPF Monitor Version 0.57.2
+2026-05-04 15:27:31,237 : INFO : Core : Looking for MPF at localhost:5051
+2026-05-04 15:27:31,402 : INFO : BCP Client : Connected to MPF.
+2026-05-04 15:32:08,828 : INFO : BCP Client : Connected to MPF.
+2026-05-04 15:46:45,467 : INFO : BCP Client : Connected to MPF.
+2026-05-04 16:02:55,657 : INFO : BCP Client : Connected to MPF.
+2026-05-04 16:05:01,209 : INFO : BCP Client : Connected to MPF.
+2026-05-04 16:07:37,191 : INFO : BCP Client : Connected to MPF.
+2026-05-04 16:09:43,989 : INFO : BCP Client : Connected to MPF.
+2026-05-04 16:12:40,893 : INFO : BCP Client : Connected to MPF.
+2026-05-04 16:14:54,233 : INFO : BCP Client : Connected to MPF.
+2026-05-04 16:16:15,021 : INFO : BCP Client : Connected to MPF.
+2026-05-04 16:16:48,409 : INFO : BCP Client : Connected to MPF.
+2026-05-04 16:17:58,562 : INFO : BCP Client : Connected to MPF.
+2026-05-04 16:18:22,736 : INFO : BCP Client : Connected to MPF.
+2026-05-04 16:18:51,958 : INFO : BCP Client : Connected to MPF.
+2026-05-04 16:19:46,840 : INFO : BCP Client : Connected to MPF.
+2026-05-04 16:20:58,230 : INFO : BCP Client : Connected to MPF.
+2026-05-04 16:22:45,751 : INFO : BCP Client : Connected to MPF.
+2026-05-04 16:23:35,047 : INFO : BCP Client : Connected to MPF.
+2026-05-04 16:24:56,230 : INFO : BCP Client : Connected to MPF.
+2026-05-04 16:25:36,457 : INFO : BCP Client : Connected to MPF.
+2026-05-04 16:25:54,650 : INFO : BCP Client : Connected to MPF.
+2026-05-04 16:26:40,966 : INFO : BCP Client : Connected to MPF.
+2026-05-04 16:27:13,675 : INFO : BCP Client : Connected to MPF.
+2026-05-04 16:27:55,969 : INFO : BCP Client : Connected to MPF.
+2026-05-04 16:29:11,161 : INFO : BCP Client : Connected to MPF.
+2026-05-04 16:30:08,193 : INFO : root : MPF Monitor run loop ended.
+2026-05-04 16:30:08,208 : INFO : root : Stopping child threads... (1 remaining)
+2026-05-04 16:30:08,522 : INFO : root : All child threads stopped.

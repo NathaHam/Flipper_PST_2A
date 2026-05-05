@@ -1,24 +1,14 @@
 events:
   game_ended: 110
-  game_started: 219
+  game_started: 220
 missing_switches:
-  s_bottom_jet: 2
-  s_left_button: 4
-  s_left_inlane: 219
-  s_left_jet: 3
-  s_left_slingshot: 1
-  s_right_button: 3
-  s_right_inlane: 219
-  s_right_jet: 17
-  s_right_slingshot: 1
-  s_shooter_lane: 2
-  s_start_button: 1
-  s_through_ball_2: 2
-  s_through_ball_3: 2
-  s_through_ball_4: 2
-  s_through_ball_5: 2
-  s_through_ball_6: 3
-  s_through_eject: 2
+  s_left_inlane: 220
+  s_left_slingshot: 2
+  s_right_button: 4
+  s_right_inlane: 220
+  s_right_jet: 18
+  s_right_slingshot: 2
+  s_start_button: 2
 player:
   score:
     average: 2081679
@@ -35,8 +25,8 @@ player:
     - 5354000
     total: 103
 shots:
-  bumper_bottom: 2000
-  bumper_left: 295
+  bumper_bottom: 2007
+  bumper_left: 301
   bumper_right: 37
   hurryup: 60
   hurryup_left: 1460
@@ -45,21 +35,21 @@ shots:
   slingshot_left: 3266
   slingshot_right: 2828
 switches:
-  s_bottom_jet: 2039
-  s_left_button: 1898
+  s_bottom_jet: 2046
+  s_left_button: 1927
   s_left_inlane: 0
-  s_left_jet: 295
+  s_left_jet: 301
   s_left_slingshot: 3423
   s_right_button: 1905
   s_right_inlane: 0
   s_right_jet: 38
   s_right_slingshot: 2871
-  s_shooter_lane: 392
+  s_shooter_lane: 396
   s_start_button: 288
-  s_through_ball_1: 393
-  s_through_ball_2: 306
-  s_through_ball_3: 305
-  s_through_ball_4: 306
-  s_through_ball_5: 308
-  s_through_ball_6: 414
-  s_through_eject: 329
+  s_through_ball_1: 400
+  s_through_ball_2: 310
+  s_through_ball_3: 309
+  s_through_ball_4: 310
+  s_through_ball_5: 312
+  s_through_ball_6: 419
+  s_through_eject: 333
