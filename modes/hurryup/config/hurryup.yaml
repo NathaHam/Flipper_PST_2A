@@ -17,9 +17,9 @@ event_player:
 
 shots:
   hurryup_left:
-   switch: s_left_slingshot
+    switch: s_left_slingshot
   hurryup_right:
-   switch: s_right_slingshot
+    switch: s_right_slingshot
 
 slide_player:
   mode_hurryup_started: hurryup_slide
@@ -37,8 +37,13 @@ variable_player:
     score: 100_000 - device.timers.hurryup_timer.ticks * 1_000
 
 sound_player:
-  mode_hurryup_started: 
+  mode_hurryup_started:
     Hurryup:
       bus: music
+      action: play
     Hit_the_slingshot_to_collect:
       bus: voice
+
+  mode_hurryup_stopped:
+    Hurryup:
+      action: stop

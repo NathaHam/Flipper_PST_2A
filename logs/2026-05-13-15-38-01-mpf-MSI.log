@@ -1,0 +1,55 @@
+2026-05-13 15:38:01,907 : INFO : root : Loading config.
+2026-05-13 15:38:01,910 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2026-05-13 15:38:01,910 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\1d4eef56264bc88eae52c6a335700726.mpf_cache
+2026-05-13 15:38:01,966 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\d8859432442c06d16b0c5284cc2c4449.mpf_cache
+2026-05-13 15:38:01,967 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\982fa584a6c6d4908c59bccbe524f2fe.mpf_cache
+2026-05-13 15:38:01,967 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\d8859432442c06d16b0c5284cc2c4449.mpf_cache
+2026-05-13 15:38:01,968 : WARNING : ConfigProcessor : Config file in cache changed: C:\Users\natha\OneDrive\Bureau\MPF\PST\PST_git\Flipper_PST_2A\modes\base\config\base.yaml
+2026-05-13 15:38:01,968 : INFO : ConfigProcessor : Loading config from file C:\Users\natha\OneDrive\Bureau\MPF\PST\PST_git\Flipper_PST_2A\modes\base\config\base.yaml.
+2026-05-13 15:38:01,977 : INFO : ConfigProcessor : Loading config: C:\Users\natha\OneDrive\Bureau\MPF\PST\PST_git\Flipper_PST_2A\modes\base\config\base.yaml
+2026-05-13 15:38:01,978 : INFO : ConfigProcessor : Config file cache created: C:\Users\natha\AppData\Local\Temp\9834d6d7e7aeef1dda0b029e22a589d0.mpf_cache
+2026-05-13 15:38:01,979 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\e90866344d31d69e3ec7e226919100c6.mpf_cache
+2026-05-13 15:38:01,979 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\00ea207fb2b7160eba0b8cfb5dddc9c3.mpf_cache
+2026-05-13 15:38:01,980 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\e85b01c9f6bc83547932807a6c4818b2.mpf_cache
+2026-05-13 15:38:01,980 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\7222fc4aeb982634242d60d7275c50cb.mpf_cache
+2026-05-13 15:38:01,980 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\462e32116f4ff6c73909ae4e36eefb05.mpf_cache
+2026-05-13 15:38:01,981 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\568618abfde325d9ef542842496ffdcd.mpf_cache
+2026-05-13 15:38:01,981 : INFO : Machine : Mission Pinball Framework Core Engine v0.80.0.dev13
+2026-05-13 15:38:01,982 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': False, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2026-05-13-15-38-01-mpf-MSI.log', 'pause': False, 'production': False, 'text_ui': True, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': None, 'syslog_address': None, 'full_logfile_path': 'C:\\Users\\natha\\OneDrive\\Bureau\\MPF\\PST\\PST_git\\Flipper_PST_2A\\logs\\2026-05-13-15-38-01-mpf-MSI.log'}
+2026-05-13 15:38:01,982 : INFO : Machine : MPF path: C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf
+2026-05-13 15:38:01,982 : INFO : Machine : Machine path: C:\Users\natha\OneDrive\Bureau\MPF\PST\PST_git\Flipper_PST_2A
+2026-05-13 15:38:01,982 : INFO : Machine : Platform: win32
+2026-05-13 15:38:01,982 : INFO : Machine : Python executable location: C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Scripts\python.exe
+2026-05-13 15:38:01,982 : INFO : Machine : Python version: 3.12.3 (64-bit)
+2026-05-13 15:38:01,982 : INFO : Machine : Initializing MPF...
+2026-05-13 15:38:02,878 : INFO : P-Roc : Connecting to P-ROC
+2026-05-13 15:38:02,880 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2026-05-13 15:38:02,880 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2026-05-13 15:38:03,881 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2026-05-13 15:38:03,881 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2026-05-13 15:38:04,882 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2026-05-13 15:38:04,882 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2026-05-13 15:38:05,883 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2026-05-13 15:38:05,883 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2026-05-13 15:38:06,885 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2026-05-13 15:38:06,885 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2026-05-13 15:38:07,886 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2026-05-13 15:38:07,887 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2026-05-13 15:38:08,887 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2026-05-13 15:38:08,887 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2026-05-13 15:38:09,104 : INFO : Machine : Starting the main run loop with active modes: []
+2026-05-13 15:38:09,104 : ERROR : root : 'attract'
+Traceback (most recent call last):
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\commands\game.py", line 229, in __init__
+    self.machine.run()
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\machine.py", line 703, in run
+    if not self.modes['attract'] in self.mode_controller.active_modes:
+           ~~~~~~~~~~^^^^^^^^^^^
+KeyError: 'attract'

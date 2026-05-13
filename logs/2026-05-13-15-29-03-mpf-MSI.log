@@ -1,0 +1,304 @@
+2026-05-13 15:29:03,736 : INFO : root : Loading config.
+2026-05-13 15:29:03,739 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2026-05-13 15:29:03,739 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\1d4eef56264bc88eae52c6a335700726.mpf_cache
+2026-05-13 15:29:03,798 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\d8859432442c06d16b0c5284cc2c4449.mpf_cache
+2026-05-13 15:29:03,799 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\982fa584a6c6d4908c59bccbe524f2fe.mpf_cache
+2026-05-13 15:29:03,799 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\d8859432442c06d16b0c5284cc2c4449.mpf_cache
+2026-05-13 15:29:03,799 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\9834d6d7e7aeef1dda0b029e22a589d0.mpf_cache
+2026-05-13 15:29:03,813 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\e90866344d31d69e3ec7e226919100c6.mpf_cache
+2026-05-13 15:29:03,813 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\00ea207fb2b7160eba0b8cfb5dddc9c3.mpf_cache
+2026-05-13 15:29:03,814 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\e85b01c9f6bc83547932807a6c4818b2.mpf_cache
+2026-05-13 15:29:03,814 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\7222fc4aeb982634242d60d7275c50cb.mpf_cache
+2026-05-13 15:29:03,814 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\462e32116f4ff6c73909ae4e36eefb05.mpf_cache
+2026-05-13 15:29:03,815 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\568618abfde325d9ef542842496ffdcd.mpf_cache
+2026-05-13 15:29:03,816 : INFO : Machine : Mission Pinball Framework Core Engine v0.80.0.dev13
+2026-05-13 15:29:03,816 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': True, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2026-05-13-15-29-03-mpf-MSI.log', 'pause': False, 'production': False, 'text_ui': True, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': 'virtual', 'syslog_address': None, 'full_logfile_path': 'C:\\Users\\natha\\OneDrive\\Bureau\\MPF\\PST\\PST_git\\Flipper_PST_2A\\logs\\2026-05-13-15-29-03-mpf-MSI.log'}
+2026-05-13 15:29:03,816 : INFO : Machine : MPF path: C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf
+2026-05-13 15:29:03,816 : INFO : Machine : Machine path: C:\Users\natha\OneDrive\Bureau\MPF\PST\PST_git\Flipper_PST_2A
+2026-05-13 15:29:03,816 : INFO : Machine : Platform: win32
+2026-05-13 15:29:03,816 : INFO : Machine : Python executable location: C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Scripts\python.exe
+2026-05-13 15:29:03,816 : INFO : Machine : Python version: 3.12.3 (64-bit)
+2026-05-13 15:29:03,816 : INFO : Machine : Initializing MPF...
+2026-05-13 15:29:04,050 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2026-05-13 15:29:04,066 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2026-05-13 15:29:04,066 : INFO : EventManager : Event: ======'machine_var_player1_score'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-05-13 15:29:04,066 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.80.0.dev13', 'prev_value': None, 'change': True}
+2026-05-13 15:29:04,066 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.80.0.dev13, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2026-05-13 15:29:04,066 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.12.3', 'prev_value': None, 'change': True}
+2026-05-13 15:29:04,157 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-11-10.0.26200-SP0', 'prev_value': None, 'change': True}
+2026-05-13 15:29:04,157 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2026-05-13 15:29:04,157 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '11', 'prev_value': None, 'change': True}
+2026-05-13 15:29:04,157 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26200', 'prev_value': None, 'change': True}
+2026-05-13 15:29:04,157 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2026-05-13 15:29:04,157 : INFO : EventManager : Event: ======'machine_var_log_file_path'====== Args={'value': 'C:\\Users\\natha\\OneDrive\\Bureau\\MPF\\PST\\PST_git\\Flipper_PST_2A\\logs\\2026-05-13-15-29-03-mpf-MSI.log', 'prev_value': None, 'change': True}
+2026-05-13 15:29:04,157 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2026-05-13 15:29:04,176 : INFO : EventManager : Event: ======'init_phase_2'====== Args={}
+2026-05-13 15:29:04,176 : INFO : SwitchController : Found active switch: ('A0-B0-0', <Platform.Virtual>) <switch.s_through_ball_1>
+2026-05-13 15:29:04,176 : INFO : SwitchController : Found active switch: ('A0-B0-1', <Platform.Virtual>) <switch.s_through_ball_2>
+2026-05-13 15:29:04,176 : INFO : SwitchController : Found active switch: ('A0-B0-2', <Platform.Virtual>) <switch.s_through_ball_3>
+2026-05-13 15:29:04,176 : INFO : SwitchController : Found active switch: ('A0-B0-3', <Platform.Virtual>) <switch.s_through_ball_4>
+2026-05-13 15:29:04,176 : INFO : SwitchController : Found active switch: ('A0-B0-4', <Platform.Virtual>) <switch.s_through_ball_5>
+2026-05-13 15:29:04,176 : INFO : SwitchController : Found active switch: ('A0-B0-5', <Platform.Virtual>) <switch.s_through_ball_6>
+2026-05-13 15:29:04,178 : INFO : EventManager : Event: ======'machine_var_score1_label'====== Args={'value': 'GRAND CHAMPION', 'prev_value': None, 'change': True}
+2026-05-13 15:29:04,178 : INFO : EventManager : Event: ======'machine_var_score1_name'====== Args={'value': 'JULIEN', 'prev_value': None, 'change': True}
+2026-05-13 15:29:04,178 : INFO : EventManager : Event: ======'machine_var_score1_value'====== Args={'value': 1414000, 'prev_value': None, 'change': True}
+2026-05-13 15:29:04,179 : INFO : EventManager : Event: ======'machine_var_score2_label'====== Args={'value': 'HIGH SCORE 1', 'prev_value': None, 'change': True}
+2026-05-13 15:29:04,179 : INFO : EventManager : Event: ======'machine_var_score2_name'====== Args={'value': 'Z Y', 'prev_value': None, 'change': True}
+2026-05-13 15:29:04,179 : INFO : EventManager : Event: ======'machine_var_score2_value'====== Args={'value': 1008000, 'prev_value': None, 'change': True}
+2026-05-13 15:29:04,179 : INFO : EventManager : Event: ======'machine_var_score3_label'====== Args={'value': 'HIGH SCORE 2', 'prev_value': None, 'change': True}
+2026-05-13 15:29:04,179 : INFO : EventManager : Event: ======'machine_var_score3_name'====== Args={'value': 'MPF', 'prev_value': None, 'change': True}
+2026-05-13 15:29:04,179 : INFO : EventManager : Event: ======'machine_var_score3_value'====== Args={'value': 1000000, 'prev_value': None, 'change': True}
+2026-05-13 15:29:04,179 : INFO : EventManager : Event: ======'machine_var_score4_label'====== Args={'value': 'HIGH SCORE 3', 'prev_value': None, 'change': True}
+2026-05-13 15:29:04,179 : INFO : EventManager : Event: ======'machine_var_score4_name'====== Args={'value': 'BBBBBBBBBB', 'prev_value': None, 'change': True}
+2026-05-13 15:29:04,179 : INFO : EventManager : Event: ======'machine_var_score4_value'====== Args={'value': 994000, 'prev_value': None, 'change': True}
+2026-05-13 15:29:04,179 : INFO : EventManager : Event: ======'machine_var_score5_label'====== Args={'value': 'HIGH SCORE 4', 'prev_value': None, 'change': True}
+2026-05-13 15:29:04,179 : INFO : EventManager : Event: ======'machine_var_score5_name'====== Args={'value': 'NATHANAELM', 'prev_value': None, 'change': True}
+2026-05-13 15:29:04,179 : INFO : EventManager : Event: ======'machine_var_score5_value'====== Args={'value': 862000, 'prev_value': None, 'change': True}
+2026-05-13 15:29:04,179 : INFO : EventManager : Event: ======'bcp_connection_attempt'====== Args={'name': 'local_display', 'host': 'localhost', 'port': 5050}
+2026-05-13 15:29:04,180 : INFO : BCPClientSocket : Connecting BCP to 'local_display' at localhost:5050...
+2026-05-13 15:29:04,464 : INFO : BCPClientSocket : Connected BCP to 'local_display' localhost:5050
+2026-05-13 15:29:04,465 : INFO : EventManager : Event: ======'bcp_clients_connected'====== Args={}
+2026-05-13 15:29:04,934 : INFO : ball_device.bd_through : BCH: Initial count: 6
+2026-05-13 15:29:05,169 : INFO : ball_device.bd_through : State: idle
+2026-05-13 15:29:05,170 : INFO : ball_device.bd_plunger : BCH: Initial count: 0
+2026-05-13 15:29:05,170 : INFO : ball_device.bd_plunger : State: idle
+2026-05-13 15:29:05,184 : INFO : EventManager : Event: ======'init_phase_3'====== Args={}
+2026-05-13 15:29:05,185 : INFO : EventManager : Event: ======'init_phase_4'====== Args={}
+2026-05-13 15:29:05,185 : INFO : BallController : Initial balls found: 6
+2026-05-13 15:29:05,186 : INFO : EventManager : Event: ======'machine_var_audits_events_game_ended'====== Args={'value': 110, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,186 : INFO : EventManager : Event: ======'machine_var_audits_events_game_started'====== Args={'value': 270, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,186 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_bottom_jet'====== Args={'value': 50, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,186 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_button'====== Args={'value': 50, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,186 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_inlane'====== Args={'value': 270, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,186 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_jet'====== Args={'value': 50, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,186 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_slingshot'====== Args={'value': 3, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,186 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_button'====== Args={'value': 54, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,186 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_inlane'====== Args={'value': 270, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,186 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_jet'====== Args={'value': 68, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,186 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_slingshot'====== Args={'value': 52, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,186 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_shooter_lane'====== Args={'value': 50, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,186 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_start_button'====== Args={'value': 3, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,186 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_1'====== Args={'value': 50, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,186 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_2'====== Args={'value': 50, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,186 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_3'====== Args={'value': 50, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,186 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_4'====== Args={'value': 50, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,186 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_5'====== Args={'value': 50, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,186 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_6'====== Args={'value': 50, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,186 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_eject'====== Args={'value': 50, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,186 : INFO : EventManager : Event: ======'machine_var_audits_player_score'====== Args={'value': {'average': 2081679, 'top': [26019000, 21707000, 16620000, 16601500, 16405000, 14272000, 11159500, 10367000, 10169000, 5354000], 'total': 103}, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,187 : INFO : EventManager : Event: ======'machine_var_audits_shots_bumper_bottom'====== Args={'value': 2007, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,187 : INFO : EventManager : Event: ======'machine_var_audits_shots_bumper_left'====== Args={'value': 301, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,187 : INFO : EventManager : Event: ======'machine_var_audits_shots_bumper_right'====== Args={'value': 37, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,187 : INFO : EventManager : Event: ======'machine_var_audits_shots_hurryup'====== Args={'value': 60, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,187 : INFO : EventManager : Event: ======'machine_var_audits_shots_hurryup_left'====== Args={'value': 1505, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,187 : INFO : EventManager : Event: ======'machine_var_audits_shots_hurryup_right'====== Args={'value': 1459, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,187 : INFO : EventManager : Event: ======'machine_var_audits_shots_left_slingshot'====== Args={'value': 127, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,187 : INFO : EventManager : Event: ======'machine_var_audits_shots_slingshot_left'====== Args={'value': 3366, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,187 : INFO : EventManager : Event: ======'machine_var_audits_shots_slingshot_right'====== Args={'value': 2828, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,187 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 2046, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,187 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_button'====== Args={'value': 1927, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,187 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_inlane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,187 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 301, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,187 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_slingshot'====== Args={'value': 3523, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,187 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_button'====== Args={'value': 1905, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,187 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_inlane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,187 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 38, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,187 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_slingshot'====== Args={'value': 2871, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,187 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_shooter_lane'====== Args={'value': 396, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,187 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_start_button'====== Args={'value': 374, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,187 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_1'====== Args={'value': 400, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,187 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_2'====== Args={'value': 310, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,187 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_3'====== Args={'value': 309, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,187 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_4'====== Args={'value': 310, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,187 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_5'====== Args={'value': 312, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,187 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_6'====== Args={'value': 419, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,187 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_eject'====== Args={'value': 333, 'prev_value': None, 'change': True}
+2026-05-13 15:29:05,187 : INFO : EventManager : Event: ======'init_phase_5'====== Args={}
+2026-05-13 15:29:05,188 : INFO : EventManager : Event: ======'init_done'====== Args={}
+2026-05-13 15:29:05,189 : INFO : EventManager : Event: ======'machine_reset_phase_1'====== Args={}
+2026-05-13 15:29:05,196 : INFO : EventManager : Event: ======'machine_reset_phase_2'====== Args={}
+2026-05-13 15:29:05,196 : INFO : EventManager : Event: ======'machine_reset_phase_3'====== Args={}
+2026-05-13 15:29:05,196 : INFO : EventManager : Event: ======'reset_complete'====== Args={}
+2026-05-13 15:29:05,196 : INFO : EventManager : Event: ======'mode_service_will_start'====== Args={}
+2026-05-13 15:29:05,197 : INFO : EventManager : Event: ======'mode_service_starting'====== Args={}
+2026-05-13 15:29:05,197 : INFO : EventManager : Event: ======'mode_attract_will_start'====== Args={}
+2026-05-13 15:29:05,197 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-05-13 15:29:05,197 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-05-13 15:29:05,197 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-05-13 15:29:05,197 : INFO : EventManager : Event: ======'mode_attract_starting'====== Args={}
+2026-05-13 15:29:05,197 : INFO : Mode.attract : Started. Priority: 10
+2026-05-13 15:29:05,197 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-05-13 15:29:05,197 : INFO : EventManager : Event: ======'mode_attract_started'====== Args={}
+2026-05-13 15:29:05,197 : INFO : EventManager : Event: ======'collecting_balls_complete'====== Args={}
+2026-05-13 15:29:05,198 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': None, 'item': 'title'}
+2026-05-13 15:29:05,198 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-05-13 15:29:05,198 : INFO : Mode.service : Started. Priority: 100000
+2026-05-13 15:29:05,198 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-05-13 15:29:05,198 : INFO : EventManager : Event: ======'mode_service_started'====== Args={}
+2026-05-13 15:29:05,261 : INFO : EventManager : Event: ======'slide_attract_created'====== Args={'_from_bcp': True}
+2026-05-13 15:29:05,261 : INFO : EventManager : Event: ======'slide__removed'====== Args={'_from_bcp': True}
+2026-05-13 15:29:05,261 : INFO : EventManager : Event: ======'slide_attract_active'====== Args={'original_context': 'attract', 'original_calling_context': 'mode_attract_started', 'priority': 10.0, 'cmd': 'slides_play', '_from_bcp': True}
+2026-05-13 15:29:05,261 : INFO : Machine : Starting the main run loop with active modes: [<Mode.service>, <Mode.attract>]
+2026-05-13 15:29:06,807 : INFO : SwitchController : <<<<<<< 's_start_button' active >>>>>>>
+2026-05-13 15:29:06,918 : INFO : SwitchController : <<<<<<< 's_start_button' inactive >>>>>>>
+2026-05-13 15:29:06,918 : INFO : EventManager : Event: ======'sw_start_inactive'====== Args={}
+2026-05-13 15:29:06,918 : INFO : EventManager : Event: ======'request_to_start_game'====== Args={}
+2026-05-13 15:29:06,918 : INFO : EventManager : Event: ======'game_start'====== Args={'buttons': [], 'hold_time': 0.11000000000058208}
+2026-05-13 15:29:06,918 : INFO : EventManager : Event: ======'mode_game_will_start'====== Args={'buttons': [], 'hold_time': 0.11000000000058208}
+2026-05-13 15:29:06,918 : INFO : EventManager : Event: ======'mode_game_starting'====== Args={'buttons': [], 'hold_time': 0.11000000000058208}
+2026-05-13 15:29:06,919 : INFO : EventManager : Event: ======'mode_attract_will_stop'====== Args={}
+2026-05-13 15:29:06,919 : INFO : EventManager : Event: ======'mode_attract_stopping'====== Args={}
+2026-05-13 15:29:06,919 : INFO : Mode.attract : Stopped.
+2026-05-13 15:29:06,919 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-05-13 15:29:06,919 : INFO : EventManager : Event: ======'mode_attract_stopped'====== Args={}
+2026-05-13 15:29:06,919 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'attract'}
+2026-05-13 15:29:06,919 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-05-13 15:29:06,919 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-05-13 15:29:06,919 : INFO : Mode.game : Started. Priority: 20
+2026-05-13 15:29:06,919 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-05-13 15:29:06,919 : INFO : EventManager : Event: ======'mode_game_started'====== Args={'buttons': [], 'hold_time': 0.11000000000058208}
+2026-05-13 15:29:06,933 : INFO : EventManager : Event: ======'game_will_start'====== Args={}
+2026-05-13 15:29:06,934 : INFO : EventManager : Event: ======'game_starting'====== Args={'game': <Mode.game>}
+2026-05-13 15:29:06,934 : INFO : EventManager : Unordered handler for class <Auditor> on event game_ended with priority 1. Handlers: [RegisteredHandler(callback=<bound method Auditor.disable of <Auditor>>, priority=1, kwargs={}, key=UUID('1f6ad356-8e78-4cd3-b7bf-d11990756efc'), condition=None, blocking_facility=None), RegisteredHandler(callback=<bound method Auditor._save_audits of <Auditor>>, priority=1, kwargs={}, key=UUID('e2d923ff-3e3e-4d1e-b4b5-c889fc57ad84'), condition=None, blocking_facility=None)]. The order of those handlers is not defined and they will be executed in random order. This might lead to race conditions and potential bugs.
+2026-05-13 15:29:06,934 : INFO : EventManager : Event: ======'player_add_request'====== Args={}
+2026-05-13 15:29:06,934 : INFO : EventManager : Event: ======'player_will_add'====== Args={'number': 1}
+2026-05-13 15:29:06,934 : INFO : EventManager : Event: ======'player_adding'====== Args={'player': <Player 1>, 'number': 1}
+2026-05-13 15:29:06,934 : INFO : EventManager : Event: ======'player_added'====== Args={'player': <Player 1>, 'num': 1}
+2026-05-13 15:29:06,934 : INFO : Mode.game : Player added successfully. Total players: 1
+2026-05-13 15:29:06,934 : INFO : EventManager : Event: ======'player_index'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-05-13 15:29:06,934 : INFO : EventManager : Event: ======'player_number'====== Args={'value': 1, 'prev_value': 1, 'change': 0, 'player_num': 1}
+2026-05-13 15:29:06,934 : INFO : EventManager : Event: ======'player_score'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-05-13 15:29:06,935 : INFO : EventManager : Event: ======'game_started'====== Args={}
+2026-05-13 15:29:06,982 : INFO : EventManager : Event: ======'player_turn_will_start'====== Args={'player': <Player 1>, 'number': 1}
+2026-05-13 15:29:06,982 : INFO : EventManager : Event: ======'player_turn_starting'====== Args={'player': <Player 1>, 'number': 1}
+2026-05-13 15:29:06,983 : INFO : EventManager : Event: ======'player_ball'====== Args={'value': 1, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-05-13 15:29:06,983 : INFO : EventManager : Event: ======'player_turn_started'====== Args={'player': <Player 1>, 'number': 1}
+2026-05-13 15:29:06,983 : INFO : EventManager : Event: ======'ball_will_start'====== Args={'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-05-13 15:29:06,984 : INFO : EventManager : Event: ======'ball_starting'====== Args={'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-05-13 15:29:06,984 : INFO : EventManager : Event: ======'mode_base_will_start'====== Args={'queue': <QueuedEvent>, 'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-05-13 15:29:06,984 : INFO : EventManager : Event: ======'mode_base_starting'====== Args={'queue': <QueuedEvent>, 'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-05-13 15:29:06,985 : INFO : Mode.base : Started. Priority: 100
+2026-05-13 15:29:06,985 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-05-13 15:29:06,985 : INFO : EventManager : Event: ======'mode_base_started'====== Args={'queue': <QueuedEvent>, 'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-05-13 15:29:06,985 : INFO : EventManager : Event: ======'start_mode_bumpers'====== Args={'priority': 0}
+2026-05-13 15:29:06,985 : INFO : EventManager : Event: ======'start_mode_slingshots'====== Args={'priority': 0}
+2026-05-13 15:29:06,985 : ERROR : asyncio : Exception in callback EventManager.process_event_queue()
+handle: <Handle EventManager.process_event_queue()>
+Traceback (most recent call last):
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\placeholder_manager.py", line 79, in evaluate
+    result = self.placeholder_manager.evaluate_template(self.template, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\placeholder_manager.py", line 836, in evaluate_template
+    return self._eval(template, parameters, False)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\placeholder_manager.py", line 778, in _eval
+    return self._eval_methods[type(node)](node, variables, subscribe)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\placeholder_manager.py", line 698, in _eval_compare
+    left_value, left_subscription = self._eval(node.left, variables, subscribe)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\placeholder_manager.py", line 778, in _eval
+    return self._eval_methods[type(node)](node, variables, subscribe)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\placeholder_manager.py", line 727, in _eval_attribute
+    ret_value = getattr(slice_value, node.attr)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'int' object has no attribute 'ball'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\natha\AppData\Local\Programs\Python\Python312\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\events.py", line 846, in process_event_queue
+    self._process_event(event=event[0],
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\events.py", line 808, in _process_event
+    result = self._run_handlers(event, ev_type, kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\events.py", line 744, in _run_handlers
+    if handler.condition is not None and not handler.condition.evaluate(merged_kwargs):
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\placeholder_manager.py", line 89, in evaluate
+    raise AssertionError(
+AssertionError: Failed to evaluate <class 'mpf.core.placeholder_manager.BoolTemplate'> template player.ball==1 with parameters {'queue': <QueuedEvent>, 'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False, 'calling_context': 'mode_base_started{player.ball==1}', 'mode': <Mode.base>, 'settings': {'Base_ball_1': {'bus': 'music', 'action': 'play', 'block': False, 'delay': None, 'volume': None, 'ducking': {}, 'pan': None, 'loops': None, 'priority': None, 'start_at': None, 'fade_in': None, 'fade_out': None, 'about_to_finish_time': -1.0, 'max_queue_time': -1.0, 'events_when_played': [], 'events_when_stopped': [], 'events_when_looping': [], 'events_when_about_to_finish': [], 'key': None}}}
+2026-05-13 15:29:06,987 : INFO : EventManager : Event: ======'balls_in_play'====== Args={'balls': 1}
+2026-05-13 15:29:06,987 : INFO : EventManager : Event: ======'ball_started'====== Args={'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-05-13 15:29:06,987 : INFO : EventManager : Event: ======'mode_bumpers_will_start'====== Args={'priority': 0}
+2026-05-13 15:29:06,987 : INFO : EventManager : Event: ======'player_shot_bumper_left_enabled'====== Args={'value': True, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-05-13 15:29:06,987 : INFO : EventManager : Event: ======'player_shot_bumper_right_enabled'====== Args={'value': True, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-05-13 15:29:06,987 : INFO : EventManager : Event: ======'player_shot_bumper_bottom_enabled'====== Args={'value': True, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-05-13 15:29:06,987 : INFO : EventManager : Event: ======'bumpers_complete'====== Args={'state': 'unlit'}
+2026-05-13 15:29:06,987 : INFO : EventManager : Event: ======'bumpers_unlit_complete'====== Args={}
+2026-05-13 15:29:06,987 : INFO : EventManager : Event: ======'mode_bumpers_starting'====== Args={'priority': 0}
+2026-05-13 15:29:06,987 : INFO : EventManager : Event: ======'mode_slingshots_will_start'====== Args={'priority': 0}
+2026-05-13 15:29:06,987 : INFO : EventManager : Event: ======'player_shot_slingshot_left_enabled'====== Args={'value': True, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-05-13 15:29:06,988 : INFO : EventManager : Event: ======'player_shot_slingshot_right_enabled'====== Args={'value': True, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-05-13 15:29:06,988 : INFO : EventManager : Event: ======'slingshots_complete'====== Args={'state': 'unlit'}
+2026-05-13 15:29:06,988 : INFO : EventManager : Event: ======'slingshots_unlit_complete'====== Args={}
+2026-05-13 15:29:06,988 : INFO : EventManager : Event: ======'mode_slingshots_starting'====== Args={'priority': 0}
+2026-05-13 15:29:06,988 : INFO : Mode.slingshots : Will not start because machine is shutting down.
+2026-05-13 15:29:06,988 : INFO : Mode.bumpers : Will not start because machine is shutting down.
+2026-05-13 15:29:06,988 : INFO : EventManager : Event: ======'single_player_ball_started'====== Args={}
+2026-05-13 15:29:06,989 : INFO : Machine : Shutting down...
+2026-05-13 15:29:06,989 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2026-05-13 15:29:06,989 : INFO : EventManager : Event: ======'mode_service_will_stop'====== Args={}
+2026-05-13 15:29:06,990 : INFO : EventManager : Event: ======'mode_service_stopping'====== Args={}
+2026-05-13 15:29:06,990 : INFO : Mode.service : Stopped.
+2026-05-13 15:29:06,990 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-05-13 15:29:06,990 : INFO : EventManager : Event: ======'mode_service_stopped'====== Args={}
+2026-05-13 15:29:06,990 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'service'}
+2026-05-13 15:29:06,991 : INFO : EventManager : Event: ======'mode_game_will_stop'====== Args={}
+2026-05-13 15:29:06,991 : INFO : EventManager : Event: ======'mode_game_stopping'====== Args={}
+2026-05-13 15:29:06,991 : INFO : EventManager : Event: ======'mode_base_will_stop'====== Args={}
+2026-05-13 15:29:06,991 : INFO : EventManager : Event: ======'mode_base_stopping'====== Args={}
+2026-05-13 15:29:06,992 : INFO : EventManager : Event: ======'stop_mode_bumpers'====== Args={'priority': 0}
+2026-05-13 15:29:06,992 : INFO : EventManager : Event: ======'stop_mode_slingshots'====== Args={'priority': 0}
+2026-05-13 15:29:06,992 : INFO : Mode.base : Stopped.
+2026-05-13 15:29:06,992 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-05-13 15:29:06,993 : INFO : EventManager : Event: ======'mode_base_stopped'====== Args={}
+2026-05-13 15:29:06,993 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'base'}
+2026-05-13 15:29:06,993 : INFO : Mode.game : Stopped.
+2026-05-13 15:29:06,994 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-05-13 15:29:06,994 : INFO : EventManager : Event: ======'mode_game_stopped'====== Args={}
+2026-05-13 15:29:06,994 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'game'}
+2026-05-13 15:29:06,995 : ERROR : Machine : Runtime Exception
+Traceback (most recent call last):
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\placeholder_manager.py", line 79, in evaluate
+    result = self.placeholder_manager.evaluate_template(self.template, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\placeholder_manager.py", line 836, in evaluate_template
+    return self._eval(template, parameters, False)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\placeholder_manager.py", line 778, in _eval
+    return self._eval_methods[type(node)](node, variables, subscribe)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\placeholder_manager.py", line 698, in _eval_compare
+    left_value, left_subscription = self._eval(node.left, variables, subscribe)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\placeholder_manager.py", line 778, in _eval
+    return self._eval_methods[type(node)](node, variables, subscribe)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\placeholder_manager.py", line 727, in _eval_attribute
+    ret_value = getattr(slice_value, node.attr)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'int' object has no attribute 'ball'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\machine.py", line 810, in _run_loop
+    raise self._exception['exception']
+  File "C:\Users\natha\AppData\Local\Programs\Python\Python312\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\events.py", line 846, in process_event_queue
+    self._process_event(event=event[0],
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\events.py", line 808, in _process_event
+    result = self._run_handlers(event, ev_type, kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\events.py", line 744, in _run_handlers
+    if handler.condition is not None and not handler.condition.evaluate(merged_kwargs):
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\placeholder_manager.py", line 89, in evaluate
+    raise AssertionError(
+AssertionError: Failed to evaluate <class 'mpf.core.placeholder_manager.BoolTemplate'> template player.ball==1 with parameters {'queue': <QueuedEvent>, 'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False, 'calling_context': 'mode_base_started{player.ball==1}', 'mode': <Mode.base>, 'settings': {'Base_ball_1': {'bus': 'music', 'action': 'play', 'block': False, 'delay': None, 'volume': None, 'ducking': {}, 'pan': None, 'loops': None, 'priority': None, 'start_at': None, 'fade_in': None, 'fade_out': None, 'about_to_finish_time': -1.0, 'max_queue_time': -1.0, 'events_when_played': [], 'events_when_stopped': [], 'events_when_looping': [], 'events_when_about_to_finish': [], 'key': None}}}
+2026-05-13 15:29:06,997 : INFO : root : MPF run loop ended.
