@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dbdvlu10ad4da"
+path="res://.godot/imported/mode_Hurryup_song_not_used.mp3-c5cf0d17e755a9d6c78af6c221fd7e15.mp3str"
+
+[deps]
+
+source_file="res://sounds/music/Not used/mode_Hurryup_song_not_used.mp3"
+dest_files=["res://.godot/imported/mode_Hurryup_song_not_used.mp3-c5cf0d17e755a9d6c78af6c221fd7e15.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
