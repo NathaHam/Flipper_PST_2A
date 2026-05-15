@@ -1,0 +1,186 @@
+[gd_scene load_steps=4 format=3 uid="uid://o73y6dciovcu"]
+
+[ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_524xj"]
+[ext_resource type="Script" uid="uid://bfvhmv2eirpua" path="res://addons/mpf-gmc/classes/mpf_variable.gd" id="2_6rn1m"]
+[ext_resource type="Script" uid="uid://808knhb8e2nn" path="res://addons/mpf-gmc/classes/mpf_conditional_children.gd" id="3_ted12"]
+
+[node name="Bonus" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+script = ExtResource("1_524xj")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.06726949, 0, 0.21340755, 1)
+
+[node name="MPFConditionalChildren" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3_ted12")
+variable_type = 1
+variable_name = "entry"
+
+[node name="initial" type="Control" parent="MPFConditionalChildren"]
+visible = false
+anchors_preset = 0
+
+[node name="bonus_entry_score" type="Label" parent="MPFConditionalChildren/initial"]
+layout_mode = 0
+offset_top = 253.0
+offset_right = 1920.0
+offset_bottom = 430.0
+theme_override_font_sizes/font_size = 100
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("2_6rn1m")
+variable_name = "ball"
+template_string = "End of Ball %s"
+
+[node name="__default__" type="Control" parent="MPFConditionalChildren"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HFlowContainer" type="HFlowContainer" parent="MPFConditionalChildren/__default__"]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -209.5
+offset_right = 1920.0
+offset_bottom = 209.5
+grow_vertical = 2
+theme_override_constants/h_separation = 50
+alignment = 1
+
+[node name="bonus_entry_name" type="Label" parent="MPFConditionalChildren/__default__/HFlowContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 100
+text = "Bonus Name"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("2_6rn1m")
+variable_type = 1
+variable_name = "text"
+template_string = "%s : "
+
+[node name="bonus_entry_score" type="Label" parent="MPFConditionalChildren/__default__/HFlowContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 100
+text = "Bonus Name"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("2_6rn1m")
+variable_type = 1
+variable_name = "score"
+comma_separate = true
+
+[node name="bonus_entry_hit" type="Label" parent="MPFConditionalChildren/__default__/HFlowContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 100
+text = "X Hits"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("2_6rn1m")
+variable_type = 1
+variable_name = "hits"
+template_string = "x %d"
+
+[node name="subtotal" type="Control" parent="MPFConditionalChildren"]
+visible = false
+anchors_preset = 0
+
+[node name="Label" type="Label" parent="MPFConditionalChildren/subtotal"]
+layout_mode = 0
+offset_top = 133.0
+offset_right = 1920.0
+offset_bottom = 310.0
+theme_override_font_sizes/font_size = 100
+text = "Bonus Subtotal"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="bonus_entry_score" type="Label" parent="MPFConditionalChildren/subtotal"]
+layout_mode = 0
+offset_top = 351.0
+offset_right = 1920.0
+offset_bottom = 528.0
+theme_override_font_sizes/font_size = 100
+text = "Bonus Name"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("2_6rn1m")
+variable_type = 1
+variable_name = "score"
+comma_separate = true
+
+[node name="multiplier" type="Control" parent="MPFConditionalChildren"]
+visible = false
+anchors_preset = 0
+
+[node name="Label" type="Label" parent="MPFConditionalChildren/multiplier"]
+layout_mode = 0
+offset_top = 133.0
+offset_right = 1920.0
+offset_bottom = 310.0
+theme_override_font_sizes/font_size = 100
+text = "Bonus Multiplier"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="bonus_entry_score" type="Label" parent="MPFConditionalChildren/multiplier"]
+layout_mode = 0
+offset_top = 351.0
+offset_right = 1920.0
+offset_bottom = 528.0
+theme_override_font_sizes/font_size = 100
+text = "Bonus Name"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("2_6rn1m")
+variable_type = 1
+variable_name = "score"
+template_string = "%sX"
+
+[node name="total" type="Control" parent="MPFConditionalChildren"]
+visible = false
+anchors_preset = 0
+
+[node name="Label" type="Label" parent="MPFConditionalChildren/total"]
+layout_mode = 0
+offset_top = 133.0
+offset_right = 1920.0
+offset_bottom = 310.0
+theme_override_font_sizes/font_size = 100
+text = "Total Bonus"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="bonus_entry_score" type="Label" parent="MPFConditionalChildren/total"]
+layout_mode = 0
+offset_top = 351.0
+offset_right = 1920.0
+offset_bottom = 528.0
+theme_override_font_sizes/font_size = 100
+text = "Bonus Name"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("2_6rn1m")
+variable_type = 1
+variable_name = "score"
+comma_separate = true

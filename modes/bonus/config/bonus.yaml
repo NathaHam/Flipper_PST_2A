@@ -1,0 +1,23 @@
+#config_version=6
+
+mode_settings:
+  display_delay_ms: 2000
+  hurry_up_delay_ms: 0
+  bonus_entries:
+    - entry: bumpers
+      score: 1000
+      player_score_entry: bumpers_bonus
+      text: "Bumpers"
+      skip_if_zero: true
+      reset_player_score_entry: true
+
+slide_player:
+  mode_bonus_started: bonus
+  bonus_start:
+    bonus:
+      action: update
+      tokens:
+        entry: initial
+  bonus_entry:
+    bonus:
+      action: update

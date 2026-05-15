@@ -14,6 +14,10 @@ event_player:
     - stop_mode_bumpers
     - stop_mode_slingshots
 
+variable_player:
+  bumpers_5_hits:
+    bumpers_bonus: 1
+
 slide_player:
   mode_base_started: base_slide
 

@@ -21,6 +21,13 @@ modes:
   - slingshots
   - service
   - high_score
+  - bonus
+
+player_vars:
+  bumpers_bonus:
+    initial_value: 0
+    value_type: int
+
 
 playfields:
   playfield:

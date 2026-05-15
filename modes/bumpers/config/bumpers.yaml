@@ -17,6 +17,15 @@ shot_groups:
  bumpers:
   shots: bumper_left, bumper_right, bumper_bottom
 
+
+counters:
+  bumpers_counter:
+    count_events: bumper_left_hit, bumper_right_hit, bumper_bottom_hit
+    count_complete_value: 5
+    reset_on_complete: true
+    events_when_complete: bumpers_5_hits
+    disable_on_complete: false
+
 variable_player:
   bumpers_hit:
     score: 1_000

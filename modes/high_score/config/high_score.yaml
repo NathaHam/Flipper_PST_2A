@@ -50,3 +50,13 @@ event_player:
     text_input:
       action: select
       repeat: false
+
+# sound_player:
+#   mode_high_score_started:
+#     Hurryup:
+#       bus: music
+#       action: play
+
+#   mode_high_score_stopped:
+#     Hurryup:
+#       action: stop
