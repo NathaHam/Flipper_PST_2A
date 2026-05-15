@@ -1,0 +1,26 @@
+[gd_scene load_steps=2 format=3 uid="uid://c1h24tod23meq"]
+
+[ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_qdwpk"]
+
+[node name="Bagarre" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_qdwpk")
+metadata/_custom_type_script = "uid://dru3usokwlhd3"
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+color = Color(0.8156863, 0.41568628, 0.3647059, 1)
+
+[node name="Titre" type="Label" parent="."]
+layout_mode = 0
+offset_left = 284.0
+offset_top = 416.0
+offset_right = 1668.0
+offset_bottom = 662.0
+theme_override_font_sizes/font_size = 180
+text = "BASTOOOOON !"

@@ -1,0 +1,20 @@
+#config_version=6
+
+mode:
+  start_events: start_mode_cible
+  stop_events: stop_mode_cible
+  priority: 200
+
+
+event_player:
+  cible1_hit: start_mode_bagarre
+  mode_bagarre_stopped: mode_base_started
+
+
+shots:
+  cible1:
+   switch: s_cible_bagarre_1
+  
+shot_groups:
+ cibles:
+  shots: cible1

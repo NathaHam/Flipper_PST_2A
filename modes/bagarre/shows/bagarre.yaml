@@ -1,0 +1,9 @@
+#show_version=6
+
+- duration: 2s
+  lights:
+    led0: red
+
+- duration: 2s
+  lights:
+    led0: off

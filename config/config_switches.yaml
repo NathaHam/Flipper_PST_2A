@@ -61,3 +61,7 @@ switches:
   s_right_inlane:
     number: A1-B1-1
     tags: playfield_active
+  
+  s_cible_bagarre_1:
+    number:
+    tags: bagarre
