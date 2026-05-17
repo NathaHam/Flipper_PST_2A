@@ -1,11 +1,11 @@
 #config_version=6
 
 player_vars:
-  nb_coups_ennemi:
-    initial_value: 0
+  HP_ennemi:
+    initial_value: 5
   
-  nb_coups_joueur:
-    initial_value: 0
+  HP_joueur:
+    initial_value: 5
   
   nb_coups_rate:
     initial_value: 0

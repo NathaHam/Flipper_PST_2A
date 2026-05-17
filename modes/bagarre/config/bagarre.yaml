@@ -44,10 +44,10 @@ event_player:
   player_nb_coups_rate{value>=2}:
     - attaque_ennemi
     
-  player_nb_coups_ennemi{value>=5}:
+  player_HP_ennemi{value<=0}:
     - victoire
   
-  player_nb_coups_joueur{value>=5}:
+  player_HP_joueur{value<=0}:
     - defaite
   
   victoire:
@@ -60,29 +60,42 @@ variable_player:
   attaque_joueur:
     tentative_attaque:
       int: 1
+      action: set
   
   attaque_reussie:
     tentative_attaque:
       int: 0
-    nb_coups_ennemi: 1
+      action: set
+      
+    HP_ennemi: -1
     nb_coups_rate:
       int: 0
+      action: set
   
   attaque_echouee:
     tentative_attaque:
       int: 0
+      action: set
     nb_coups_rate: 1
   
   attaque_ennemi:
-    nb_coups_joueur: 1
+    HP_joueur: -1
     nb_coups_rate:
       int: 0
+      action: set
   
   victoire:
     score: 5000000
+    HP_joueur:
+      int: 5
+      action: set
+    HP_ennemi:
+      int: 5
+      action: set
 
 slide_player:
   mode_bagarre_started: bagarre
+
 sound_player:
   mode_bagarre_started:
     action:
