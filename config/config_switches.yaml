@@ -65,3 +65,7 @@ switches:
   s_cible_bagarre_1:
     number: A1-B1-2
     tags: bagarre
+  
+  s_heal_bagarre:
+    number: A1-B1-3
+    tags: bagarre

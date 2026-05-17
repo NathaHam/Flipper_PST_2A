@@ -8,10 +8,16 @@ mode:
 shots:
   cible_1:
     switch: s_cible_bagarre_1
+  
+  bierre_1:
+    switch: s_heal_bagarre
 
 shot_groups:
   cibles:
     shots: cible_1
+  
+  heal:
+    shots: bierre_1
 
 
 timers:
@@ -35,8 +41,12 @@ event_player:
   s_right_button_active{current_player.tentative_attaque==0}:
     - attaque_joueur
   
-  s_cible_bagarre_1_active{current_player.tentative_attaque==1}:
+  cibles_hit{current_player.tentative_attaque==1}:
     - attaque_reussie
+  
+  
+  heal_hit{current_player.tentative_attaque==1}:
+    - soin
   
   timer_attaque_complete{current_player.tentative_attaque==1}:
     - attaque_echouee
@@ -62,6 +72,12 @@ variable_player:
       int: 1
       action: set
   
+  soin:
+    HP_joueur: 1
+    nb_coups_rate:
+      int : -1
+      action: set
+    
   attaque_reussie:
     tentative_attaque:
       int: 0
