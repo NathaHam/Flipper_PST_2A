@@ -1,8 +1,8 @@
 #config_version=6
 
 mode:
-  start_events: start_mode_cible
-  stop_events: stop_mode_cible
+  start_events: start_mode_cibles
+  stop_events: stop_mode_cibles
   priority: 200
 
 
@@ -16,5 +16,9 @@ shots:
    switch: s_cible_bagarre_1
   
 shot_groups:
- cibles:
+ cible:
   shots: cible1
+
+# variable_player:
+  # cible_hit:
+    # score: 200

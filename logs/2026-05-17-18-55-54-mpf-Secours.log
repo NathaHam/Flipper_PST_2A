@@ -1,0 +1,79 @@
+2026-05-17 18:55:54,661 : INFO : root : Loading config.
+2026-05-17 18:55:54,669 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2026-05-17 18:55:54,671 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\4f7338bc30cf2c233e3c9dded9ab9dcb.mpf_cache
+2026-05-17 18:55:54,864 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\24a639a11fa09fd97da7811b4dba77a8.mpf_cache
+2026-05-17 18:55:54,864 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\724b0e9d68b249d904bd47c677fcbcf2.mpf_cache
+2026-05-17 18:55:54,867 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\24a639a11fa09fd97da7811b4dba77a8.mpf_cache
+2026-05-17 18:55:54,867 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\83a83f87c71f8f0155be3e4274995f15.mpf_cache
+2026-05-17 18:55:54,900 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\00336ec2ce2397886fe2393b38d853cd.mpf_cache
+2026-05-17 18:55:54,900 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\d1be3bc0e5f935a433168553505f897b.mpf_cache
+2026-05-17 18:55:54,903 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\2bff24bc69d4721354f261b3dd379a8f.mpf_cache
+2026-05-17 18:55:54,903 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\746164d85dbf02a6a6e418802c92653d.mpf_cache
+2026-05-17 18:55:54,903 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\1d0ffec8a3d7df85940cea1013129cde.mpf_cache
+2026-05-17 18:55:54,903 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\be479c3f30837c39e9c9724523aa67c8.mpf_cache
+2026-05-17 18:55:54,903 : WARNING : ConfigProcessor : Config file in cache changed: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\modes\cibles\config\cibles.yaml
+2026-05-17 18:55:54,903 : INFO : ConfigProcessor : Loading config from file C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\modes\cibles\config\cibles.yaml.
+2026-05-17 18:55:54,914 : INFO : ConfigProcessor : Loading config: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\modes\cibles\config\cibles.yaml
+2026-05-17 18:55:54,914 : INFO : ConfigProcessor : Config file cache created: C:\Users\Julie\AppData\Local\Temp\afb51d8953a6345b622eabc137920242.mpf_cache
+2026-05-17 18:55:54,914 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\5c2329b286dd9d85be55ea6086e9ff7f.mpf_cache
+2026-05-17 18:55:54,914 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\08dded849c06c97dea46a0a9fd62657d.mpf_cache
+2026-05-17 18:55:54,914 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\090d8564e9fe864bb8830469f4ccfb48.mpf_cache
+2026-05-17 18:55:54,914 : INFO : Machine : Mission Pinball Framework Core Engine v0.80.0.dev13
+2026-05-17 18:55:54,914 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': False, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2026-05-17-18-55-54-mpf-Secours.log', 'pause': False, 'production': False, 'text_ui': True, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': 'virtual', 'syslog_address': None, 'full_logfile_path': 'C:\\Users\\Julie\\OneDrive\\Documents\\ESIEA\\2A_2025_2026\\PST\\machine\\Flipper_PST_2A\\logs\\2026-05-17-18-55-54-mpf-Secours.log'}
+2026-05-17 18:55:54,914 : INFO : Machine : MPF path: C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf
+2026-05-17 18:55:54,914 : INFO : Machine : Machine path: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A
+2026-05-17 18:55:54,914 : INFO : Machine : Platform: win32
+2026-05-17 18:55:54,914 : INFO : Machine : Python executable location: C:\Users\Julie\Desktop\mpf080_env\Scripts\python.exe
+2026-05-17 18:55:54,914 : INFO : Machine : Python version: 3.12.3 (64-bit)
+2026-05-17 18:55:54,930 : INFO : Machine : Initializing MPF...
+2026-05-17 18:55:55,389 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2026-05-17 18:55:55,439 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2026-05-17 18:55:55,443 : INFO : EventManager : Event: ======'machine_var_player1_score'====== Args={'value': 16000, 'prev_value': None, 'change': True}
+2026-05-17 18:55:55,443 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.80.0.dev13', 'prev_value': None, 'change': True}
+2026-05-17 18:55:55,443 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.80.0.dev13, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2026-05-17 18:55:55,443 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.12.3', 'prev_value': None, 'change': True}
+2026-05-17 18:55:55,498 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-11-10.0.26200-SP0', 'prev_value': None, 'change': True}
+2026-05-17 18:55:55,498 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2026-05-17 18:55:55,498 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '11', 'prev_value': None, 'change': True}
+2026-05-17 18:55:55,498 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26200', 'prev_value': None, 'change': True}
+2026-05-17 18:55:55,498 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2026-05-17 18:55:55,498 : INFO : EventManager : Event: ======'machine_var_log_file_path'====== Args={'value': 'C:\\Users\\Julie\\OneDrive\\Documents\\ESIEA\\2A_2025_2026\\PST\\machine\\Flipper_PST_2A\\logs\\2026-05-17-18-55-54-mpf-Secours.log', 'prev_value': None, 'change': True}
+2026-05-17 18:55:55,498 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2026-05-17 18:55:55,551 : ERROR : asyncio : Exception in callback EventManager._async_handler_done(<QueuedEvent>)(<Task finishe...overloaded.')>) at C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\core\events.py:124
+handle: <Handle EventManager._async_handler_done(<QueuedEvent>)(<Task finishe...overloaded.')>) at C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\core\events.py:124>
+Traceback (most recent call last):
+  File "C:\Users\Julie\AppData\Local\Programs\Python\Python312\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\core\events.py", line 127, in _async_handler_done
+    future.result()
+  File "C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\core\device_manager.py", line 89, in _load_device_modules
+    await self.machine.mode_controller.load_mode_devices()
+  File "C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\core\mode_controller.py", line 86, in load_mode_devices
+    await mode.load_mode_devices()
+  File "C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\core\mode.py", line 443, in load_mode_devices
+    device.overload_config_in_mode(self, settings)
+  File "C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\core\mode_device.py", line 56, in overload_config_in_mode
+    raise AssertionError("Device {} cannot be overloaded.".format(self))
+AssertionError: Device <shot_group.cibles> cannot be overloaded.
+2026-05-17 18:55:55,688 : INFO : Machine : Starting the main run loop with active modes: []
+2026-05-17 18:55:55,688 : WARNING : Machine : Attract mode is not active, game will not be playable. Please check your attract mode configuration.
+2026-05-17 18:55:55,688 : INFO : Machine : Shutting down...
+2026-05-17 18:55:55,688 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2026-05-17 18:55:56,717 : ERROR : Machine : Runtime Exception
+Traceback (most recent call last):
+  File "C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\core\machine.py", line 810, in _run_loop
+    raise self._exception['exception']
+  File "C:\Users\Julie\AppData\Local\Programs\Python\Python312\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\core\events.py", line 127, in _async_handler_done
+    future.result()
+  File "C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\core\device_manager.py", line 89, in _load_device_modules
+    await self.machine.mode_controller.load_mode_devices()
+  File "C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\core\mode_controller.py", line 86, in load_mode_devices
+    await mode.load_mode_devices()
+  File "C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\core\mode.py", line 443, in load_mode_devices
+    device.overload_config_in_mode(self, settings)
+  File "C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\core\mode_device.py", line 56, in overload_config_in_mode
+    raise AssertionError("Device {} cannot be overloaded.".format(self))
+AssertionError: Device <shot_group.cibles> cannot be overloaded.
+2026-05-17 18:55:56,757 : INFO : root : MPF run loop ended.

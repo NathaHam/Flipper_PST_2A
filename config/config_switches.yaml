@@ -63,5 +63,5 @@ switches:
     tags: playfield_active
   
   s_cible_bagarre_1:
-    number:
+    number: A1-B1-2
     tags: bagarre

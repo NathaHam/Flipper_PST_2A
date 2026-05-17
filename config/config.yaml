@@ -23,6 +23,7 @@ modes:
   - service
   - high_score
   - bagarre
+  - cibles
   - bonus
 
 player_vars:
