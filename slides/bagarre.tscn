@@ -1,0 +1,80 @@
+[gd_scene load_steps=3 format=3 uid="uid://c1h24tod23meq"]
+
+[ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_qdwpk"]
+[ext_resource type="Script" uid="uid://bfvhmv2eirpua" path="res://addons/mpf-gmc/classes/mpf_variable.gd" id="2_f0xvq"]
+
+[node name="Bagarre" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_qdwpk")
+metadata/_custom_type_script = "uid://dru3usokwlhd3"
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+color = Color(0.8156863, 0.41568628, 0.3647059, 1)
+
+[node name="Titre" type="Label" parent="."]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 391.0
+offset_right = 1922.0
+offset_bottom = 637.0
+theme_override_font_sizes/font_size = 180
+text = "BAGARE !"
+horizontal_alignment = 1
+
+[node name="Titre2" type="Label" parent="."]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 622.0
+offset_right = 1919.0
+offset_bottom = 734.0
+theme_override_font_sizes/font_size = 56
+text = "Touchez l'adversaire pour diminuer ses points de vie"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="enemyHP" type="Label" parent="."]
+layout_mode = 0
+offset_left = 1005.0
+offset_top = 748.0
+offset_right = 1509.0
+offset_bottom = 844.0
+theme_override_font_sizes/font_size = 70
+text = "Enemy HP : 5/5"
+script = ExtResource("2_f0xvq")
+variable_name = "HP_ennemi"
+min_digits = 1
+template_string = "Enemy HP : %s/5"
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="playerHP" type="Label" parent="."]
+layout_mode = 0
+offset_left = 383.0
+offset_top = 747.0
+offset_right = 870.0
+offset_bottom = 843.0
+theme_override_font_sizes/font_size = 70
+text = "Player HP : 5/5"
+script = ExtResource("2_f0xvq")
+variable_name = "HP_joueur"
+min_digits = 0
+template_string = "Player HP : %s/5"
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="coups ratés" type="Label" parent="."]
+layout_mode = 0
+offset_left = 354.0
+offset_top = 864.0
+offset_right = 911.0
+offset_bottom = 960.0
+theme_override_font_sizes/font_size = 70
+text = "missed attacks : 1"
+script = ExtResource("2_f0xvq")
+variable_name = "nb_coups_rate"
+template_string = "missed attacks : %s"
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"

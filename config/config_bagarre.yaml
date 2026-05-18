@@ -1,0 +1,14 @@
+#config_version=6
+
+player_vars:
+  HP_ennemi:
+    initial_value: 5
+  
+  HP_joueur:
+    initial_value: 5
+  
+  nb_coups_rate:
+    initial_value: 0
+  
+  tentative_attaque:
+    initial_value: 0

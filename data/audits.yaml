@@ -1,27 +1,26 @@
 events:
-  game_ended: 130
-  game_started: 326
+  game_ended: 133
+  game_started: 385
 missing_switches:
-  s_bottom_jet: 2
-  s_left_button: 2
-  s_left_inlane: 36
-  s_left_jet: 13
-  s_right_button: 2
-  s_right_inlane: 326
-  s_right_jet: 13
-  s_right_slingshot: 29
-  s_shooter_lane: 36
-  s_start_button: 2
-  s_through_ball_1: 106
-  s_through_ball_2: 106
-  s_through_ball_3: 106
-  s_through_ball_4: 106
-  s_through_ball_5: 37
-  s_through_ball_6: 2
-  s_through_eject: 106
+  s_bottom_jet: 7
+  s_left_inlane: 56
+  s_left_jet: 43
+  s_left_slingshot: 54
+  s_right_inlane: 56
+  s_right_jet: 43
+  s_right_slingshot: 52
+  s_shooter_lane: 52
+  s_start_button: 16
+  s_through_ball_1: 165
+  s_through_ball_2: 165
+  s_through_ball_3: 165
+  s_through_ball_4: 165
+  s_through_ball_5: 96
+  s_through_ball_6: 6
+  s_through_eject: 165
 player:
   score:
-    average: 1743862
+    average: 1717417
     top:
     - 26019000
     - 21707000
@@ -33,33 +32,38 @@ player:
     - 10367000
     - 10169000
     - 5354000
-    total: 126
+    total: 130
 shots:
-  bumper_bottom: 2691
-  bumper_left: 362
-  bumper_right: 108
+  bierre_1: 129
+  bumper_bottom: 2879
+  bumper_left: 371
+  bumper_right: 123
+  cible1: 210
+  cible_1: 155
   hurryup: 60
-  hurryup_left: 1571
-  hurryup_right: 1469
+  hurryup_left: 1572
+  hurryup_right: 1542
   left_slingshot: 127
-  slingshot_left: 3509
-  slingshot_right: 2846
+  slingshot_left: 3511
+  slingshot_right: 2992
 switches:
-  s_bottom_jet: 2730
-  s_left_button: 1984
-  s_left_inlane: 4
-  s_left_jet: 362
-  s_left_slingshot: 3670
-  s_right_button: 1954
-  s_right_inlane: 0
-  s_right_jet: 109
-  s_right_slingshot: 2899
-  s_shooter_lane: 400
-  s_start_button: 396
+  s_bottom_jet: 2918
+  s_cible_bagarre_1: 306
+  s_heal_bagarre: 130
+  s_left_button: 2308
+  s_left_inlane: 5
+  s_left_jet: 371
+  s_left_slingshot: 3672
+  s_right_button: 2119
+  s_right_inlane: 5
+  s_right_jet: 124
+  s_right_slingshot: 3051
+  s_shooter_lane: 401
+  s_start_button: 417
   s_through_ball_1: 400
   s_through_ball_2: 310
   s_through_ball_3: 309
   s_through_ball_4: 310
   s_through_ball_5: 313
-  s_through_ball_6: 544
+  s_through_ball_6: 601
   s_through_eject: 333

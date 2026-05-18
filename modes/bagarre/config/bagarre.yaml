@@ -1,0 +1,124 @@
+#config_version=6
+
+mode:
+  start_events: start_mode_bagarre
+  stop_events: stop_mode_bagarre
+  priority: 300
+
+shots:
+  cible_1:
+    switch: s_cible_bagarre_1
+  
+  bierre_1:
+    switch: s_heal_bagarre
+
+shot_groups:
+  cibles:
+    shots: cible_1
+  
+  heal:
+    shots: bierre_1
+
+
+timers:
+  attaque:
+    start_value: 2
+    end_value: 0
+    direction: down
+    
+    control_events:
+      - action: restart
+        event: attaque_joueur
+      
+      - action: stop
+        event: attaque_reussie
+
+
+event_player:
+  s_left_button_active{current_player.tentative_attaque==0}:
+    - attaque_joueur
+  
+  s_right_button_active{current_player.tentative_attaque==0}:
+    - attaque_joueur
+  
+  cibles_hit{current_player.tentative_attaque==1}:
+    - attaque_reussie
+    
+  heal_hit{current_player.tentative_attaque==1}:
+    - soin
+    - pas_rate
+  
+  timer_attaque_complete{current_player.tentative_attaque==1}:
+    - attaque_echouee
+  
+  player_nb_coups_rate{value>=2}:
+    - attaque_ennemi
+    
+  player_HP_ennemi{value<=0}:
+    - victoire
+  
+  player_HP_joueur{value<=0}:
+    - defaite
+  
+  victoire:
+    - stop_mode_bagarre
+  
+  defaite:
+    - stop_mode_bagarre
+  
+variable_player:
+  attaque_joueur:
+    tentative_attaque:
+      int: 1
+      action: set
+  
+  soin{current_player.HP_joueur<5}:
+    HP_joueur: 1
+  
+  pas_rate:
+    nb_coups_rate:
+      int : -1
+      action: set
+    
+  attaque_reussie:
+    tentative_attaque:
+      int: 0
+      action: set
+      
+    HP_ennemi: -1
+    nb_coups_rate:
+      int: 0
+      action: set
+  
+  attaque_echouee:
+    tentative_attaque:
+      int: 0
+      action: set
+    nb_coups_rate: 1
+  
+  attaque_ennemi:
+    HP_joueur: -1
+    nb_coups_rate:
+      int: 0
+      action: set
+  
+  victoire:
+    score: 5000000
+    HP_joueur:
+      int: 5
+      action: set
+    HP_ennemi:
+      int: 5
+      action: set
+
+slide_player:
+  mode_bagarre_started: bagarre
+
+sound_player:
+  mode_bagarre_started:
+    action:
+      bus: music
+      action: play
+      
+show_player:
+  mode_attract_started: bagarre
