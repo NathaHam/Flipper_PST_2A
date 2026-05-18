@@ -1,22 +1,24 @@
 events:
   game_ended: 133
-  game_started: 396
+  game_started: 405
 missing_switches:
-  s_heal_fight: 1
-  s_left_button: 2
-  s_left_inlane: 67
-  s_left_jet: 54
-  s_left_slingshot: 65
-  s_right_inlane: 67
-  s_right_slingshot: 10
-  s_shooter_lane: 2
-  s_start_button: 2
-  s_through_ball_1: 176
-  s_through_ball_2: 176
-  s_through_ball_3: 176
-  s_through_ball_4: 176
-  s_through_ball_5: 107
-  s_through_eject: 176
+  s_heal_fight: 10
+  s_left_button: 11
+  s_left_inlane: 76
+  s_left_jet: 63
+  s_left_slingshot: 74
+  s_right_inlane: 76
+  s_right_jet: 9
+  s_right_slingshot: 19
+  s_shooter_lane: 3
+  s_start_button: 11
+  s_through_ball_1: 185
+  s_through_ball_2: 185
+  s_through_ball_3: 185
+  s_through_ball_4: 185
+  s_through_ball_5: 116
+  s_through_ball_6: 4
+  s_through_eject: 185
 player:
   score:
     average: 1705509
@@ -34,11 +36,11 @@ player:
     total: 131
 shots:
   bierre_1: 136
-  bumper_bottom: 3181
+  bumper_bottom: 3190
   bumper_left: 371
   bumper_right: 147
-  cible1: 252
-  cible_1: 182
+  cible1: 283
+  cible_1: 204
   heal_1: 8
   hurryup: 60
   hurryup_left: 1572
@@ -47,25 +49,25 @@ shots:
   slingshot_left: 3511
   slingshot_right: 2994
 switches:
-  s_bottom_jet: 3220
+  s_bottom_jet: 3229
   s_cible_bagarre_1: 306
-  s_cible_fight_1: 42
+  s_cible_fight_1: 73
   s_heal_bagarre: 130
   s_heal_fight: 20
   s_left_button: 2321
   s_left_inlane: 5
   s_left_jet: 371
   s_left_slingshot: 3672
-  s_right_button: 2188
+  s_right_button: 2215
   s_right_inlane: 5
   s_right_jet: 148
   s_right_slingshot: 3053
-  s_shooter_lane: 403
+  s_shooter_lane: 405
   s_start_button: 419
   s_through_ball_1: 400
   s_through_ball_2: 310
   s_through_ball_3: 309
   s_through_ball_4: 310
   s_through_ball_5: 313
-  s_through_ball_6: 605
+  s_through_ball_6: 606
   s_through_eject: 333
