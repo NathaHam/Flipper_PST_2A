@@ -2,13 +2,13 @@
 
 importer="wav"
 type="AudioStreamWAV"
-uid="uid://dun2uxrrhen3i"
-path="res://.godot/imported/action.wav-51ed99961ab059a3d79125641af76103.sample"
+uid="uid://bsmvabmk5fpk8"
+path="res://.godot/imported/bagarre.wav-f7fb66cb534917eac4cc0a3a012cae41.sample"
 
 [deps]
 
-source_file="res://sounds/music/action.wav"
-dest_files=["res://.godot/imported/action.wav-51ed99961ab059a3d79125641af76103.sample"]
+source_file="res://sounds/music/bagarre.wav"
+dest_files=["res://.godot/imported/bagarre.wav-f7fb66cb534917eac4cc0a3a012cae41.sample"]
 
 [params]
 

@@ -84,6 +84,7 @@ variable_player:
     tentative_attaque:
       int: 0
       action: set
+    score: 100000
       
     HP_ennemi: -1
     nb_coups_rate:
@@ -116,7 +117,7 @@ slide_player:
 
 sound_player:
   mode_bagarre_started:
-    action:
+    bagarre:
       bus: music
       action: play
       
