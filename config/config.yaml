@@ -11,7 +11,7 @@ config:
  - config_coils.yaml
  - config_flippers.yaml
  - config_lights.yaml
- - config_bagarre.yaml
+ - config_fight.yaml
 
 modes:
   - attract
@@ -22,7 +22,7 @@ modes:
   - slingshots
   - service
   - high_score
-  - bagarre
+  - fight
   - cibles
   - bonus
 

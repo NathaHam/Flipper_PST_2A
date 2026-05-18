@@ -1,13 +1,15 @@
-[gd_scene load_steps=3 format=3 uid="uid://c1h24tod23meq"]
+[gd_scene load_steps=3 format=3 uid="uid://bqw4g2civeowr"]
 
 [ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_qdwpk"]
 [ext_resource type="Script" uid="uid://bfvhmv2eirpua" path="res://addons/mpf-gmc/classes/mpf_variable.gd" id="2_f0xvq"]
 
-[node name="Bagarre" type="Control"]
+[node name="fight" type="Control"]
 layout_mode = 3
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 script = ExtResource("1_qdwpk")
 metadata/_custom_type_script = "uid://dru3usokwlhd3"
 
@@ -18,32 +20,50 @@ offset_bottom = 1080.0
 color = Color(0.8156863, 0.41568628, 0.3647059, 1)
 
 [node name="Titre" type="Label" parent="."]
-layout_mode = 0
-offset_left = 8.0
-offset_top = 391.0
-offset_right = 1922.0
-offset_bottom = 637.0
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -957.0
+offset_top = 150.0
+offset_right = 957.0
+offset_bottom = 396.0
+grow_horizontal = 2
 theme_override_font_sizes/font_size = 180
-text = "BAGARE !"
+text = "FIGHT !"
 horizontal_alignment = 1
 
 [node name="Titre2" type="Label" parent="."]
-layout_mode = 0
-offset_left = 5.0
-offset_top = 622.0
-offset_right = 1919.0
-offset_bottom = 734.0
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -957.0
+offset_top = -56.0
+offset_right = 957.0
+offset_bottom = 56.0
+grow_horizontal = 2
+grow_vertical = 2
 theme_override_font_sizes/font_size = 56
-text = "Touchez l'adversaire pour diminuer ses points de vie"
+text = "Hit the right target to beat your opponent"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="enemyHP" type="Label" parent="."]
-layout_mode = 0
-offset_left = 1005.0
-offset_top = 748.0
-offset_right = 1509.0
-offset_bottom = 844.0
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -529.0
+offset_top = -121.0
+offset_right = -25.0
+offset_bottom = -25.0
+grow_horizontal = 0
+grow_vertical = 0
 theme_override_font_sizes/font_size = 70
 text = "Enemy HP : 5/5"
 script = ExtResource("2_f0xvq")
@@ -53,11 +73,15 @@ template_string = "Enemy HP : %s/5"
 metadata/_custom_type_script = "uid://bfvhmv2eirpua"
 
 [node name="playerHP" type="Label" parent="."]
-layout_mode = 0
-offset_left = 383.0
-offset_top = 747.0
-offset_right = 870.0
-offset_bottom = 843.0
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 25.0
+offset_top = -121.0
+offset_right = 512.0
+offset_bottom = -25.0
+grow_vertical = 0
 theme_override_font_sizes/font_size = 70
 text = "Player HP : 5/5"
 script = ExtResource("2_f0xvq")
@@ -67,11 +91,18 @@ template_string = "Player HP : %s/5"
 metadata/_custom_type_script = "uid://bfvhmv2eirpua"
 
 [node name="coups ratés" type="Label" parent="."]
-layout_mode = 0
-offset_left = 354.0
-offset_top = 864.0
-offset_right = 911.0
-offset_bottom = 960.0
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -298.5
+offset_top = -121.0
+offset_right = 298.5
+offset_bottom = -25.0
+grow_horizontal = 2
+grow_vertical = 0
 theme_override_font_sizes/font_size = 70
 text = "missed attacks : 1"
 script = ExtResource("2_f0xvq")

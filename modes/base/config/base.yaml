@@ -50,15 +50,15 @@ sound_player:
       bus: music
       action: play
       
-  mode_bagarre_stopped{current_player.ball==1}:
+  mode_fight_stopped{current_player.ball==1}:
     Base_ball_1:
       bus: music
       action: play
-  mode_bagarre_stopped{current_player.ball==2}:
+  mode_fight_stopped{current_player.ball==2}:
     Base_ball_2:
       bus: music
       action: play
-  mode_bagarre_stopped{current_player.ball==3}:
+  mode_fight_stopped{current_player.ball==3}:
     Base_ball_3:
       bus: music
       action: play

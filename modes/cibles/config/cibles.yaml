@@ -7,18 +7,12 @@ mode:
 
 
 event_player:
-  cible1_hit: start_mode_bagarre
-  mode_bagarre_stopped: mode_base_started
-
+  cible1_hit: start_mode_fight
 
 shots:
   cible1:
-   switch: s_cible_bagarre_1
+   switch: s_cible_fight_1
   
 shot_groups:
  cible:
   shots: cible1
-
-# variable_player:
-  # cible_hit:
-    # score: 200

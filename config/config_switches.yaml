@@ -62,10 +62,10 @@ switches:
     number: A1-B1-1
     tags: playfield_active
   
-  s_cible_bagarre_1:
+  s_cible_fight_1:
     number: A1-B1-2
-    tags: bagarre
+    tags: fight
   
-  s_heal_bagarre:
+  s_heal_fight:
     number: A1-B1-3
-    tags: bagarre
+    tags: fight

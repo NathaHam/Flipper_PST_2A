@@ -1,0 +1,132 @@
+2026-05-18 16:57:52,320 : INFO : root : Loading config.
+2026-05-18 16:57:52,322 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2026-05-18 16:57:52,322 : WARNING : ConfigProcessor : Config file in cache changed: C:\Users\natha\OneDrive\Bureau\MPF\PST\PST_git\Flipper_PST_2A\config\config.yaml
+2026-05-18 16:57:52,322 : INFO : ConfigProcessor : Loading config from file C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\mpfconfig.yaml.
+2026-05-18 16:57:52,327 : INFO : ConfigProcessor : Loading config: C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\mpfconfig.yaml
+2026-05-18 16:57:52,327 : INFO : ConfigProcessor : Loading config from file C:\Users\natha\OneDrive\Bureau\MPF\PST\PST_git\Flipper_PST_2A\config\config.yaml.
+2026-05-18 16:57:52,329 : INFO : ConfigProcessor : Loading config: C:\Users\natha\OneDrive\Bureau\MPF\PST\PST_git\Flipper_PST_2A\config\config.yaml
+2026-05-18 16:57:52,330 : INFO : ConfigProcessor : Loading config: C:\Users\natha\OneDrive\Bureau\MPF\PST\PST_git\Flipper_PST_2A\config\config_switches.yaml
+2026-05-18 16:57:52,330 : INFO : ConfigProcessor : Loading config: C:\Users\natha\OneDrive\Bureau\MPF\PST\PST_git\Flipper_PST_2A\config\config_ball_devices.yaml
+2026-05-18 16:57:52,331 : INFO : ConfigProcessor : Loading config: C:\Users\natha\OneDrive\Bureau\MPF\PST\PST_git\Flipper_PST_2A\config\config_coils.yaml
+2026-05-18 16:57:52,332 : INFO : ConfigProcessor : Loading config: C:\Users\natha\OneDrive\Bureau\MPF\PST\PST_git\Flipper_PST_2A\config\config_flippers.yaml
+2026-05-18 16:57:52,332 : INFO : ConfigProcessor : Loading config: C:\Users\natha\OneDrive\Bureau\MPF\PST\PST_git\Flipper_PST_2A\config\config_lights.yaml
+2026-05-18 16:57:52,333 : INFO : ConfigProcessor : Loading config: C:\Users\natha\OneDrive\Bureau\MPF\PST\PST_git\Flipper_PST_2A\config\config_fight.yaml
+2026-05-18 16:57:52,334 : INFO : ConfigProcessor : Config file cache created: C:\Users\natha\AppData\Local\Temp\1d4eef56264bc88eae52c6a335700726.mpf_cache
+2026-05-18 16:57:52,388 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\d8859432442c06d16b0c5284cc2c4449.mpf_cache
+2026-05-18 16:57:52,389 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\982fa584a6c6d4908c59bccbe524f2fe.mpf_cache
+2026-05-18 16:57:52,389 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\d8859432442c06d16b0c5284cc2c4449.mpf_cache
+2026-05-18 16:57:52,390 : WARNING : ConfigProcessor : Config file in cache changed: C:\Users\natha\OneDrive\Bureau\MPF\PST\PST_git\Flipper_PST_2A\modes\base\config\base.yaml
+2026-05-18 16:57:52,390 : INFO : ConfigProcessor : Loading config from file C:\Users\natha\OneDrive\Bureau\MPF\PST\PST_git\Flipper_PST_2A\modes\base\config\base.yaml.
+2026-05-18 16:57:52,391 : INFO : ConfigProcessor : Loading config: C:\Users\natha\OneDrive\Bureau\MPF\PST\PST_git\Flipper_PST_2A\modes\base\config\base.yaml
+2026-05-18 16:57:52,392 : INFO : ConfigProcessor : Config file cache created: C:\Users\natha\AppData\Local\Temp\9834d6d7e7aeef1dda0b029e22a589d0.mpf_cache
+2026-05-18 16:57:52,392 : WARNING : ConfigProcessor : Config file in cache changed: C:\Users\natha\OneDrive\Bureau\MPF\PST\PST_git\Flipper_PST_2A\modes\bumpers\config\bumpers.yaml
+2026-05-18 16:57:52,392 : INFO : ConfigProcessor : Loading config from file C:\Users\natha\OneDrive\Bureau\MPF\PST\PST_git\Flipper_PST_2A\modes\bumpers\config\bumpers.yaml.
+2026-05-18 16:57:52,393 : INFO : ConfigProcessor : Loading config: C:\Users\natha\OneDrive\Bureau\MPF\PST\PST_git\Flipper_PST_2A\modes\bumpers\config\bumpers.yaml
+2026-05-18 16:57:52,393 : INFO : ConfigProcessor : Config file cache created: C:\Users\natha\AppData\Local\Temp\e90866344d31d69e3ec7e226919100c6.mpf_cache
+2026-05-18 16:57:52,394 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\00ea207fb2b7160eba0b8cfb5dddc9c3.mpf_cache
+2026-05-18 16:57:52,394 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\e85b01c9f6bc83547932807a6c4818b2.mpf_cache
+2026-05-18 16:57:52,394 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\7222fc4aeb982634242d60d7275c50cb.mpf_cache
+2026-05-18 16:57:52,395 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\462e32116f4ff6c73909ae4e36eefb05.mpf_cache
+2026-05-18 16:57:52,395 : WARNING : ConfigProcessor : Config file in cache changed: C:\Users\natha\OneDrive\Bureau\MPF\PST\PST_git\Flipper_PST_2A\modes\fight\config\fight.yaml
+2026-05-18 16:57:52,395 : INFO : ConfigProcessor : Loading config from file C:\Users\natha\OneDrive\Bureau\MPF\PST\PST_git\Flipper_PST_2A\modes\fight\config\fight.yaml.
+2026-05-18 16:57:52,397 : INFO : ConfigProcessor : Loading config: C:\Users\natha\OneDrive\Bureau\MPF\PST\PST_git\Flipper_PST_2A\modes\fight\config\fight.yaml
+2026-05-18 16:57:52,398 : INFO : ConfigProcessor : Config file cache created: C:\Users\natha\AppData\Local\Temp\fd4b82233a31edf180d45dacfdec637b.mpf_cache
+2026-05-18 16:57:52,398 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\4d90ec5b048a55dc90ec561f1fe539e0.mpf_cache
+2026-05-18 16:57:52,399 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\40473aed3a27add7104e78e81aa966e8.mpf_cache
+2026-05-18 16:57:52,399 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\568618abfde325d9ef542842496ffdcd.mpf_cache
+2026-05-18 16:57:52,400 : INFO : ConfigProcessor : Loading config from cache: C:\Users\natha\AppData\Local\Temp\b23d65b449c8b5585e0abb2b7eba0d58.mpf_cache
+2026-05-18 16:57:52,400 : INFO : Machine : Mission Pinball Framework Core Engine v0.80.0.dev13
+2026-05-18 16:57:52,400 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': True, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2026-05-18-16-57-52-mpf-MSI.log', 'pause': False, 'production': False, 'text_ui': True, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': 'virtual', 'syslog_address': None, 'full_logfile_path': 'C:\\Users\\natha\\OneDrive\\Bureau\\MPF\\PST\\PST_git\\Flipper_PST_2A\\logs\\2026-05-18-16-57-52-mpf-MSI.log'}
+2026-05-18 16:57:52,400 : INFO : Machine : MPF path: C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf
+2026-05-18 16:57:52,400 : INFO : Machine : Machine path: C:\Users\natha\OneDrive\Bureau\MPF\PST\PST_git\Flipper_PST_2A
+2026-05-18 16:57:52,400 : INFO : Machine : Platform: win32
+2026-05-18 16:57:52,400 : INFO : Machine : Python executable location: C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Scripts\python.exe
+2026-05-18 16:57:52,400 : INFO : Machine : Python version: 3.12.3 (64-bit)
+2026-05-18 16:57:52,401 : INFO : Machine : Initializing MPF...
+2026-05-18 16:57:52,608 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2026-05-18 16:57:52,622 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2026-05-18 16:57:52,622 : INFO : EventManager : Event: ======'machine_var_player1_score'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-05-18 16:57:52,622 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.80.0.dev13', 'prev_value': None, 'change': True}
+2026-05-18 16:57:52,622 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.80.0.dev13, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2026-05-18 16:57:52,622 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.12.3', 'prev_value': None, 'change': True}
+2026-05-18 16:57:52,644 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-11-10.0.26200-SP0', 'prev_value': None, 'change': True}
+2026-05-18 16:57:52,644 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2026-05-18 16:57:52,644 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '11', 'prev_value': None, 'change': True}
+2026-05-18 16:57:52,644 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26200', 'prev_value': None, 'change': True}
+2026-05-18 16:57:52,644 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2026-05-18 16:57:52,644 : INFO : EventManager : Event: ======'machine_var_log_file_path'====== Args={'value': 'C:\\Users\\natha\\OneDrive\\Bureau\\MPF\\PST\\PST_git\\Flipper_PST_2A\\logs\\2026-05-18-16-57-52-mpf-MSI.log', 'prev_value': None, 'change': True}
+2026-05-18 16:57:52,644 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2026-05-18 16:57:52,661 : ERROR : asyncio : Exception in callback EventManager._async_handler_done(<QueuedEvent>)(<Task finishe...our config.')>) at C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\events.py:124
+handle: <Handle EventManager._async_handler_done(<QueuedEvent>)(<Task finishe...our config.')>) at C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\events.py:124>
+Traceback (most recent call last):
+  File "C:\Users\natha\AppData\Local\Programs\Python\Python312\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\events.py", line 127, in _async_handler_done
+    future.result()
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\device_manager.py", line 89, in _load_device_modules
+    await self.machine.mode_controller.load_mode_devices()
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\mode_controller.py", line 86, in load_mode_devices
+    await mode.load_mode_devices()
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\mode.py", line 438, in load_mode_devices
+    settings = device.validate_and_parse_config(settings, True, "mode:" + self.name)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\devices\shot.py", line 79, in validate_and_parse_config
+    config = super().validate_and_parse_config(config, is_mode_config, debug_prefix)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\device.py", line 108, in validate_and_parse_config
+    self.machine.config_validator.validate_config(
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\config_validator.py", line 164, in validate_config
+    return self._validate_config(config_spec, source, base_spec=base_spec, add_missing_keys=add_missing_keys,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\config_validator.py", line 204, in _validate_config
+    processed_config[k] = self.validate_config_item(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\config_validator.py", line 256, in validate_config_item
+    new_list.append(self.validate_item(i, validation, validation_failure_info))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\config_validator.py", line 699, in validate_item
+    return self.validator_list[validator](item, validation_failure_info=validation_failure_info, param=param)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\config_validator.py", line 413, in _validate_type_machine
+    raise self.validation_error(item, validation_failure_info,
+mpf.exceptions.config_file_error.ConfigFileError: Config File Error in ConfigValidator: Config validation error: Entry mode:cibles:shots:cible1:switch = "s_cible_bagarre_1" is not valid. Device "s_cible_bagarre_1" not found in "switches:" section in your config. Error Code: CFE-ConfigValidator-6 (https://missionpinball.org/latest/logs)
+2026-05-18 16:57:52,663 : INFO : Machine : Starting the main run loop with active modes: []
+2026-05-18 16:57:52,663 : WARNING : Machine : Attract mode is not active, game will not be playable. Please check your attract mode configuration.
+2026-05-18 16:57:52,663 : INFO : Machine : Shutting down...
+2026-05-18 16:57:52,663 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2026-05-18 16:57:53,682 : ERROR : Machine : Runtime Exception
+Traceback (most recent call last):
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\machine.py", line 810, in _run_loop
+    raise self._exception['exception']
+  File "C:\Users\natha\AppData\Local\Programs\Python\Python312\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\events.py", line 127, in _async_handler_done
+    future.result()
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\device_manager.py", line 89, in _load_device_modules
+    await self.machine.mode_controller.load_mode_devices()
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\mode_controller.py", line 86, in load_mode_devices
+    await mode.load_mode_devices()
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\mode.py", line 438, in load_mode_devices
+    settings = device.validate_and_parse_config(settings, True, "mode:" + self.name)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\devices\shot.py", line 79, in validate_and_parse_config
+    config = super().validate_and_parse_config(config, is_mode_config, debug_prefix)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\device.py", line 108, in validate_and_parse_config
+    self.machine.config_validator.validate_config(
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\config_validator.py", line 164, in validate_config
+    return self._validate_config(config_spec, source, base_spec=base_spec, add_missing_keys=add_missing_keys,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\config_validator.py", line 204, in _validate_config
+    processed_config[k] = self.validate_config_item(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\config_validator.py", line 256, in validate_config_item
+    new_list.append(self.validate_item(i, validation, validation_failure_info))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\config_validator.py", line 699, in validate_item
+    return self.validator_list[validator](item, validation_failure_info=validation_failure_info, param=param)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natha\OneDrive\Bureau\MPF\mpfenv\Lib\site-packages\mpf\core\config_validator.py", line 413, in _validate_type_machine
+    raise self.validation_error(item, validation_failure_info,
+mpf.exceptions.config_file_error.ConfigFileError: Config File Error in ConfigValidator: Config validation error: Entry mode:cibles:shots:cible1:switch = "s_cible_bagarre_1" is not valid. Device "s_cible_bagarre_1" not found in "switches:" section in your config. Error Code: CFE-ConfigValidator-6 (https://missionpinball.org/latest/logs)
+2026-05-18 16:57:53,683 : INFO : root : MPF run loop ended.
