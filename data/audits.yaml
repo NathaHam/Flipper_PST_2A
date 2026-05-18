@@ -1,27 +1,29 @@
 events:
-  game_ended: 133
-  game_started: 405
+  game_ended: 134
+  game_started: 411
 missing_switches:
-  s_heal_fight: 10
-  s_left_button: 11
-  s_left_inlane: 76
-  s_left_jet: 63
-  s_left_slingshot: 74
-  s_right_inlane: 76
-  s_right_jet: 9
-  s_right_slingshot: 19
-  s_shooter_lane: 3
-  s_start_button: 11
-  s_through_ball_1: 185
-  s_through_ball_2: 185
-  s_through_ball_3: 185
-  s_through_ball_4: 185
-  s_through_ball_5: 116
-  s_through_ball_6: 4
-  s_through_eject: 185
+  s_door_open: 4
+  s_down_service: 3
+  s_enter_service: 3
+  s_escape_service: 5
+  s_left_button: 4
+  s_left_inlane: 81
+  s_left_jet: 68
+  s_left_slingshot: 2
+  s_right_inlane: 81
+  s_right_jet: 14
+  s_shooter_lane: 8
+  s_start_button: 3
+  s_through_ball_1: 190
+  s_through_ball_2: 190
+  s_through_ball_3: 190
+  s_through_ball_4: 190
+  s_through_ball_5: 121
+  s_through_eject: 190
+  s_up_service: 3
 player:
   score:
-    average: 1705509
+    average: 1693088
     top:
     - 26019000
     - 21707000
@@ -33,41 +35,46 @@ player:
     - 10367000
     - 10169000
     - 5354000
-    total: 131
+    total: 132
 shots:
   bierre_1: 136
-  bumper_bottom: 3190
+  bumper_bottom: 3299
   bumper_left: 371
   bumper_right: 147
-  cible1: 283
-  cible_1: 204
-  heal_1: 8
+  cible1: 290
+  cible_1: 209
+  heal_1: 9
   hurryup: 60
-  hurryup_left: 1572
-  hurryup_right: 1543
+  hurryup_left: 1579
+  hurryup_right: 1546
   left_slingshot: 127
-  slingshot_left: 3511
-  slingshot_right: 2994
+  slingshot_left: 3525
+  slingshot_right: 3000
 switches:
-  s_bottom_jet: 3229
+  s_bottom_jet: 3338
   s_cible_bagarre_1: 306
-  s_cible_fight_1: 73
+  s_cible_fight_1: 80
+  s_door_open: 0
+  s_down_service: 1
+  s_enter_service: 8
+  s_escape_service: 0
   s_heal_bagarre: 130
-  s_heal_fight: 20
-  s_left_button: 2321
+  s_heal_fight: 21
+  s_left_button: 2323
   s_left_inlane: 5
   s_left_jet: 371
-  s_left_slingshot: 3672
-  s_right_button: 2215
+  s_left_slingshot: 3686
+  s_right_button: 2230
   s_right_inlane: 5
   s_right_jet: 148
-  s_right_slingshot: 3053
+  s_right_slingshot: 3059
   s_shooter_lane: 405
-  s_start_button: 419
+  s_start_button: 422
   s_through_ball_1: 400
   s_through_ball_2: 310
   s_through_ball_3: 309
   s_through_ball_4: 310
   s_through_ball_5: 313
-  s_through_ball_6: 606
+  s_through_ball_6: 614
   s_through_eject: 333
+  s_up_service: 4

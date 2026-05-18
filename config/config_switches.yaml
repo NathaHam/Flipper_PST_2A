@@ -69,3 +69,23 @@ switches:
   s_heal_fight:
     number: A1-B1-3
     tags: fight
+
+  s_enter_service:
+    number: A1-B1-4
+    tags: service_enter
+  
+  s_up_service:
+    number: A1-B1-5
+    tags: service_up
+  
+  s_down_service:
+    number: A1-B1-6
+    tags: service_down
+  
+  s_escape_service:
+    number: A1-B1-7
+    tags: service_esc
+
+  s_door_open:
+    number: A2-B0-0
+    tags: service_door_open, power_off
