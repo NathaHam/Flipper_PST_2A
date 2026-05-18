@@ -43,10 +43,10 @@ event_player:
   
   cibles_hit{current_player.tentative_attaque==1}:
     - attaque_reussie
-  
-  
+    
   heal_hit{current_player.tentative_attaque==1}:
     - soin
+    - pas_rate
   
   timer_attaque_complete{current_player.tentative_attaque==1}:
     - attaque_echouee
@@ -72,8 +72,10 @@ variable_player:
       int: 1
       action: set
   
-  soin:
+  soin{current_player.HP_joueur<5}:
     HP_joueur: 1
+  
+  pas_rate:
     nb_coups_rate:
       int : -1
       action: set

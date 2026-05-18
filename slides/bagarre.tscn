@@ -19,12 +19,24 @@ color = Color(0.8156863, 0.41568628, 0.3647059, 1)
 
 [node name="Titre" type="Label" parent="."]
 layout_mode = 0
-offset_left = 284.0
-offset_top = 416.0
-offset_right = 1668.0
-offset_bottom = 662.0
+offset_left = 8.0
+offset_top = 391.0
+offset_right = 1922.0
+offset_bottom = 637.0
 theme_override_font_sizes/font_size = 180
-text = "BASTOOOOON !"
+text = "BAGARE !"
+horizontal_alignment = 1
+
+[node name="Titre2" type="Label" parent="."]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 622.0
+offset_right = 1919.0
+offset_bottom = 734.0
+theme_override_font_sizes/font_size = 56
+text = "Touchez l'adversaire pour diminuer ses points de vie"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="enemyHP" type="Label" parent="."]
 layout_mode = 0
@@ -61,7 +73,7 @@ offset_top = 864.0
 offset_right = 911.0
 offset_bottom = 960.0
 theme_override_font_sizes/font_size = 70
-text = "missed attacks : "
+text = "missed attacks : 1"
 script = ExtResource("2_f0xvq")
 variable_name = "nb_coups_rate"
 template_string = "missed attacks : %s"
