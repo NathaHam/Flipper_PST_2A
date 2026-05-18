@@ -19,7 +19,7 @@ missing_switches:
   s_through_eject: 176
 player:
   score:
-    average: 1717417
+    average: 1705509
     top:
     - 26019000
     - 21707000
@@ -31,7 +31,7 @@ player:
     - 10367000
     - 10169000
     - 5354000
-    total: 130
+    total: 131
 shots:
   bierre_1: 136
   bumper_bottom: 3181
