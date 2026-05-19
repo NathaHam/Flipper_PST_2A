@@ -1,6 +1,13 @@
 #config_version=6
 
 player_vars:
+
+  #Utilisé pour End of Ball Bonus
+  bumpers_bonus:
+    initial_value: 0
+    value_type: int
+
+  # Utilisé pour mode Fight
   HP_ennemi:
     initial_value: 5
   

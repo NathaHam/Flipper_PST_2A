@@ -1,0 +1,171 @@
+#config_version=6
+
+#paramèters du service mode
+
+settings:
+
+  # ==================
+  # ONGLET : standard
+  # ==================
+  replay_score:
+    label: Replay Score
+    values:
+      500000: "500 000"
+      1000000: "1 000 000 (default)"
+      1500000: "1 500 000"
+      2000000: "2 000 000"
+    default: 1000000
+    key_type: int
+    sort: 10
+    settingType: standard
+
+  high_score_reset:
+    label: Reset High Scores
+    values:
+      0: "Non (default)"
+      1: "Oui"
+    default: 0
+    key_type: int
+    sort: 20
+    settingType: standard
+
+  tilt_warnings:
+    label: Avertissements Tilt
+    values:
+      1: "1"
+      2: "2"
+      3: "3 (default)"
+    default: 3
+    key_type: int
+    sort: 30
+    settingType: standard
+
+  # ==================
+  # ONGLET : game
+  # ==================
+  balls_per_game:
+    label: Billes par partie
+    values:
+      2: "2"
+      3: "3 (default)"
+      5: "5"
+    default: 3
+    key_type: int
+    sort: 10
+    settingType: game
+
+  match_feature:
+    label: Match en fin de partie
+    values:
+      0: "Désactivé"
+      1: "Activé (default)"
+    default: 1
+    key_type: int
+    sort: 20
+    settingType: game
+
+  extra_ball_score:
+    label: Score Extra Ball
+    values:
+      0: "Désactivé (default)"
+      1000000: "1 000 000"
+      2000000: "2 000 000"
+    default: 0
+    key_type: int
+    sort: 30
+    settingType: game
+
+  # ==================
+  # ONGLET : coin
+  # ==================
+  freeplay:
+    label: Free Play
+    values:
+      0: "Non (default)"
+      1: "Oui"
+    default: 0
+    key_type: int
+    sort: 10
+    settingType: coin
+
+  credits_per_coin:
+    label: Crédits par pièce
+    values:
+      1: "1 (default)"
+      2: "2"
+      3: "3"
+    default: 1
+    key_type: int
+    sort: 20
+    settingType: coin
+
+  max_credits:
+    label: Crédits maximum
+    values:
+      5: "5"
+      10: "10 (default)"
+      20: "20"
+    default: 10
+    key_type: int
+    sort: 30
+    settingType: coin
+
+  # ==================
+  # ONGLET : feature
+  # ==================
+  flipper_left_pulse:
+    label: Force Flipper Gauche
+    values:
+      15: "Faible"
+      20: "Normal (default)"
+      25: "Fort"
+      30: "Très fort"
+    default: 20
+    key_type: int
+    sort: 10
+    settingType: feature
+
+  flipper_right_pulse:
+    label: Force Flipper Droit
+    values:
+      15: "Faible"
+      20: "Normal (default)"
+      25: "Fort"
+      30: "Très fort"
+    default: 20
+    key_type: int
+    sort: 20
+    settingType: feature
+
+  slingshot_pulse:
+    label: Force Slingshots
+    values:
+      15: "Faible"
+      20: "Normal (default)"
+      25: "Fort"
+    default: 20
+    key_type: int
+    sort: 30
+    settingType: feature
+
+  bumper_pulse:
+    label: Force Bumpers
+    values:
+      15: "Faible"
+      20: "Normal (default)"
+      25: "Fort"
+    default: 20
+    key_type: int
+    sort: 40
+    settingType: feature
+
+  launch_pulse:
+    label: Force Auto-Launch
+    values:
+      15: "Faible"
+      20: "Normal (default)"
+      25: "Fort"
+    default: 20
+    key_type: int
+    sort: 50
+    settingType: feature
