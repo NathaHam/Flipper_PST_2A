@@ -21,38 +21,32 @@ shot_groups:
 
 
 timers:
-  attaque:
-    start_value: 2
+  fin:
+    start_value: 120
     end_value: 0
     direction: down
+    start_running: true
+    restart_on_complete: false
     
-    control_events:
-      - action: restart
-        event: attaque_joueur
-      
-      - action: stop
-        event: attaque_reussie
+  attaque_ennemi:
+    start_value: 10
+    end_value: 0
+    direction: down
+    start_running: true
+    restart_on_complete: true
 
-
-event_player:
-  s_left_button_active{current_player.tentative_attaque==0}:
-    - attaque_joueur
-  
-  s_right_button_active{current_player.tentative_attaque==0}:
-    - attaque_joueur
-  
-  cibles_hit{current_player.tentative_attaque==1}:
+event_player: 
+  cibles_hit:
     - attaque_reussie
     
-  heal_hit{current_player.tentative_attaque==1}:
+  heal_hit:
     - soin
-    - pas_rate
   
-  timer_attaque_complete{current_player.tentative_attaque==1}:
-    - attaque_echouee
-  
-  player_nb_coups_rate{value>=2}:
+  timer_attaque_ennemi_complete:
     - attaque_ennemi
+  
+  timer_fin_complete:
+    - defaite
     
   player_HP_ennemi{value<=0}:
     - victoire
@@ -74,11 +68,6 @@ variable_player:
   
   soin{current_player.HP_joueur<5}:
     HP_joueur: 1
-  
-  pas_rate:
-    nb_coups_rate:
-      int : -1
-      action: set
     
   attaque_reussie:
     tentative_attaque:
@@ -90,12 +79,6 @@ variable_player:
     nb_coups_rate:
       int: 0
       action: set
-  
-  attaque_echouee:
-    tentative_attaque:
-      int: 0
-      action: set
-    nb_coups_rate: 1
   
   attaque_ennemi:
     HP_joueur: -1
@@ -120,6 +103,7 @@ variable_player:
     HP_ennemi:
       int: 5
       action: set
+
 
 slide_player:
   mode_fight_started: fight

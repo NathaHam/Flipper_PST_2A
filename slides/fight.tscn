@@ -89,23 +89,3 @@ variable_name = "HP_joueur"
 min_digits = 0
 template_string = "Player HP : %s/5"
 metadata/_custom_type_script = "uid://bfvhmv2eirpua"
-
-[node name="coups ratés" type="Label" parent="."]
-layout_mode = 1
-anchors_preset = 7
-anchor_left = 0.5
-anchor_top = 1.0
-anchor_right = 0.5
-anchor_bottom = 1.0
-offset_left = -298.5
-offset_top = -121.0
-offset_right = 298.5
-offset_bottom = -25.0
-grow_horizontal = 2
-grow_vertical = 0
-theme_override_font_sizes/font_size = 70
-text = "Missed attacks : 1"
-script = ExtResource("2_f0xvq")
-variable_name = "nb_coups_rate"
-template_string = "Missed attacks : %s"
-metadata/_custom_type_script = "uid://bfvhmv2eirpua"
