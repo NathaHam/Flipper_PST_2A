@@ -89,3 +89,18 @@ variable_name = "HP_joueur"
 min_digits = 0
 template_string = "Player HP : %s/5"
 metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="MPFVariable" type="Label" parent="."]
+layout_mode = 0
+offset_left = 510.0
+offset_top = 610.0
+offset_right = 1400.0
+offset_bottom = 720.0
+theme_override_font_sizes/font_size = 80
+text = "Current score: 1,000,000"
+script = ExtResource("2_f0xvq")
+variable_name = "score"
+comma_separate = true
+min_digits = 2
+template_string = "Current score: %s"
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"

@@ -27,6 +27,12 @@ timers:
     direction: down
     start_running: true
     restart_on_complete: false
+    control_events:
+      - action: stop
+        event: stop_mode_fight
+      
+      - action: reset
+        event: stop_mode_fight
     
   attaque_ennemi:
     start_value: 10
@@ -34,6 +40,12 @@ timers:
     direction: down
     start_running: true
     restart_on_complete: true
+    control_events:
+      - action: stop
+        event: stop_mode_fight
+        
+      - action: reset
+        event: stop_mode_fight
 
 event_player: 
   cibles_hit:
@@ -41,6 +53,7 @@ event_player:
     
   heal_hit:
     - soin
+    - points_soin
   
   timer_attaque_ennemi_complete:
     - attaque_ennemi
@@ -68,12 +81,15 @@ variable_player:
   
   soin{current_player.HP_joueur<5}:
     HP_joueur: 1
-    
+  
+  points_soin:
+    score: 10000
+  
   attaque_reussie:
     tentative_attaque:
       int: 0
       action: set
-    score: 100000
+    score: 50000
       
     HP_ennemi: -1
     nb_coups_rate:
@@ -82,9 +98,9 @@ variable_player:
   
   attaque_ennemi:
     HP_joueur: -1
-    nb_coups_rate:
-      int: 0
-      action: set
+    # nb_coups_rate:
+      # int: 0
+      # action: set
   
   victoire:
     score: 5000000
