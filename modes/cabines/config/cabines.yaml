@@ -1,0 +1,29 @@
+#config_version=6
+
+mode:
+  start_events: start_mode_cabines
+  stop_events: stop_mode_cabines
+  priority: 200
+
+
+variable_player:
+  
+event_player:
+ cabine_hit: start_mode_telephone
+ 
+shots:
+  cabine1:
+    switch: s_cabine_1
+  
+  cabine2:
+    switch: s_cabine_2
+  
+  cabine3: 
+    switch: s_cabine_3
+  
+  cabine4: 
+    switch: s_cabine_4
+  
+shot_groups:
+ cabine:
+  shots: cabine1, cabine2, cabine3, cabine4

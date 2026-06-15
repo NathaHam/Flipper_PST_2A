@@ -1,0 +1,133 @@
+#config_version=6
+
+mode:
+  start_events: start_mode_telephone
+  stop_events: stop_mode_telephone
+  priority: 300
+
+shots:
+  cabine_1:
+    switch: s_cabine_1
+    enable_events: enable_shot_cabine_1
+    disable_events: disable_shot_cabine_1, start_mode_telephone, timer_decroche_complete
+    hit_events: cabine_1_hit
+
+  cabine_2:
+    switch: s_cabine_2
+    enable_events: enable_shot_cabine_2
+    disable_events: disable_shot_cabine_2, start_mode_telephone, timer_decroche_complete
+    hit_events: cabine_2_hit
+
+  cabine_3:
+    switch: s_cabine_3
+    enable_events: enable_shot_cabine_3
+    disable_events: disable_shot_cabine_3, start_mode_telephone, timer_decroche_complete
+    hit_events: cabine_3_hit
+
+  cabine_4:
+    switch: s_cabine_4
+    enable_events: enable_shot_cabine_4
+    disable_events: disable_shot_cabine_4, start_mode_telephone, timer_decroche_complete
+    hit_events: cabine_4_hit
+
+shot_groups:
+ cabines:
+  shots: cabine_1, cabine_2, cabine_3, cabine_4
+
+
+timers:
+  fin_telephone:
+    start_value: 120
+    end_value: 0
+    direction: down
+    start_running: true
+    restart_on_complete: false
+    control_events:
+      - action: stop
+        event: stop_mode_telephone
+      
+      - action: reset
+        event: stop_mode_telephone
+    
+  appel_suivant:
+    start_value: 15
+    end_value: 0
+    direction: down
+    start_running: true
+    restart_on_complete: true
+    control_events:
+      - action: stop
+        event: stop_mode_telphone
+        
+      - action: reset
+        event: stop_mode_telephone
+  
+  decroche:
+    start_value: 5
+    end_value: 0
+    direction: down
+    start_running: false
+    restart_on_complete: false
+    control_events:
+      - action: restart
+        event: restart_timer_decroche
+      - action: stop
+        event: stop_mode_telephone
+        
+      - action: reset
+        event: stop_mode_telephone
+
+random_event_player:
+  timer_appel_suivant_complete:
+    events:
+      - appel_cabine_1
+      - appel_cabine_2
+      - appel_cabine_3
+      - appel_cabine_4
+ 
+event_player:
+  appel_cabine_1:
+    - enable_shot_cabine_1
+    - disable_shot_cabine_2
+    - disable_shot_cabine_3
+    - disable_shot_cabine_4
+    - restart_timer_decroche
+
+  appel_cabine_2:
+    - disable_shot_cabine_1
+    - enable_shot_cabine_2
+    - disable_shot_cabine_3
+    - disable_shot_cabine_4
+    - restart_timer_decroche
+
+  appel_cabine_3:
+    - disable_shot_cabine_1
+    - disable_shot_cabine_2
+    - enable_shot_cabine_3
+    - disable_shot_cabine_4
+    - restart_timer_decroche
+
+  appel_cabine_4:
+    - disable_shot_cabine_1
+    - disable_shot_cabine_2
+    - disable_shot_cabine_3
+    - enable_shot_cabine_4
+    - restart_timer_decroche
+
+slide_player:
+  mode_telephone_started: telephone
+
+sound_player:
+  mode_telephone_started:
+    action:
+      bus: music
+      action: play
+      
+show_player:
+  appel_cabine_1: cabine_1
+  
+  appel_cabine_2: cabine_2
+  
+  appel_cabine_3: cabine_3
+   
+  appel_cabine_4: cabine_4

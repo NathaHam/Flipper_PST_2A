@@ -89,5 +89,18 @@ switches:
   s_door_open:
     number: A2-B0-0
     tags: service_door_open, power_off
+  
   s_jukebox:
     number: A2-B0-1
+  
+  s_cabine_1:
+    number: A2-B0-2
+  
+  s_cabine_2:
+    number: A2-B0-3
+  
+  s_cabine_3:
+    number: A2-B0-4
+    
+  s_cabine_4:
+    number: A2-B0-5

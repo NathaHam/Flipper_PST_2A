@@ -25,6 +25,8 @@ modes:
   - high_score
   - fight
   - cibles
+  - cabines
+  - telephone
   - bonus
 
 
