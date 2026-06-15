@@ -6,15 +6,15 @@ mode:
   priority: 300
 
 shots:
-  cible_1:
-    switch: s_cible_fight_1
+  ennemi:
+    switch: s_ennemi_fight
   
   heal_1:
     switch: s_heal_fight
 
 shot_groups:
-  cibles:
-    shots: cible_1
+  frappe:
+    shots: ennemi
   
   heal:
     shots: heal_1
@@ -48,7 +48,7 @@ timers:
         event: stop_mode_fight
 
 event_player: 
-  cibles_hit:
+  ennemi_hit:
     - attaque_reussie
     
   heal_hit:
@@ -74,11 +74,6 @@ event_player:
     - stop_mode_fight
   
 variable_player:
-  attaque_joueur:
-    tentative_attaque:
-      int: 1
-      action: set
-  
   soin{current_player.HP_joueur<5}:
     HP_joueur: 1
   
@@ -86,21 +81,12 @@ variable_player:
     score: 10000
   
   attaque_reussie:
-    tentative_attaque:
-      int: 0
-      action: set
     score: 50000
       
     HP_ennemi: -1
-    nb_coups_rate:
-      int: 0
-      action: set
   
   attaque_ennemi:
     HP_joueur: -1
-    # nb_coups_rate:
-      # int: 0
-      # action: set
   
   victoire:
     score: 5000000

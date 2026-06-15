@@ -8,8 +8,17 @@ player_vars:
     value_type: int
 
   # Utilisé pour mode Fight
+  nb_hits_heal:
+    initial_value: 0
+  
+  nb_hits_ennemi:
+    initial_value: 0
+    
   HP_ennemi:
     initial_value: 5
   
   HP_joueur:
     initial_value: 5
+  
+  Fight_on:
+    initial_value: 0

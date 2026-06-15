@@ -1,0 +1,1109 @@
+2026-06-15 10:07:01,337 : INFO : root : Loading config.
+2026-06-15 10:07:01,345 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2026-06-15 10:07:01,346 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\4f7338bc30cf2c233e3c9dded9ab9dcb.mpf_cache
+2026-06-15 10:07:01,541 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\24a639a11fa09fd97da7811b4dba77a8.mpf_cache
+2026-06-15 10:07:01,543 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\724b0e9d68b249d904bd47c677fcbcf2.mpf_cache
+2026-06-15 10:07:01,545 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\24a639a11fa09fd97da7811b4dba77a8.mpf_cache
+2026-06-15 10:07:01,547 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\83a83f87c71f8f0155be3e4274995f15.mpf_cache
+2026-06-15 10:07:01,548 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\00336ec2ce2397886fe2393b38d853cd.mpf_cache
+2026-06-15 10:07:01,550 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\d1be3bc0e5f935a433168553505f897b.mpf_cache
+2026-06-15 10:07:01,552 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\2bff24bc69d4721354f261b3dd379a8f.mpf_cache
+2026-06-15 10:07:01,554 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\6789ed3ce046b70c98ca4a9905417eff.mpf_cache
+2026-06-15 10:07:01,557 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\1d0ffec8a3d7df85940cea1013129cde.mpf_cache
+2026-06-15 10:07:01,559 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\e0e3ff7de4af6f93c4e0f8a3fdc7c57f.mpf_cache
+2026-06-15 10:07:01,561 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\afb51d8953a6345b622eabc137920242.mpf_cache
+2026-06-15 10:07:01,617 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\5c2329b286dd9d85be55ea6086e9ff7f.mpf_cache
+2026-06-15 10:07:01,622 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\08dded849c06c97dea46a0a9fd62657d.mpf_cache
+2026-06-15 10:07:01,625 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\125ff1c697075a881e1d2907d25088ef.mpf_cache
+2026-06-15 10:07:01,626 : INFO : Machine : Mission Pinball Framework Core Engine v0.80.0.dev13
+2026-06-15 10:07:01,626 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': True, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2026-06-15-10-07-01-mpf-Secours.log', 'pause': False, 'production': False, 'text_ui': True, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': 'virtual', 'syslog_address': None, 'full_logfile_path': 'C:\\Users\\Julie\\OneDrive\\Documents\\ESIEA\\2A_2025_2026\\PST\\machine\\Flipper_PST_2A\\logs\\2026-06-15-10-07-01-mpf-Secours.log'}
+2026-06-15 10:07:01,626 : INFO : Machine : MPF path: C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf
+2026-06-15 10:07:01,626 : INFO : Machine : Machine path: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A
+2026-06-15 10:07:01,626 : INFO : Machine : Platform: win32
+2026-06-15 10:07:01,626 : INFO : Machine : Python executable location: C:\Users\Julie\Desktop\mpf080_env\Scripts\python.exe
+2026-06-15 10:07:01,626 : INFO : Machine : Python version: 3.12.3 (64-bit)
+2026-06-15 10:07:01,629 : INFO : Machine : Initializing MPF...
+2026-06-15 10:07:02,214 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2026-06-15 10:07:02,265 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.2, 'prev_value': None, 'change': True}
+2026-06-15 10:07:02,265 : INFO : EventManager : Event: ======'machine_var_music_volume'====== Args={'value': 1.0, 'prev_value': None, 'change': True}
+2026-06-15 10:07:02,265 : INFO : EventManager : Event: ======'machine_var_player1_score'====== Args={'value': 1740000, 'prev_value': None, 'change': True}
+2026-06-15 10:07:02,265 : INFO : EventManager : Event: ======'machine_var_voice_volume'====== Args={'value': 1.0, 'prev_value': None, 'change': True}
+2026-06-15 10:07:02,265 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.80.0.dev13', 'prev_value': None, 'change': True}
+2026-06-15 10:07:02,265 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.80.0.dev13, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2026-06-15 10:07:02,265 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.12.3', 'prev_value': None, 'change': True}
+2026-06-15 10:07:02,341 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-11-10.0.26200-SP0', 'prev_value': None, 'change': True}
+2026-06-15 10:07:02,341 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2026-06-15 10:07:02,341 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '11', 'prev_value': None, 'change': True}
+2026-06-15 10:07:02,341 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26200', 'prev_value': None, 'change': True}
+2026-06-15 10:07:02,341 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2026-06-15 10:07:02,341 : INFO : EventManager : Event: ======'machine_var_log_file_path'====== Args={'value': 'C:\\Users\\Julie\\OneDrive\\Documents\\ESIEA\\2A_2025_2026\\PST\\machine\\Flipper_PST_2A\\logs\\2026-06-15-10-07-01-mpf-Secours.log', 'prev_value': None, 'change': True}
+2026-06-15 10:07:02,341 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2026-06-15 10:07:02,405 : INFO : EventManager : Event: ======'init_phase_2'====== Args={}
+2026-06-15 10:07:02,405 : INFO : SwitchController : Found active switch: ('A0-B0-0', <Platform.Virtual>) <switch.s_through_ball_1>
+2026-06-15 10:07:02,405 : INFO : SwitchController : Found active switch: ('A0-B0-1', <Platform.Virtual>) <switch.s_through_ball_2>
+2026-06-15 10:07:02,405 : INFO : SwitchController : Found active switch: ('A0-B0-2', <Platform.Virtual>) <switch.s_through_ball_3>
+2026-06-15 10:07:02,405 : INFO : SwitchController : Found active switch: ('A0-B0-3', <Platform.Virtual>) <switch.s_through_ball_4>
+2026-06-15 10:07:02,406 : INFO : SwitchController : Found active switch: ('A0-B0-4', <Platform.Virtual>) <switch.s_through_ball_5>
+2026-06-15 10:07:02,406 : INFO : SwitchController : Found active switch: ('A0-B0-5', <Platform.Virtual>) <switch.s_through_ball_6>
+2026-06-15 10:07:02,416 : INFO : EventManager : Event: ======'machine_var_score1_label'====== Args={'value': 'GRAND CHAMPION', 'prev_value': None, 'change': True}
+2026-06-15 10:07:02,417 : INFO : EventManager : Event: ======'machine_var_score1_name'====== Args={'value': 'TST', 'prev_value': None, 'change': True}
+2026-06-15 10:07:02,417 : INFO : EventManager : Event: ======'machine_var_score1_value'====== Args={'value': 2998000, 'prev_value': None, 'change': True}
+2026-06-15 10:07:02,417 : INFO : EventManager : Event: ======'machine_var_score2_label'====== Args={'value': 'HIGH SCORE 1', 'prev_value': None, 'change': True}
+2026-06-15 10:07:02,417 : INFO : EventManager : Event: ======'machine_var_score2_name'====== Args={'value': 'TST', 'prev_value': None, 'change': True}
+2026-06-15 10:07:02,417 : INFO : EventManager : Event: ======'machine_var_score2_value'====== Args={'value': 2087000, 'prev_value': None, 'change': True}
+2026-06-15 10:07:02,417 : INFO : EventManager : Event: ======'machine_var_score3_label'====== Args={'value': 'HIGH SCORE 2', 'prev_value': None, 'change': True}
+2026-06-15 10:07:02,417 : INFO : EventManager : Event: ======'machine_var_score3_name'====== Args={'value': 'KEAJO', 'prev_value': None, 'change': True}
+2026-06-15 10:07:02,417 : INFO : EventManager : Event: ======'machine_var_score3_value'====== Args={'value': 1740000, 'prev_value': None, 'change': True}
+2026-06-15 10:07:02,418 : INFO : EventManager : Event: ======'machine_var_score4_label'====== Args={'value': 'HIGH SCORE 3', 'prev_value': None, 'change': True}
+2026-06-15 10:07:02,418 : INFO : EventManager : Event: ======'machine_var_score4_name'====== Args={'value': 'TST', 'prev_value': None, 'change': True}
+2026-06-15 10:07:02,418 : INFO : EventManager : Event: ======'machine_var_score4_value'====== Args={'value': 1435000, 'prev_value': None, 'change': True}
+2026-06-15 10:07:02,418 : INFO : EventManager : Event: ======'machine_var_score5_label'====== Args={'value': 'HIGH SCORE 4', 'prev_value': None, 'change': True}
+2026-06-15 10:07:02,419 : INFO : EventManager : Event: ======'machine_var_score5_name'====== Args={'value': 'JULIEN', 'prev_value': None, 'change': True}
+2026-06-15 10:07:02,419 : INFO : EventManager : Event: ======'machine_var_score5_value'====== Args={'value': 1414000, 'prev_value': None, 'change': True}
+2026-06-15 10:07:02,420 : INFO : EventManager : Event: ======'bcp_connection_attempt'====== Args={'name': 'local_display', 'host': 'localhost', 'port': 5050}
+2026-06-15 10:07:02,423 : INFO : BCPClientSocket : Connecting BCP to 'local_display' at localhost:5050...
+2026-06-15 10:07:04,116 : INFO : BCPClientSocket : Connected BCP to 'local_display' localhost:5050
+2026-06-15 10:07:04,117 : INFO : EventManager : Event: ======'bcp_clients_connected'====== Args={}
+2026-06-15 10:07:04,578 : INFO : ball_device.bd_through : BCH: Initial count: 6
+2026-06-15 10:07:04,578 : INFO : ball_device.bd_through : State: idle
+2026-06-15 10:07:04,580 : INFO : ball_device.bd_plunger : BCH: Initial count: 0
+2026-06-15 10:07:04,581 : INFO : ball_device.bd_plunger : State: idle
+2026-06-15 10:07:04,636 : INFO : EventManager : Event: ======'init_phase_3'====== Args={}
+2026-06-15 10:07:04,639 : INFO : EventManager : Event: ======'init_phase_4'====== Args={}
+2026-06-15 10:07:04,640 : INFO : BallController : Initial balls found: 6
+2026-06-15 10:07:04,642 : INFO : EventManager : Event: ======'machine_var_audits_events_game_ended'====== Args={'value': 135, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,643 : INFO : EventManager : Event: ======'machine_var_audits_events_game_started'====== Args={'value': 461, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,643 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_bottom_jet'====== Args={'value': 17, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,644 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_door_open'====== Args={'value': 42, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,644 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_down_service'====== Args={'value': 29, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,644 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_enter_service'====== Args={'value': 29, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,644 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_escape_service'====== Args={'value': 29, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,645 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_heal_fight'====== Args={'value': 5, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,645 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_button'====== Args={'value': 25, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,645 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_inlane'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,645 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_jet'====== Args={'value': 17, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,645 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_slingshot'====== Args={'value': 26, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,645 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_button'====== Args={'value': 26, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,646 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_inlane'====== Args={'value': 119, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,646 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_jet'====== Args={'value': 17, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,646 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_slingshot'====== Args={'value': 26, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,646 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_shooter_lane'====== Args={'value': 26, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,646 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_1'====== Args={'value': 26, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,646 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_2'====== Args={'value': 26, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,646 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_3'====== Args={'value': 26, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,647 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_4'====== Args={'value': 26, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,647 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_5'====== Args={'value': 26, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,647 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_6'====== Args={'value': 11, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,647 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_eject'====== Args={'value': 26, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,647 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_up_service'====== Args={'value': 29, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,648 : INFO : EventManager : Event: ======'machine_var_audits_player_score'====== Args={'value': {'average': 1693440, 'top': [26019000, 21707000, 16620000, 16601500, 16405000, 14272000, 11159500, 10367000, 10169000, 5354000], 'total': 133}, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,648 : INFO : EventManager : Event: ======'machine_var_audits_shots_bierre_1'====== Args={'value': 136, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,648 : INFO : EventManager : Event: ======'machine_var_audits_shots_bumper_bottom'====== Args={'value': 3375, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,649 : INFO : EventManager : Event: ======'machine_var_audits_shots_bumper_left'====== Args={'value': 398, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,650 : INFO : EventManager : Event: ======'machine_var_audits_shots_bumper_right'====== Args={'value': 156, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,650 : INFO : EventManager : Event: ======'machine_var_audits_shots_cible1'====== Args={'value': 384, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,650 : INFO : EventManager : Event: ======'machine_var_audits_shots_cible_1'====== Args={'value': 249, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,651 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 22, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,651 : INFO : EventManager : Event: ======'machine_var_audits_shots_ennemi'====== Args={'value': 24, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,651 : INFO : EventManager : Event: ======'machine_var_audits_shots_heal_1'====== Args={'value': 79, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,652 : INFO : EventManager : Event: ======'machine_var_audits_shots_hurryup'====== Args={'value': 60, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,652 : INFO : EventManager : Event: ======'machine_var_audits_shots_hurryup_left'====== Args={'value': 1605, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,652 : INFO : EventManager : Event: ======'machine_var_audits_shots_hurryup_right'====== Args={'value': 1558, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,653 : INFO : EventManager : Event: ======'machine_var_audits_shots_left_slingshot'====== Args={'value': 127, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,653 : INFO : EventManager : Event: ======'machine_var_audits_shots_slingshot_left'====== Args={'value': 3576, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,653 : INFO : EventManager : Event: ======'machine_var_audits_shots_slingshot_right'====== Args={'value': 3030, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,654 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 3414, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,654 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cible_bagarre_1'====== Args={'value': 306, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,654 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cible_fight_1'====== Args={'value': 128, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,654 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_door_open'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,655 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_down_service'====== Args={'value': 20, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,655 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 68, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,655 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_enter_service'====== Args={'value': 155, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,656 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_escape_service'====== Args={'value': 27, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,656 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_heal_bagarre'====== Args={'value': 130, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,657 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_heal_fight'====== Args={'value': 91, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,657 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_button'====== Args={'value': 2402, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,658 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_inlane'====== Args={'value': 5, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,658 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 398, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,658 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_slingshot'====== Args={'value': 3737, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,658 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_button'====== Args={'value': 2358, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,660 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_inlane'====== Args={'value': 5, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,661 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 157, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,661 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_slingshot'====== Args={'value': 3089, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,662 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_shooter_lane'====== Args={'value': 411, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,662 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_start_button'====== Args={'value': 514, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,662 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_1'====== Args={'value': 406, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,663 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_2'====== Args={'value': 316, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,663 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_3'====== Args={'value': 315, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,663 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_4'====== Args={'value': 316, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,664 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_5'====== Args={'value': 319, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,664 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_6'====== Args={'value': 640, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,664 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_eject'====== Args={'value': 339, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,664 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_up_service'====== Args={'value': 48, 'prev_value': None, 'change': True}
+2026-06-15 10:07:04,665 : INFO : EventManager : Event: ======'init_phase_5'====== Args={}
+2026-06-15 10:07:04,808 : INFO : EventManager : Event: ======'init_done'====== Args={}
+2026-06-15 10:07:04,836 : INFO : EventManager : Event: ======'machine_reset_phase_1'====== Args={}
+2026-06-15 10:07:04,837 : INFO : BcpServer : New client connected.
+2026-06-15 10:07:04,865 : INFO : EventManager : Event: ======'machine_reset_phase_2'====== Args={}
+2026-06-15 10:07:04,867 : INFO : EventManager : Event: ======'machine_reset_phase_3'====== Args={}
+2026-06-15 10:07:04,868 : INFO : EventManager : Event: ======'reset_complete'====== Args={}
+2026-06-15 10:07:04,869 : INFO : EventManager : Event: ======'mode_service_will_start'====== Args={}
+2026-06-15 10:07:04,874 : INFO : EventManager : Event: ======'mode_service_starting'====== Args={}
+2026-06-15 10:07:04,874 : INFO : EventManager : Event: ======'mode_attract_will_start'====== Args={}
+2026-06-15 10:07:04,876 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-15 10:07:04,876 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-15 10:07:04,877 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-15 10:07:04,879 : INFO : EventManager : Event: ======'mode_attract_starting'====== Args={}
+2026-06-15 10:07:04,880 : INFO : Mode.attract : Started. Priority: 10
+2026-06-15 10:07:04,880 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-15 10:07:04,880 : INFO : EventManager : Event: ======'mode_attract_started'====== Args={}
+2026-06-15 10:07:04,883 : INFO : EventManager : Event: ======'collecting_balls_complete'====== Args={}
+2026-06-15 10:07:04,884 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': None, 'item': 'title'}
+2026-06-15 10:07:04,886 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-15 10:07:04,886 : INFO : Mode.service : Started. Priority: 100000
+2026-06-15 10:07:04,887 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-15 10:07:04,887 : INFO : EventManager : Event: ======'mode_service_started'====== Args={}
+2026-06-15 10:07:04,976 : INFO : Machine : Starting the main run loop with active modes: [<Mode.service>, <Mode.attract>]
+2026-06-15 10:07:04,980 : INFO : EventManager : Event: ======'slide_attract_created'====== Args={'_from_bcp': True}
+2026-06-15 10:07:04,981 : INFO : EventManager : Event: ======'slide__removed'====== Args={'_from_bcp': True}
+2026-06-15 10:07:04,983 : INFO : EventManager : Event: ======'slide_attract_active'====== Args={'original_context': 'attract', 'original_calling_context': 'mode_attract_started', 'priority': 10.0, 'cmd': 'slides_play', '_from_bcp': True}
+2026-06-15 10:07:09,309 : INFO : SwitchController : <<<<<<< 's_start_button' active >>>>>>>
+2026-06-15 10:07:09,384 : INFO : SwitchController : <<<<<<< 's_start_button' inactive >>>>>>>
+2026-06-15 10:07:09,384 : INFO : EventManager : Event: ======'sw_start_inactive'====== Args={}
+2026-06-15 10:07:09,384 : INFO : EventManager : Event: ======'request_to_start_game'====== Args={}
+2026-06-15 10:07:09,386 : INFO : EventManager : Event: ======'game_start'====== Args={'buttons': [], 'hold_time': 0.062000000005355105}
+2026-06-15 10:07:09,386 : INFO : EventManager : Event: ======'mode_game_will_start'====== Args={'buttons': [], 'hold_time': 0.062000000005355105}
+2026-06-15 10:07:09,388 : INFO : EventManager : Event: ======'mode_game_starting'====== Args={'buttons': [], 'hold_time': 0.062000000005355105}
+2026-06-15 10:07:09,390 : INFO : EventManager : Event: ======'mode_attract_will_stop'====== Args={}
+2026-06-15 10:07:09,390 : INFO : EventManager : Event: ======'mode_attract_stopping'====== Args={}
+2026-06-15 10:07:09,391 : INFO : Mode.attract : Stopped.
+2026-06-15 10:07:09,391 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-15 10:07:09,392 : INFO : EventManager : Event: ======'mode_attract_stopped'====== Args={}
+2026-06-15 10:07:09,392 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'attract'}
+2026-06-15 10:07:09,392 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-15 10:07:09,393 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-15 10:07:09,393 : INFO : Mode.game : Started. Priority: 20
+2026-06-15 10:07:09,393 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-15 10:07:09,394 : INFO : EventManager : Event: ======'mode_game_started'====== Args={'buttons': [], 'hold_time': 0.062000000005355105}
+2026-06-15 10:07:09,405 : INFO : EventManager : Event: ======'game_will_start'====== Args={}
+2026-06-15 10:07:09,409 : INFO : EventManager : Event: ======'game_starting'====== Args={'game': <Mode.game>}
+2026-06-15 10:07:09,412 : INFO : EventManager : Unordered handler for class <Auditor> on event game_ended with priority 1. Handlers: [RegisteredHandler(callback=<bound method Auditor.disable of <Auditor>>, priority=1, kwargs={}, key=UUID('a56b1f9f-3ce2-4ecd-a343-af3a36e5b4db'), condition=None, blocking_facility=None), RegisteredHandler(callback=<bound method Auditor._save_audits of <Auditor>>, priority=1, kwargs={}, key=UUID('544a5b7c-74b1-4812-9a97-889fd5fb4f63'), condition=None, blocking_facility=None)]. The order of those handlers is not defined and they will be executed in random order. This might lead to race conditions and potential bugs.
+2026-06-15 10:07:09,412 : INFO : EventManager : Event: ======'player_add_request'====== Args={}
+2026-06-15 10:07:09,413 : INFO : EventManager : Event: ======'player_will_add'====== Args={'number': 1}
+2026-06-15 10:07:09,414 : INFO : EventManager : Event: ======'player_adding'====== Args={'player': <Player 1>, 'number': 1}
+2026-06-15 10:07:09,415 : INFO : EventManager : Event: ======'player_added'====== Args={'player': <Player 1>, 'num': 1}
+2026-06-15 10:07:09,415 : INFO : Mode.game : Player added successfully. Total players: 1
+2026-06-15 10:07:09,416 : INFO : EventManager : Event: ======'player_index'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-06-15 10:07:09,416 : INFO : EventManager : Event: ======'player_number'====== Args={'value': 1, 'prev_value': 1, 'change': 0, 'player_num': 1}
+2026-06-15 10:07:09,417 : INFO : EventManager : Event: ======'player_bumpers_bonus'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-06-15 10:07:09,418 : INFO : EventManager : Event: ======'player_nb_hits_heal'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-06-15 10:07:09,418 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-06-15 10:07:09,419 : INFO : EventManager : Event: ======'player_HP_ennemi'====== Args={'value': 5, 'prev_value': 5, 'change': 0, 'player_num': 1}
+2026-06-15 10:07:09,419 : INFO : EventManager : Event: ======'player_HP_joueur'====== Args={'value': 5, 'prev_value': 5, 'change': 0, 'player_num': 1}
+2026-06-15 10:07:09,420 : INFO : EventManager : Event: ======'player_score'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-06-15 10:07:09,427 : INFO : EventManager : Event: ======'game_started'====== Args={}
+2026-06-15 10:07:09,450 : INFO : EventManager : Event: ======'player_turn_will_start'====== Args={'player': <Player 1>, 'number': 1}
+2026-06-15 10:07:09,456 : INFO : EventManager : Event: ======'player_turn_starting'====== Args={'player': <Player 1>, 'number': 1}
+2026-06-15 10:07:09,457 : INFO : EventManager : Event: ======'player_ball'====== Args={'value': 1, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-15 10:07:09,458 : INFO : EventManager : Event: ======'player_turn_started'====== Args={'player': <Player 1>, 'number': 1}
+2026-06-15 10:07:09,460 : INFO : EventManager : Event: ======'ball_will_start'====== Args={'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-06-15 10:07:09,464 : INFO : EventManager : Event: ======'ball_starting'====== Args={'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-06-15 10:07:09,465 : INFO : EventManager : Event: ======'mode_base_will_start'====== Args={'queue': <QueuedEvent>, 'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-06-15 10:07:09,470 : INFO : EventManager : Event: ======'mode_base_starting'====== Args={'queue': <QueuedEvent>, 'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-06-15 10:07:09,470 : INFO : Mode.base : Started. Priority: 100
+2026-06-15 10:07:09,470 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-15 10:07:09,471 : INFO : EventManager : Event: ======'mode_base_started'====== Args={'queue': <QueuedEvent>, 'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-06-15 10:07:09,471 : INFO : EventManager : Event: ======'start_mode_bumpers'====== Args={'priority': 0}
+2026-06-15 10:07:09,472 : INFO : EventManager : Event: ======'start_mode_slingshots'====== Args={'priority': 0}
+2026-06-15 10:07:09,472 : INFO : EventManager : Event: ======'start_mode_cibles'====== Args={'priority': 0}
+2026-06-15 10:07:09,472 : INFO : EventManager : Event: ======'mode_bumpers_will_start'====== Args={'priority': 0}
+2026-06-15 10:07:09,473 : INFO : EventManager : Event: ======'player_shot_bumper_left_enabled'====== Args={'value': True, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-15 10:07:09,473 : INFO : EventManager : Event: ======'player_shot_bumper_right_enabled'====== Args={'value': True, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-15 10:07:09,474 : INFO : EventManager : Event: ======'player_shot_bumper_bottom_enabled'====== Args={'value': True, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-15 10:07:09,474 : INFO : EventManager : Event: ======'bumpers_complete'====== Args={'state': 'unlit'}
+2026-06-15 10:07:09,475 : INFO : EventManager : Event: ======'bumpers_unlit_complete'====== Args={}
+2026-06-15 10:07:09,476 : INFO : EventManager : Event: ======'mode_bumpers_starting'====== Args={'priority': 0}
+2026-06-15 10:07:09,477 : INFO : EventManager : Event: ======'mode_slingshots_will_start'====== Args={'priority': 0}
+2026-06-15 10:07:09,477 : INFO : EventManager : Event: ======'player_shot_slingshot_left_enabled'====== Args={'value': True, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-15 10:07:09,477 : INFO : EventManager : Event: ======'player_shot_slingshot_right_enabled'====== Args={'value': True, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-15 10:07:09,478 : INFO : EventManager : Event: ======'slingshots_complete'====== Args={'state': 'unlit'}
+2026-06-15 10:07:09,478 : INFO : EventManager : Event: ======'slingshots_unlit_complete'====== Args={}
+2026-06-15 10:07:09,480 : INFO : EventManager : Event: ======'mode_slingshots_starting'====== Args={'priority': 0}
+2026-06-15 10:07:09,480 : INFO : EventManager : Event: ======'mode_cibles_will_start'====== Args={'priority': 0}
+2026-06-15 10:07:09,481 : INFO : EventManager : Event: ======'player_shot_enemi_enabled'====== Args={'value': True, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-15 10:07:09,481 : INFO : EventManager : Event: ======'player_shot_heal_enabled'====== Args={'value': True, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-15 10:07:09,482 : INFO : EventManager : Event: ======'cible_complete'====== Args={'state': 'unlit'}
+2026-06-15 10:07:09,482 : INFO : EventManager : Event: ======'cible_unlit_complete'====== Args={}
+2026-06-15 10:07:09,484 : INFO : EventManager : Event: ======'mode_cibles_starting'====== Args={'priority': 0}
+2026-06-15 10:07:09,485 : INFO : Mode.cibles : Started. Priority: 200
+2026-06-15 10:07:09,485 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-15 10:07:09,485 : INFO : EventManager : Event: ======'mode_cibles_started'====== Args={'priority': 0}
+2026-06-15 10:07:09,486 : INFO : Mode.slingshots : Started. Priority: 200
+2026-06-15 10:07:09,486 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-15 10:07:09,486 : INFO : EventManager : Event: ======'mode_slingshots_started'====== Args={'priority': 0}
+2026-06-15 10:07:09,488 : INFO : EventManager : Event: ======'balls_in_play'====== Args={'balls': 1}
+2026-06-15 10:07:09,489 : INFO : EventManager : Event: ======'ball_started'====== Args={'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-06-15 10:07:09,492 : INFO : EventManager : Event: ======'logicblock_bumpers_counter_updated'====== Args={'value': 0, 'enabled': True}
+2026-06-15 10:07:09,493 : INFO : EventManager : Event: ======'logicblock_bumpers_counter_updated'====== Args={'value': 0, 'enabled': True}
+2026-06-15 10:07:09,493 : INFO : Mode.bumpers : Started. Priority: 200
+2026-06-15 10:07:09,493 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-15 10:07:09,494 : INFO : EventManager : Event: ======'mode_bumpers_started'====== Args={'priority': 0}
+2026-06-15 10:07:09,546 : INFO : EventManager : Event: ======'single_player_ball_started'====== Args={}
+2026-06-15 10:07:09,547 : INFO : EventManager : Event: ======'ball_start_target'====== Args={'target': 'playfield'}
+2026-06-15 10:07:09,548 : INFO : ball_device.bd_plunger : Setting up player-controlled eject. Balls: 1, Target: <playfield.playfield>, player_controlled_eject_event: None
+2026-06-15 10:07:09,549 : INFO : EventManager : Event: ======'balldevice_balls_available'====== Args={}
+2026-06-15 10:07:09,551 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-06-15 10:07:09,552 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 0}
+2026-06-15 10:07:09,552 : INFO : ball_device.bd_plunger : State: waiting_for_ball
+2026-06-15 10:07:09,554 : INFO : ball_device.bd_through : State: ejecting
+2026-06-15 10:07:09,554 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-06-15 10:07:09,555 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 0}
+2026-06-15 10:07:09,556 : INFO : EventManager : Event: ======'slide_base_slide_created'====== Args={'_from_bcp': True}
+2026-06-15 10:07:09,557 : INFO : EventManager : Event: ======'slide_attract_inactive'====== Args={'is_removing': True, '_from_bcp': True}
+2026-06-15 10:07:09,557 : INFO : EventManager : Event: ======'slide_base_slide_active'====== Args={'original_context': 'base', 'original_calling_context': 'mode_base_started', 'priority': 100.0, 'queue': '<QueuedEvent>', 'player': 1.0, 'ball': 1.0, 'balls_remaining': 2.0, 'is_extra_ball': False, 'cmd': 'slides_play', '_from_bcp': True}
+2026-06-15 10:07:09,559 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-06-15 10:07:09,559 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-15 10:07:09,560 : INFO : EventManager : Event: ======'slide_attract_removed'====== Args={'_from_bcp': True}
+2026-06-15 10:07:10,058 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 1}
+2026-06-15 10:07:10,060 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-06-15 10:07:10,061 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 1}
+2026-06-15 10:07:10,062 : INFO : ball_device.bd_through : State: ejecting
+2026-06-15 10:07:10,063 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-06-15 10:07:10,063 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 1}
+2026-06-15 10:07:10,064 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-06-15 10:07:10,064 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-15 10:07:10,559 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 2}
+2026-06-15 10:07:10,561 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-06-15 10:07:10,562 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 2}
+2026-06-15 10:07:10,563 : INFO : ball_device.bd_through : State: ejecting
+2026-06-15 10:07:10,564 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-06-15 10:07:10,564 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 2}
+2026-06-15 10:07:10,566 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-06-15 10:07:10,566 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-15 10:07:11,088 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 3}
+2026-06-15 10:07:11,091 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-06-15 10:07:11,092 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 3}
+2026-06-15 10:07:11,093 : INFO : ball_device.bd_through : State: ejecting
+2026-06-15 10:07:11,094 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-06-15 10:07:11,094 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 3}
+2026-06-15 10:07:11,095 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-06-15 10:07:11,095 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-15 10:07:11,607 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 4}
+2026-06-15 10:07:11,609 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-06-15 10:07:11,609 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 4}
+2026-06-15 10:07:11,610 : INFO : ball_device.bd_through : State: ejecting
+2026-06-15 10:07:11,611 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-06-15 10:07:11,611 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 4}
+2026-06-15 10:07:11,612 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-06-15 10:07:11,613 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-15 10:07:12,106 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 5}
+2026-06-15 10:07:12,107 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-06-15 10:07:12,108 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 5}
+2026-06-15 10:07:12,110 : INFO : ball_device.bd_through : State: ejecting
+2026-06-15 10:07:12,111 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-06-15 10:07:12,111 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 5}
+2026-06-15 10:07:12,112 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-06-15 10:07:12,113 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-15 10:07:12,608 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 6}
+2026-06-15 10:07:12,610 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-06-15 10:07:12,612 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 6}
+2026-06-15 10:07:12,614 : INFO : ball_device.bd_through : State: ejecting
+2026-06-15 10:07:12,614 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-06-15 10:07:12,615 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 6}
+2026-06-15 10:07:12,616 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-06-15 10:07:12,617 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-15 10:07:13,108 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 7}
+2026-06-15 10:07:13,111 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-06-15 10:07:13,112 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 7}
+2026-06-15 10:07:13,113 : INFO : ball_device.bd_through : State: ejecting
+2026-06-15 10:07:13,114 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-06-15 10:07:13,114 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 7}
+2026-06-15 10:07:13,115 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-06-15 10:07:13,115 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-15 10:07:13,609 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 8}
+2026-06-15 10:07:13,610 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-06-15 10:07:13,611 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 8}
+2026-06-15 10:07:13,612 : INFO : ball_device.bd_through : State: ejecting
+2026-06-15 10:07:13,613 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-06-15 10:07:13,613 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 8}
+2026-06-15 10:07:13,615 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-06-15 10:07:13,615 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-15 10:07:13,843 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:13,844 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:13,845 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:13,846 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:13,847 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:13,847 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:13,847 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 69, 'prev_value': 68, 'change': 1}
+2026-06-15 10:07:13,849 : INFO : EventManager : Event: ======'player_shot_enemi'====== Args={'value': 1, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-15 10:07:13,850 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 23, 'prev_value': 22, 'change': 1}
+2026-06-15 10:07:13,851 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-15 10:07:13,851 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-15 10:07:13,851 : INFO : EventManager : Event: ======'enemi_default_unlit_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-15 10:07:13,851 : INFO : EventManager : Event: ======'enemi_unlit_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-15 10:07:13,852 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 1, 'prev_value': 0, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:13,852 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:13,852 : INFO : EventManager : Event: ======'cible_unlit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:13,960 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:14,106 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 9}
+2026-06-15 10:07:14,109 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-06-15 10:07:14,110 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 9}
+2026-06-15 10:07:14,111 : INFO : ball_device.bd_through : State: ejecting
+2026-06-15 10:07:14,112 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-06-15 10:07:14,112 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 9}
+2026-06-15 10:07:14,113 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-06-15 10:07:14,114 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-15 10:07:14,635 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 10}
+2026-06-15 10:07:14,636 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-06-15 10:07:14,637 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 10}
+2026-06-15 10:07:14,638 : INFO : ball_device.bd_through : State: ejecting
+2026-06-15 10:07:14,638 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-06-15 10:07:14,638 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 10}
+2026-06-15 10:07:14,639 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-06-15 10:07:14,641 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-15 10:07:15,024 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:15,024 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:15,025 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:15,025 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:15,025 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:15,025 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:15,025 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 70, 'prev_value': 69, 'change': 1}
+2026-06-15 10:07:15,027 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 24, 'prev_value': 23, 'change': 1}
+2026-06-15 10:07:15,029 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:15,029 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:15,030 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:15,030 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:15,031 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 2, 'prev_value': 1, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:15,031 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:15,031 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:15,163 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 11}
+2026-06-15 10:07:15,167 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:15,177 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-06-15 10:07:15,178 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 11}
+2026-06-15 10:07:15,178 : INFO : ball_device.bd_through : State: ejecting
+2026-06-15 10:07:15,180 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-06-15 10:07:15,180 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 11}
+2026-06-15 10:07:15,181 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-06-15 10:07:15,182 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-15 10:07:15,673 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 12}
+2026-06-15 10:07:15,674 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-06-15 10:07:15,674 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 12}
+2026-06-15 10:07:15,675 : INFO : ball_device.bd_through : State: ejecting
+2026-06-15 10:07:15,677 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-06-15 10:07:15,677 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 12}
+2026-06-15 10:07:15,677 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-06-15 10:07:15,678 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-15 10:07:15,737 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:15,737 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:15,737 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:15,737 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:15,737 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:15,737 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:15,737 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 71, 'prev_value': 70, 'change': 1}
+2026-06-15 10:07:15,740 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 25, 'prev_value': 24, 'change': 1}
+2026-06-15 10:07:15,741 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:15,742 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:15,742 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:15,742 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:15,743 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 3, 'prev_value': 2, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:15,743 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:15,744 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:15,826 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:15,977 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:15,977 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:15,977 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:15,977 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:15,977 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:15,977 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:15,977 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 72, 'prev_value': 71, 'change': 1}
+2026-06-15 10:07:15,980 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 26, 'prev_value': 25, 'change': 1}
+2026-06-15 10:07:15,980 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:15,981 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:15,981 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:15,981 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:15,982 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 4, 'prev_value': 3, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:15,982 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:15,982 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:16,068 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:16,126 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:16,126 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:16,127 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:16,127 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:16,127 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:16,127 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:16,127 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 73, 'prev_value': 72, 'change': 1}
+2026-06-15 10:07:16,130 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 27, 'prev_value': 26, 'change': 1}
+2026-06-15 10:07:16,130 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:16,131 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:16,131 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:16,131 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:16,131 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 5, 'prev_value': 4, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:16,132 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:16,132 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:16,170 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 13}
+2026-06-15 10:07:16,172 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-06-15 10:07:16,174 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 13}
+2026-06-15 10:07:16,175 : INFO : ball_device.bd_through : State: ejecting
+2026-06-15 10:07:16,176 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-06-15 10:07:16,176 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 13}
+2026-06-15 10:07:16,178 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-06-15 10:07:16,180 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-15 10:07:16,209 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:16,300 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:16,300 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:16,300 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:16,301 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:16,301 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:16,301 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:16,302 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 74, 'prev_value': 73, 'change': 1}
+2026-06-15 10:07:16,304 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 28, 'prev_value': 27, 'change': 1}
+2026-06-15 10:07:16,305 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:16,306 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:16,306 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:16,307 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:16,307 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 6, 'prev_value': 5, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:16,307 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:16,307 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:16,382 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:16,465 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:16,465 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:16,465 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:16,465 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:16,465 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:16,465 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:16,465 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 75, 'prev_value': 74, 'change': 1}
+2026-06-15 10:07:16,467 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 29, 'prev_value': 28, 'change': 1}
+2026-06-15 10:07:16,467 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:16,467 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:16,469 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:16,469 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:16,469 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 7, 'prev_value': 6, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:16,469 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:16,469 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:16,533 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:16,614 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:16,614 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:16,615 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:16,615 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:16,615 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:16,615 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:16,615 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 76, 'prev_value': 75, 'change': 1}
+2026-06-15 10:07:16,617 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 30, 'prev_value': 29, 'change': 1}
+2026-06-15 10:07:16,617 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:16,617 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:16,619 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:16,619 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:16,619 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 8, 'prev_value': 7, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:16,619 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:16,619 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:16,686 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 14}
+2026-06-15 10:07:16,688 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-06-15 10:07:16,689 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 14}
+2026-06-15 10:07:16,690 : INFO : ball_device.bd_through : State: ejecting
+2026-06-15 10:07:16,691 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-06-15 10:07:16,691 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 14}
+2026-06-15 10:07:16,692 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-06-15 10:07:16,692 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-15 10:07:16,696 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:16,771 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:16,771 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:16,771 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:16,772 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:16,772 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:16,772 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:16,772 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 77, 'prev_value': 76, 'change': 1}
+2026-06-15 10:07:16,775 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 31, 'prev_value': 30, 'change': 1}
+2026-06-15 10:07:16,775 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:16,776 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:16,777 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:16,777 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:16,778 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 9, 'prev_value': 8, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:16,780 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:16,780 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:16,847 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:16,930 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:16,930 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:16,931 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:16,931 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:16,931 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:16,931 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:16,932 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 78, 'prev_value': 77, 'change': 1}
+2026-06-15 10:07:16,934 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 32, 'prev_value': 31, 'change': 1}
+2026-06-15 10:07:16,935 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:16,936 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:16,936 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:16,936 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:16,937 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 10, 'prev_value': 9, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:16,937 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:16,938 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:17,011 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:17,094 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:17,094 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:17,094 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:17,095 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:17,095 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:17,096 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:17,096 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 79, 'prev_value': 78, 'change': 1}
+2026-06-15 10:07:17,098 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 33, 'prev_value': 32, 'change': 1}
+2026-06-15 10:07:17,099 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:17,100 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:17,100 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:17,100 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:17,101 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 11, 'prev_value': 10, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:17,102 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:17,102 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:17,169 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:17,198 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 15}
+2026-06-15 10:07:17,199 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-06-15 10:07:17,200 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 15}
+2026-06-15 10:07:17,201 : INFO : ball_device.bd_through : State: ejecting
+2026-06-15 10:07:17,202 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-06-15 10:07:17,202 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 15}
+2026-06-15 10:07:17,203 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-06-15 10:07:17,203 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-15 10:07:17,251 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:17,252 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:17,252 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:17,252 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:17,253 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:17,253 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:17,253 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 80, 'prev_value': 79, 'change': 1}
+2026-06-15 10:07:17,255 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 34, 'prev_value': 33, 'change': 1}
+2026-06-15 10:07:17,255 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:17,256 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:17,256 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:17,257 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:17,257 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 12, 'prev_value': 11, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:17,257 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:17,258 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:17,336 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:17,417 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:17,417 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:17,417 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:17,417 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:17,417 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:17,418 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:17,418 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 81, 'prev_value': 80, 'change': 1}
+2026-06-15 10:07:17,420 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 35, 'prev_value': 34, 'change': 1}
+2026-06-15 10:07:17,421 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:17,422 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:17,422 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:17,422 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:17,423 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 13, 'prev_value': 12, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:17,423 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:17,424 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:17,500 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:17,574 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:17,574 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:17,574 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:17,574 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:17,574 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:17,574 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:17,576 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 82, 'prev_value': 81, 'change': 1}
+2026-06-15 10:07:17,576 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 36, 'prev_value': 35, 'change': 1}
+2026-06-15 10:07:17,576 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:17,577 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:17,577 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:17,577 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:17,577 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 14, 'prev_value': 13, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:17,577 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:17,578 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:17,664 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:17,714 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 16}
+2026-06-15 10:07:17,715 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-06-15 10:07:17,716 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 16}
+2026-06-15 10:07:17,717 : INFO : ball_device.bd_through : State: ejecting
+2026-06-15 10:07:17,718 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-06-15 10:07:17,718 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 16}
+2026-06-15 10:07:17,719 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-06-15 10:07:17,720 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-15 10:07:17,757 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:17,758 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:17,759 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:17,760 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:17,760 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:17,761 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:17,761 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 83, 'prev_value': 82, 'change': 1}
+2026-06-15 10:07:17,763 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 37, 'prev_value': 36, 'change': 1}
+2026-06-15 10:07:17,763 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:17,764 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:17,764 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:17,764 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:17,764 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 15, 'prev_value': 14, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:17,765 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:17,765 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:17,829 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:17,928 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:17,928 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:17,928 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:17,928 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:17,928 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:17,928 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:17,928 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 84, 'prev_value': 83, 'change': 1}
+2026-06-15 10:07:17,931 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 38, 'prev_value': 37, 'change': 1}
+2026-06-15 10:07:17,931 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:17,931 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:17,931 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:17,931 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:17,931 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 16, 'prev_value': 15, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:17,933 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:17,933 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:18,009 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:18,100 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:18,100 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:18,100 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:18,101 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:18,101 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:18,101 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:18,102 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 85, 'prev_value': 84, 'change': 1}
+2026-06-15 10:07:18,104 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 39, 'prev_value': 38, 'change': 1}
+2026-06-15 10:07:18,105 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:18,105 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:18,105 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:18,105 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:18,106 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 17, 'prev_value': 16, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:18,106 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:18,106 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:18,198 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:18,227 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 17}
+2026-06-15 10:07:18,229 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-06-15 10:07:18,230 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 17}
+2026-06-15 10:07:18,231 : INFO : ball_device.bd_through : State: ejecting
+2026-06-15 10:07:18,232 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-06-15 10:07:18,232 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 17}
+2026-06-15 10:07:18,234 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-06-15 10:07:18,234 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-15 10:07:18,280 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:18,281 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:18,281 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:18,282 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:18,282 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:18,282 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:18,283 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 86, 'prev_value': 85, 'change': 1}
+2026-06-15 10:07:18,285 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 40, 'prev_value': 39, 'change': 1}
+2026-06-15 10:07:18,286 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:18,286 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:18,287 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:18,287 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:18,287 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 18, 'prev_value': 17, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:18,288 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:18,288 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:18,343 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:18,437 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:18,437 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:18,437 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:18,437 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:18,437 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:18,437 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:18,437 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 87, 'prev_value': 86, 'change': 1}
+2026-06-15 10:07:18,439 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 41, 'prev_value': 40, 'change': 1}
+2026-06-15 10:07:18,440 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:18,440 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:18,440 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:18,441 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:18,441 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 19, 'prev_value': 18, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:18,441 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:18,441 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:18,515 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:18,610 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:18,610 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:18,611 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:18,611 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:18,611 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:18,612 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:18,612 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 88, 'prev_value': 87, 'change': 1}
+2026-06-15 10:07:18,614 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 42, 'prev_value': 41, 'change': 1}
+2026-06-15 10:07:18,615 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:18,615 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:18,616 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:18,616 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:18,616 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 20, 'prev_value': 19, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:18,617 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:18,617 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:18,696 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:18,755 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 18}
+2026-06-15 10:07:18,757 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-06-15 10:07:18,757 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 18}
+2026-06-15 10:07:18,760 : INFO : ball_device.bd_through : State: ejecting
+2026-06-15 10:07:18,761 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-06-15 10:07:18,761 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 18}
+2026-06-15 10:07:18,763 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-06-15 10:07:18,764 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-15 10:07:18,804 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:18,805 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:18,805 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:18,806 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:18,807 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:18,807 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:18,807 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 89, 'prev_value': 88, 'change': 1}
+2026-06-15 10:07:18,809 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 43, 'prev_value': 42, 'change': 1}
+2026-06-15 10:07:18,810 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:18,811 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:18,812 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:18,812 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:18,813 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 21, 'prev_value': 20, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:18,814 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:18,814 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:18,901 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:18,961 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:18,962 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:18,962 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:18,962 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:18,963 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:18,963 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:18,964 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 90, 'prev_value': 89, 'change': 1}
+2026-06-15 10:07:18,965 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 44, 'prev_value': 43, 'change': 1}
+2026-06-15 10:07:18,966 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:18,967 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:18,967 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:18,967 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:18,968 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 22, 'prev_value': 21, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:18,968 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:18,969 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:19,039 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:19,126 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:19,126 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:19,126 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:19,126 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:19,126 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:19,127 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:19,127 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 91, 'prev_value': 90, 'change': 1}
+2026-06-15 10:07:19,128 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 45, 'prev_value': 44, 'change': 1}
+2026-06-15 10:07:19,129 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:19,129 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:19,129 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:19,129 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:19,130 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 23, 'prev_value': 22, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:19,130 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:19,130 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:19,211 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:19,289 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 19}
+2026-06-15 10:07:19,292 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-06-15 10:07:19,293 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 19}
+2026-06-15 10:07:19,294 : INFO : ball_device.bd_through : State: ejecting
+2026-06-15 10:07:19,296 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-06-15 10:07:19,296 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 19}
+2026-06-15 10:07:19,298 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-06-15 10:07:19,299 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-15 10:07:19,301 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:19,301 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:19,301 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:19,302 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:19,302 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:19,303 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:19,304 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 92, 'prev_value': 91, 'change': 1}
+2026-06-15 10:07:19,307 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 46, 'prev_value': 45, 'change': 1}
+2026-06-15 10:07:19,307 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:19,308 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:19,308 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:19,308 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:19,309 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 24, 'prev_value': 23, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:19,310 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:19,310 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:19,386 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:19,467 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:19,467 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:19,468 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:19,468 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:19,469 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:19,469 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:19,469 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 93, 'prev_value': 92, 'change': 1}
+2026-06-15 10:07:19,471 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 47, 'prev_value': 46, 'change': 1}
+2026-06-15 10:07:19,472 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:19,473 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:19,473 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:19,473 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:19,474 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 25, 'prev_value': 24, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:19,474 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:19,475 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:19,566 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:19,630 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:19,630 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:19,631 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:19,631 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:19,631 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:19,632 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:19,632 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 94, 'prev_value': 93, 'change': 1}
+2026-06-15 10:07:19,635 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 48, 'prev_value': 47, 'change': 1}
+2026-06-15 10:07:19,636 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:19,636 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:19,637 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:19,637 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:19,638 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 26, 'prev_value': 25, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:19,639 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:19,639 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:19,726 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:19,808 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 20}
+2026-06-15 10:07:19,824 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:19,824 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:19,825 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:19,825 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:19,825 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:19,826 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:19,826 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 95, 'prev_value': 94, 'change': 1}
+2026-06-15 10:07:19,830 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 49, 'prev_value': 48, 'change': 1}
+2026-06-15 10:07:19,830 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:19,830 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:19,831 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:19,831 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:19,831 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 27, 'prev_value': 26, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:19,832 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:19,832 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:19,843 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-06-15 10:07:19,844 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 20}
+2026-06-15 10:07:19,845 : INFO : ball_device.bd_through : State: ejecting
+2026-06-15 10:07:19,846 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-06-15 10:07:19,846 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 20}
+2026-06-15 10:07:19,848 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-06-15 10:07:19,849 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-15 10:07:19,911 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:19,968 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:19,969 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:19,969 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:19,969 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:19,969 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:19,969 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:19,970 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 96, 'prev_value': 95, 'change': 1}
+2026-06-15 10:07:19,972 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 50, 'prev_value': 49, 'change': 1}
+2026-06-15 10:07:19,972 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:19,972 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:19,973 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:19,973 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:19,973 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 28, 'prev_value': 27, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:19,973 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:19,973 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:20,079 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:20,125 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:20,125 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:20,125 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:20,125 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:20,125 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:20,126 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:20,126 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 97, 'prev_value': 96, 'change': 1}
+2026-06-15 10:07:20,128 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 51, 'prev_value': 50, 'change': 1}
+2026-06-15 10:07:20,128 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:20,128 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:20,128 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:20,128 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:20,130 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 29, 'prev_value': 28, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:20,130 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:20,130 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:20,237 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:20,274 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:20,275 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:20,275 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:20,275 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:20,275 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:20,275 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:20,276 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 98, 'prev_value': 97, 'change': 1}
+2026-06-15 10:07:20,277 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 52, 'prev_value': 51, 'change': 1}
+2026-06-15 10:07:20,278 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:20,278 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:20,278 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:20,280 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:20,280 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 30, 'prev_value': 29, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:20,281 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:20,281 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:20,352 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 21}
+2026-06-15 10:07:20,355 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-06-15 10:07:20,356 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 21}
+2026-06-15 10:07:20,357 : INFO : ball_device.bd_through : State: ejecting
+2026-06-15 10:07:20,358 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-06-15 10:07:20,359 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 21}
+2026-06-15 10:07:20,360 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-06-15 10:07:20,361 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-15 10:07:20,426 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:20,435 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:20,436 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:20,436 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:20,436 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:20,437 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:20,437 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:20,438 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 99, 'prev_value': 98, 'change': 1}
+2026-06-15 10:07:20,440 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 53, 'prev_value': 52, 'change': 1}
+2026-06-15 10:07:20,441 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:20,441 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:20,442 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:20,442 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:20,442 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 31, 'prev_value': 30, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:20,443 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:20,443 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:20,538 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:20,547 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:20,548 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:20,548 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:20,548 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:20,549 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:20,549 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:20,550 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 100, 'prev_value': 99, 'change': 1}
+2026-06-15 10:07:20,552 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 54, 'prev_value': 53, 'change': 1}
+2026-06-15 10:07:20,553 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:20,554 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:20,554 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:20,554 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:20,555 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 32, 'prev_value': 31, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:20,555 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:20,556 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:20,661 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:20,740 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:20,740 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:20,741 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:20,741 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:20,741 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:20,742 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:20,742 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 101, 'prev_value': 100, 'change': 1}
+2026-06-15 10:07:20,744 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 55, 'prev_value': 54, 'change': 1}
+2026-06-15 10:07:20,745 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:20,746 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:20,746 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:20,746 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:20,747 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 33, 'prev_value': 32, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:20,747 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:20,747 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:20,816 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:20,867 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 22}
+2026-06-15 10:07:20,868 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-06-15 10:07:20,870 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 22}
+2026-06-15 10:07:20,871 : INFO : ball_device.bd_through : State: ejecting
+2026-06-15 10:07:20,872 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-06-15 10:07:20,872 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 22}
+2026-06-15 10:07:20,874 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-06-15 10:07:20,875 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-15 10:07:20,933 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:20,933 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:20,933 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:20,935 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:20,935 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:20,935 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:20,936 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 102, 'prev_value': 101, 'change': 1}
+2026-06-15 10:07:20,937 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 56, 'prev_value': 55, 'change': 1}
+2026-06-15 10:07:20,938 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:20,939 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:20,939 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:20,939 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:20,940 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 34, 'prev_value': 33, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:20,940 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:20,941 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:21,050 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:21,062 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:21,062 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:21,062 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:21,062 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:21,062 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:21,062 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:21,063 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 103, 'prev_value': 102, 'change': 1}
+2026-06-15 10:07:21,064 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 57, 'prev_value': 56, 'change': 1}
+2026-06-15 10:07:21,065 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:21,065 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:21,066 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:21,066 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:21,067 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 35, 'prev_value': 34, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:21,067 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:21,067 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:21,168 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:21,243 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-15 10:07:21,243 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'ennemi'}
+2026-06-15 10:07:21,244 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:21,244 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'enemi'}
+2026-06-15 10:07:21,244 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-15 10:07:21,245 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-15 10:07:21,245 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 104, 'prev_value': 103, 'change': 1}
+2026-06-15 10:07:21,247 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 58, 'prev_value': 57, 'change': 1}
+2026-06-15 10:07:21,248 : INFO : EventManager : Event: ======'enemi_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:21,248 : INFO : EventManager : Event: ======'enemi_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:21,249 : INFO : EventManager : Event: ======'enemi_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:21,249 : INFO : EventManager : Event: ======'enemi_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-15 10:07:21,250 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 36, 'prev_value': 35, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-15 10:07:21,251 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:21,251 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'enemi'}
+2026-06-15 10:07:21,366 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 23}
+2026-06-15 10:07:21,368 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-06-15 10:07:21,369 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 23}
+2026-06-15 10:07:21,371 : INFO : ball_device.bd_through : State: ejecting
+2026-06-15 10:07:21,372 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-06-15 10:07:21,372 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 23}
+2026-06-15 10:07:21,373 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-06-15 10:07:21,374 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-15 10:07:21,433 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-15 10:07:21,880 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 24}
+2026-06-15 10:07:21,881 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-06-15 10:07:21,882 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 24}
+2026-06-15 10:07:21,884 : INFO : ball_device.bd_through : State: ejecting
+2026-06-15 10:07:21,884 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-06-15 10:07:21,884 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 24}
+2026-06-15 10:07:21,885 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-06-15 10:07:21,886 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-15 10:07:22,410 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 25}
+2026-06-15 10:07:22,412 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-06-15 10:07:22,412 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 25}
+2026-06-15 10:07:22,413 : INFO : ball_device.bd_through : State: ejecting
+2026-06-15 10:07:22,414 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-06-15 10:07:22,415 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 25}
+2026-06-15 10:07:22,416 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-06-15 10:07:22,417 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-15 10:07:22,926 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 26}
+2026-06-15 10:07:22,928 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-06-15 10:07:22,929 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 26}
+2026-06-15 10:07:22,930 : INFO : ball_device.bd_through : State: ejecting
+2026-06-15 10:07:22,931 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-06-15 10:07:22,931 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 26}
+2026-06-15 10:07:22,933 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-06-15 10:07:22,933 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-15 10:07:23,427 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 27}
+2026-06-15 10:07:23,428 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-06-15 10:07:23,429 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 27}
+2026-06-15 10:07:23,430 : INFO : ball_device.bd_through : State: ejecting
+2026-06-15 10:07:23,431 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-06-15 10:07:23,431 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 27}
+2026-06-15 10:07:23,432 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-06-15 10:07:23,432 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-15 10:07:23,926 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_failed'====== Args={'target': <ball_device.bd_plunger>, 'balls': 1, 'retry': True, 'num_attempts': 28}
+2026-06-15 10:07:23,927 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-06-15 10:07:23,928 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 28}
+2026-06-15 10:07:23,929 : INFO : ball_device.bd_through : State: ejecting
+2026-06-15 10:07:23,929 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-06-15 10:07:23,929 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 28}
+2026-06-15 10:07:23,931 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-06-15 10:07:23,931 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-15 10:07:24,202 : INFO : Machine : Shutting down...
+2026-06-15 10:07:24,202 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2026-06-15 10:07:24,202 : INFO : EventManager : Event: ======'mode_service_will_stop'====== Args={}
+2026-06-15 10:07:24,202 : INFO : EventManager : Event: ======'mode_service_stopping'====== Args={}
+2026-06-15 10:07:24,206 : INFO : Mode.service : Stopped.
+2026-06-15 10:07:24,206 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-15 10:07:24,206 : INFO : EventManager : Event: ======'mode_service_stopped'====== Args={}
+2026-06-15 10:07:24,206 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'service'}
+2026-06-15 10:07:24,209 : INFO : EventManager : Event: ======'mode_game_will_stop'====== Args={}
+2026-06-15 10:07:24,209 : INFO : EventManager : Event: ======'mode_game_stopping'====== Args={}
+2026-06-15 10:07:24,211 : INFO : EventManager : Event: ======'mode_slingshots_will_stop'====== Args={}
+2026-06-15 10:07:24,211 : INFO : EventManager : Event: ======'mode_slingshots_stopping'====== Args={}
+2026-06-15 10:07:24,211 : INFO : EventManager : Event: ======'mode_bumpers_will_stop'====== Args={}
+2026-06-15 10:07:24,211 : INFO : EventManager : Event: ======'mode_bumpers_stopping'====== Args={}
+2026-06-15 10:07:24,211 : INFO : EventManager : Event: ======'mode_base_will_stop'====== Args={}
+2026-06-15 10:07:24,211 : INFO : EventManager : Event: ======'mode_base_stopping'====== Args={}
+2026-06-15 10:07:24,211 : INFO : EventManager : Event: ======'mode_cibles_will_stop'====== Args={}
+2026-06-15 10:07:24,211 : INFO : EventManager : Event: ======'mode_cibles_stopping'====== Args={}
+2026-06-15 10:07:24,212 : INFO : EventManager : Event: ======'stop_mode_bumpers'====== Args={'priority': 0}
+2026-06-15 10:07:24,213 : INFO : EventManager : Event: ======'stop_mode_slingshots'====== Args={'priority': 0}
+2026-06-15 10:07:24,213 : INFO : EventManager : Event: ======'stop_mode_cibles'====== Args={'priority': 0}
+2026-06-15 10:07:24,213 : INFO : Mode.cibles : Stopped.
+2026-06-15 10:07:24,213 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-15 10:07:24,213 : INFO : EventManager : Event: ======'mode_cibles_stopped'====== Args={}
+2026-06-15 10:07:24,213 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'cibles'}
+2026-06-15 10:07:24,214 : INFO : Mode.base : Stopped.
+2026-06-15 10:07:24,214 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-15 10:07:24,214 : INFO : EventManager : Event: ======'mode_base_stopped'====== Args={}
+2026-06-15 10:07:24,214 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'base'}
+2026-06-15 10:07:24,215 : INFO : Mode.bumpers : Stopped.
+2026-06-15 10:07:24,215 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-15 10:07:24,215 : INFO : EventManager : Event: ======'mode_bumpers_stopped'====== Args={}
+2026-06-15 10:07:24,215 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'bumpers'}
+2026-06-15 10:07:24,215 : INFO : Mode.slingshots : Stopped.
+2026-06-15 10:07:24,215 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-15 10:07:24,216 : INFO : EventManager : Event: ======'mode_slingshots_stopped'====== Args={}
+2026-06-15 10:07:24,216 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'slingshots'}
+2026-06-15 10:07:24,216 : INFO : Mode.game : Stopped.
+2026-06-15 10:07:24,216 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-15 10:07:24,217 : INFO : EventManager : Event: ======'mode_game_stopped'====== Args={}
+2026-06-15 10:07:24,217 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'game'}
+2026-06-15 10:07:24,223 : INFO : root : MPF run loop ended.

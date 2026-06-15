@@ -6,13 +6,46 @@ mode:
   priority: 200
 
 
+variable_player:
+  cible1_hit:
+    nb_hits_ennemi: 1
+  
+  cible2_hit:
+    nb_hits_heal: 1
+  
+  cible_hit:
+    score: 1000
+  wait_fight:
+    Fight_on:
+      int: 1
+      action: set
+  jukebox_hit:
+    score: 5000
+
 event_player:
-  cible1_hit: start_mode_fight
+  cible1_hit: cible1_touchee
+  cible2_hit: cible2_touchee
+  jukebox_hit{current_player.Fight_on==1}: start_mode_fight
+    
 
 shots:
   cible1:
-   switch: s_cible_fight_1
+    switch: s_ennemi_fight
+  
+  cible2:
+    switch: s_heal_fight
+  
+  jukebox:
+    switch: s_jukebox
   
 shot_groups:
  cible:
-  shots: cible1
+  shots: cible1, cible2
+
+accruals:
+  lancer_fight:
+    events:
+      - cible1_touchee
+      - cible2_touchee
+    events_when_complete: wait_fight
+    reset_on_complete: false

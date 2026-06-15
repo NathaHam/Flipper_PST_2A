@@ -62,7 +62,7 @@ switches:
     number: A1-B1-1
     tags: playfield_active
   
-  s_cible_fight_1:
+  s_ennemi_fight:
     number: A1-B1-2
     tags: fight
   
@@ -89,3 +89,5 @@ switches:
   s_door_open:
     number: A2-B0-0
     tags: service_door_open, power_off
+  s_jukebox:
+    number: A2-B0-1
