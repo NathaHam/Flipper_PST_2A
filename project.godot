@@ -1,0 +1,10 @@
+[gd_resource type="ProjectSettings"]
+
+[application]
+config/name="Flipper PST 2A"
+
+[autoload]
+MPF="*res://addons/mpf-gmc/mpf_gmc.gd"
+
+[editor_plugins]
+enabled=PackedStringArray("res://addons/mpf-gmc/plugin.cfg")
