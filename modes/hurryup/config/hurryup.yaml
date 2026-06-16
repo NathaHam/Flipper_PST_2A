@@ -2,7 +2,7 @@
 
 mode:
   start_events: start_mode_hurryup
-  stop_events: stop_mode_hurryup
+  stop_events: stop_mode_hurryup, ball_will_end
   priority: 1000
 
 event_player:

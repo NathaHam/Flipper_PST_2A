@@ -1,0 +1,31 @@
+[gd_scene load_steps=2 format=3 uid="uid://bfspejrrw1jb"]
+
+[ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_ki2qa"]
+
+[node name="MPFSlide" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_ki2qa")
+metadata/_custom_type_script = "uid://dru3usokwlhd3"
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+color = Color(0.8156863, 0.41568628, 0.3647059, 1)
+
+[node name="Titre" type="Label" parent="ColorRect"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -961.0
+offset_top = 490.0
+offset_right = 953.0
+offset_bottom = 736.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 180
+text = "FIGHT MODE"
+horizontal_alignment = 1

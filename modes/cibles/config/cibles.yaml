@@ -2,7 +2,7 @@
 
 mode:
   start_events: start_mode_cibles
-  stop_events: stop_mode_cibles
+  stop_events: stop_mode_cibles, ball_will_end
   priority: 200
 
 
@@ -15,8 +15,8 @@ variable_player:
   
   cible_hit:
     score: 1000
-  wait_fight:
-    Fight_on:
+  wait_caroussel:
+    caroussel_on:
       int: 1
       action: set
   jukebox_hit:
@@ -25,7 +25,7 @@ variable_player:
 event_player:
   cible1_hit: cible1_touchee
   cible2_hit: cible2_touchee
-  jukebox_hit{current_player.Fight_on==1}: start_mode_fight
+  jukebox_hit{current_player.caroussel_on==1}: start_mode_caroussel
     
 
 shots:
@@ -47,5 +47,5 @@ accruals:
     events:
       - cible1_touchee
       - cible2_touchee
-    events_when_complete: wait_fight
+    events_when_complete: wait_caroussel
     reset_on_complete: false

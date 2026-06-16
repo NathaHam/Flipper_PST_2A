@@ -2,7 +2,7 @@
 
 mode:
   start_events: start_mode_cabines
-  stop_events: stop_mode_cabines
+  stop_events: stop_mode_cabines, ball_will_end
   priority: 200
 
 

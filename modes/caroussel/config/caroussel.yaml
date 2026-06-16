@@ -1,7 +1,22 @@
 #config_version=6
-
+ 
 mode:
   start_events: start_mode_caroussel
-  stop_events: carousel_item_selected{carousel=my_carousel}
+  stop_events: carousel_item_selected, ball_will_end
   code: mpf.modes.carousel.code.carousel.Carousel
   use_wait_queue: true
+  priority: 500
+ 
+mode_settings:
+  selectable_items: fight, telephone
+  select_item_events: s_left_button_and_s_right_button_inactive
+  next_item_events: s_right_button_inactive
+  previous_item_events: s_left_button_inactive
+ 
+slide_player:
+  carousel_item_highlighted{carousel=="caroussel" and item=="fight"}: select_fight
+  carousel_item_highlighted{carousel=="caroussel" and item=="telephone"}: select_telephone
+
+event_player:
+  carousel_item_selected{item=="fight"}: start_mode_fight
+  carousel_item_selected{item=="telephone"}: start_mode_telephone

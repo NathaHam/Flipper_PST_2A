@@ -2,7 +2,7 @@
 
 mode:
   start_events: start_mode_slingshots
-  stop_events: stop_mode_slingshots
+  stop_events: stop_mode_slingshots, ball_will_end
   priority: 200
 
 

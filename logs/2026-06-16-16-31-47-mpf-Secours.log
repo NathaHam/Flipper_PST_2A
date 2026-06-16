@@ -1,0 +1,199 @@
+2026-06-16 16:31:47,667 : INFO : root : Loading config.
+2026-06-16 16:31:47,674 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2026-06-16 16:31:47,675 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\4f7338bc30cf2c233e3c9dded9ab9dcb.mpf_cache
+2026-06-16 16:31:47,898 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\24a639a11fa09fd97da7811b4dba77a8.mpf_cache
+2026-06-16 16:31:47,900 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\724b0e9d68b249d904bd47c677fcbcf2.mpf_cache
+2026-06-16 16:31:47,902 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\24a639a11fa09fd97da7811b4dba77a8.mpf_cache
+2026-06-16 16:31:47,903 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\83a83f87c71f8f0155be3e4274995f15.mpf_cache
+2026-06-16 16:31:47,905 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\00336ec2ce2397886fe2393b38d853cd.mpf_cache
+2026-06-16 16:31:47,908 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\d1be3bc0e5f935a433168553505f897b.mpf_cache
+2026-06-16 16:31:47,909 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\2bff24bc69d4721354f261b3dd379a8f.mpf_cache
+2026-06-16 16:31:47,912 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\6789ed3ce046b70c98ca4a9905417eff.mpf_cache
+2026-06-16 16:31:47,914 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\1d0ffec8a3d7df85940cea1013129cde.mpf_cache
+2026-06-16 16:31:47,916 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\e0e3ff7de4af6f93c4e0f8a3fdc7c57f.mpf_cache
+2026-06-16 16:31:47,917 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\afb51d8953a6345b622eabc137920242.mpf_cache
+2026-06-16 16:31:47,919 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\4b68c042a1e12ad8bae568af5787a40c.mpf_cache
+2026-06-16 16:31:47,920 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\804b76060d8d57cc09dd6bb3b504e87e.mpf_cache
+2026-06-16 16:31:47,921 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\f6badf5d2fb13df4072543cb9a0c2d70.mpf_cache
+2026-06-16 16:31:47,923 : WARNING : ConfigProcessor : Config file in cache changed: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\modes\caroussel\config\caroussel.yaml
+2026-06-16 16:31:47,923 : INFO : ConfigProcessor : Loading config from file C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\modes\caroussel\config\caroussel.yaml.
+2026-06-16 16:31:47,927 : INFO : ConfigProcessor : Loading config: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\modes\caroussel\config\caroussel.yaml
+2026-06-16 16:31:47,928 : INFO : ConfigProcessor : Config file cache created: C:\Users\Julie\AppData\Local\Temp\7c0b88be3b8ff0633eff5e390059e5cc.mpf_cache
+2026-06-16 16:31:47,929 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\5c2329b286dd9d85be55ea6086e9ff7f.mpf_cache
+2026-06-16 16:31:47,932 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\08dded849c06c97dea46a0a9fd62657d.mpf_cache
+2026-06-16 16:31:47,934 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\125ff1c697075a881e1d2907d25088ef.mpf_cache
+2026-06-16 16:31:47,936 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\94f2e32ab388c6b1125054a0dc0235c8.mpf_cache
+2026-06-16 16:31:47,938 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\2b66190ba044c90b1485b65ec30d77c5.mpf_cache
+2026-06-16 16:31:47,939 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\4ac16a3f2737a9f4fe05b91d9862f7d1.mpf_cache
+2026-06-16 16:31:47,940 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\27300a08f06e8ad341d0ad3e967532a8.mpf_cache
+2026-06-16 16:31:47,941 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\b4b5fde52503f28a0423dc94aafbe679.mpf_cache
+2026-06-16 16:31:47,942 : INFO : Machine : Mission Pinball Framework Core Engine v0.80.0.dev13
+2026-06-16 16:31:47,942 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': False, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2026-06-16-16-31-47-mpf-Secours.log', 'pause': False, 'production': False, 'text_ui': True, 'loglevel': 15, 'consoleloglevel': 10, 'force_platform': 'virtual', 'syslog_address': None, 'full_logfile_path': 'C:\\Users\\Julie\\OneDrive\\Documents\\ESIEA\\2A_2025_2026\\PST\\machine\\Flipper_PST_2A\\logs\\2026-06-16-16-31-47-mpf-Secours.log'}
+2026-06-16 16:31:47,942 : INFO : Machine : MPF path: C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf
+2026-06-16 16:31:47,942 : INFO : Machine : Machine path: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A
+2026-06-16 16:31:47,942 : INFO : Machine : Platform: win32
+2026-06-16 16:31:47,942 : INFO : Machine : Python executable location: C:\Users\Julie\Desktop\mpf080_env\Scripts\python.exe
+2026-06-16 16:31:47,942 : INFO : Machine : Python version: 3.12.3 (64-bit)
+2026-06-16 16:31:47,944 : INFO : Machine : Initializing MPF...
+2026-06-16 16:31:48,414 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,457 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.2, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,457 : INFO : EventManager : Event: ======'machine_var_music_volume'====== Args={'value': 1.0, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,457 : INFO : EventManager : Event: ======'machine_var_player1_score'====== Args={'value': 203000, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,457 : INFO : EventManager : Event: ======'machine_var_voice_volume'====== Args={'value': 1.0, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,457 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.80.0.dev13', 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,457 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.80.0.dev13, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,457 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.12.3', 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,518 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-11-10.0.26200-SP0', 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,518 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,518 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '11', 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,518 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26200', 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,518 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,518 : INFO : EventManager : Event: ======'machine_var_log_file_path'====== Args={'value': 'C:\\Users\\Julie\\OneDrive\\Documents\\ESIEA\\2A_2025_2026\\PST\\machine\\Flipper_PST_2A\\logs\\2026-06-16-16-31-47-mpf-Secours.log', 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,518 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2026-06-16 16:31:48,584 : INFO : EventManager : Event: ======'init_phase_2'====== Args={}
+2026-06-16 16:31:48,584 : INFO : SwitchController : Found active switch: ('A0-B0-0', <Platform.Virtual>) <switch.s_through_ball_1>
+2026-06-16 16:31:48,585 : INFO : SwitchController : Found active switch: ('A0-B0-1', <Platform.Virtual>) <switch.s_through_ball_2>
+2026-06-16 16:31:48,585 : INFO : SwitchController : Found active switch: ('A0-B0-2', <Platform.Virtual>) <switch.s_through_ball_3>
+2026-06-16 16:31:48,585 : INFO : SwitchController : Found active switch: ('A0-B0-3', <Platform.Virtual>) <switch.s_through_ball_4>
+2026-06-16 16:31:48,585 : INFO : SwitchController : Found active switch: ('A0-B0-4', <Platform.Virtual>) <switch.s_through_ball_5>
+2026-06-16 16:31:48,585 : INFO : SwitchController : Found active switch: ('A0-B0-5', <Platform.Virtual>) <switch.s_through_ball_6>
+2026-06-16 16:31:48,600 : INFO : EventManager : Event: ======'machine_var_score1_label'====== Args={'value': 'GRAND CHAMPION', 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,600 : INFO : EventManager : Event: ======'machine_var_score1_name'====== Args={'value': 'TST', 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,601 : INFO : EventManager : Event: ======'machine_var_score1_value'====== Args={'value': 2998000, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,601 : INFO : EventManager : Event: ======'machine_var_score2_label'====== Args={'value': 'HIGH SCORE 1', 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,601 : INFO : EventManager : Event: ======'machine_var_score2_name'====== Args={'value': 'TST', 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,601 : INFO : EventManager : Event: ======'machine_var_score2_value'====== Args={'value': 2087000, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,601 : INFO : EventManager : Event: ======'machine_var_score3_label'====== Args={'value': 'HIGH SCORE 2', 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,601 : INFO : EventManager : Event: ======'machine_var_score3_name'====== Args={'value': 'KEAJO', 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,601 : INFO : EventManager : Event: ======'machine_var_score3_value'====== Args={'value': 1740000, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,601 : INFO : EventManager : Event: ======'machine_var_score4_label'====== Args={'value': 'HIGH SCORE 3', 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,601 : INFO : EventManager : Event: ======'machine_var_score4_name'====== Args={'value': 'TST', 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,601 : INFO : EventManager : Event: ======'machine_var_score4_value'====== Args={'value': 1435000, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,601 : INFO : EventManager : Event: ======'machine_var_score5_label'====== Args={'value': 'HIGH SCORE 4', 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,601 : INFO : EventManager : Event: ======'machine_var_score5_name'====== Args={'value': 'JULIEN', 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,601 : INFO : EventManager : Event: ======'machine_var_score5_value'====== Args={'value': 1414000, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,668 : INFO : ball_device.bd_through : BCH: Initial count: 6
+2026-06-16 16:31:48,668 : INFO : ball_device.bd_through : State: idle
+2026-06-16 16:31:48,669 : INFO : ball_device.bd_plunger : BCH: Initial count: 0
+2026-06-16 16:31:48,669 : INFO : ball_device.bd_plunger : State: idle
+2026-06-16 16:31:48,707 : INFO : EventManager : Event: ======'init_phase_3'====== Args={}
+2026-06-16 16:31:48,709 : INFO : EventManager : Event: ======'init_phase_4'====== Args={}
+2026-06-16 16:31:48,709 : INFO : BallController : Initial balls found: 6
+2026-06-16 16:31:48,712 : INFO : EventManager : Event: ======'machine_var_audits_events_game_ended'====== Args={'value': 137, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,712 : INFO : EventManager : Event: ======'machine_var_audits_events_game_started'====== Args={'value': 558, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,713 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_bottom_jet'====== Args={'value': 11, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,713 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_cabine_1'====== Args={'value': 17, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,713 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_cabine_2'====== Args={'value': 17, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,713 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_cabine_3'====== Args={'value': 17, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,713 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_cabine_4'====== Args={'value': 17, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,713 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_door_open'====== Args={'value': 139, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,713 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_down_service'====== Args={'value': 126, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,714 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_enter_service'====== Args={'value': 126, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,714 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_escape_service'====== Args={'value': 126, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,714 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_inlane'====== Args={'value': 216, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,714 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_jet'====== Args={'value': 12, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,714 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_slingshot'====== Args={'value': 28, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,714 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_inlane'====== Args={'value': 216, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,714 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_jet'====== Args={'value': 12, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,714 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_slingshot'====== Args={'value': 27, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,715 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_start_button'====== Args={'value': 6, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,715 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_1'====== Args={'value': 47, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,715 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_2'====== Args={'value': 47, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,715 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_3'====== Args={'value': 47, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,715 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_4'====== Args={'value': 47, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,716 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_5'====== Args={'value': 6, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,716 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_6'====== Args={'value': 6, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,716 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_eject'====== Args={'value': 47, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,716 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_up_service'====== Args={'value': 126, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,717 : INFO : EventManager : Event: ======'machine_var_audits_player_score'====== Args={'value': {'average': 1673540, 'top': [26019000, 21707000, 16620000, 16601500, 16405000, 14272000, 11159500, 10367000, 10169000, 5354000], 'total': 135}, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,717 : INFO : EventManager : Event: ======'machine_var_audits_shots_bierre_1'====== Args={'value': 136, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,717 : INFO : EventManager : Event: ======'machine_var_audits_shots_bumper_bottom'====== Args={'value': 3484, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,717 : INFO : EventManager : Event: ======'machine_var_audits_shots_bumper_left'====== Args={'value': 456, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,717 : INFO : EventManager : Event: ======'machine_var_audits_shots_bumper_right'====== Args={'value': 204, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,717 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine1'====== Args={'value': 94, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,717 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine2'====== Args={'value': 74, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,718 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine3'====== Args={'value': 67, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,718 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine4'====== Args={'value': 22, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,718 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine_1'====== Args={'value': 41, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,718 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine_2'====== Args={'value': 217411, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,718 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine_3'====== Args={'value': 25043, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,718 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine_4'====== Args={'value': 7923, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,718 : INFO : EventManager : Event: ======'machine_var_audits_shots_cible1'====== Args={'value': 608, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,719 : INFO : EventManager : Event: ======'machine_var_audits_shots_cible2'====== Args={'value': 67, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,719 : INFO : EventManager : Event: ======'machine_var_audits_shots_cible_1'====== Args={'value': 249, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,719 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 82, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,719 : INFO : EventManager : Event: ======'machine_var_audits_shots_ennemi'====== Args={'value': 96, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,719 : INFO : EventManager : Event: ======'machine_var_audits_shots_heal_1'====== Args={'value': 101, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,719 : INFO : EventManager : Event: ======'machine_var_audits_shots_hurryup'====== Args={'value': 60, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,719 : INFO : EventManager : Event: ======'machine_var_audits_shots_hurryup_left'====== Args={'value': 1611, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,720 : INFO : EventManager : Event: ======'machine_var_audits_shots_hurryup_right'====== Args={'value': 1569, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,720 : INFO : EventManager : Event: ======'machine_var_audits_shots_jukebox'====== Args={'value': 83, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,720 : INFO : EventManager : Event: ======'machine_var_audits_shots_left_slingshot'====== Args={'value': 127, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,720 : INFO : EventManager : Event: ======'machine_var_audits_shots_slingshot_left'====== Args={'value': 3598, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,720 : INFO : EventManager : Event: ======'machine_var_audits_shots_slingshot_right'====== Args={'value': 3044, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,720 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 3523, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,721 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cabine_1'====== Args={'value': 97, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,721 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cabine_2'====== Args={'value': 74, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,721 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cabine_3'====== Args={'value': 67, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,721 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cabine_4'====== Args={'value': 22, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,721 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cible_bagarre_1'====== Args={'value': 306, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,721 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cible_fight_1'====== Args={'value': 128, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,722 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_door_open'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,722 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_down_service'====== Args={'value': 20, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,722 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 361, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,722 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_enter_service'====== Args={'value': 155, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,722 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_escape_service'====== Args={'value': 27, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,722 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_heal_bagarre'====== Args={'value': 130, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,723 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_heal_fight'====== Args={'value': 164, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,723 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_jukebox'====== Args={'value': 87, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,723 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_button'====== Args={'value': 2496, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,723 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_inlane'====== Args={'value': 5, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,723 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 456, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,723 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_slingshot'====== Args={'value': 3759, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,723 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_button'====== Args={'value': 2449, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,724 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_inlane'====== Args={'value': 5, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,724 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 205, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,724 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_slingshot'====== Args={'value': 3103, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,724 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_shooter_lane'====== Args={'value': 472, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,724 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_start_button'====== Args={'value': 522, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,724 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_1'====== Args={'value': 418, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,724 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_2'====== Args={'value': 326, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,725 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_3'====== Args={'value': 325, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,725 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_4'====== Args={'value': 326, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,725 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_5'====== Args={'value': 330, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,725 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_6'====== Args={'value': 655, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,725 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_eject'====== Args={'value': 349, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,725 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_up_service'====== Args={'value': 48, 'prev_value': None, 'change': True}
+2026-06-16 16:31:48,726 : INFO : EventManager : Event: ======'init_phase_5'====== Args={}
+2026-06-16 16:31:48,729 : INFO : EventManager : Event: ======'init_done'====== Args={}
+2026-06-16 16:31:48,729 : INFO : EventManager : Event: ======'machine_reset_phase_1'====== Args={}
+2026-06-16 16:31:48,729 : INFO : EventManager : Event: ======'machine_reset_phase_2'====== Args={}
+2026-06-16 16:31:48,729 : INFO : EventManager : Event: ======'machine_reset_phase_3'====== Args={}
+2026-06-16 16:31:48,729 : INFO : EventManager : Event: ======'reset_complete'====== Args={}
+2026-06-16 16:31:48,729 : INFO : EventManager : Event: ======'mode_service_will_start'====== Args={}
+2026-06-16 16:31:48,730 : INFO : EventManager : Event: ======'mode_service_starting'====== Args={}
+2026-06-16 16:31:48,731 : INFO : EventManager : Event: ======'mode_attract_will_start'====== Args={}
+2026-06-16 16:31:48,731 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-16 16:31:48,732 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-16 16:31:48,732 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-16 16:31:48,732 : INFO : EventManager : Event: ======'mode_attract_starting'====== Args={}
+2026-06-16 16:31:48,733 : INFO : Mode.attract : Started. Priority: 10
+2026-06-16 16:31:48,733 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-16 16:31:48,733 : INFO : EventManager : Event: ======'mode_attract_started'====== Args={}
+2026-06-16 16:31:48,734 : INFO : EventManager : Event: ======'collecting_balls_complete'====== Args={}
+2026-06-16 16:31:48,734 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': None, 'item': 'title'}
+2026-06-16 16:31:48,734 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-16 16:31:48,734 : INFO : Mode.service : Started. Priority: 100000
+2026-06-16 16:31:48,735 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-16 16:31:48,735 : INFO : EventManager : Event: ======'mode_service_started'====== Args={}
+2026-06-16 16:31:48,767 : INFO : Machine : Starting the main run loop with active modes: [<Mode.service>, <Mode.attract>]
+2026-06-16 16:31:48,961 : INFO : BcpServer : New client connected.
+2026-06-16 16:31:50,694 : INFO : Machine : Shutting down...
+2026-06-16 16:31:50,695 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2026-06-16 16:31:50,696 : INFO : EventManager : Event: ======'mode_service_will_stop'====== Args={}
+2026-06-16 16:31:50,696 : INFO : EventManager : Event: ======'mode_service_stopping'====== Args={}
+2026-06-16 16:31:50,697 : INFO : Mode.service : Stopped.
+2026-06-16 16:31:50,697 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-16 16:31:50,698 : INFO : EventManager : Event: ======'mode_service_stopped'====== Args={}
+2026-06-16 16:31:50,698 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'service'}
+2026-06-16 16:31:50,704 : INFO : root : MPF run loop ended.

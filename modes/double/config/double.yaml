@@ -3,7 +3,7 @@
 #définition du mode
 mode:
   start_events: start_double_mode
-  stop_events: timer_fin_mode_complete
+  stop_events: timer_fin_mode_complete, ball_will_end
   priority: 300
 
 

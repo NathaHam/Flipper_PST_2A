@@ -2,7 +2,7 @@
 
 mode:
   start_events: start_mode_fight
-  stop_events: stop_mode_fight
+  stop_events: stop_mode_fight, ball_will_end
   priority: 300
 
 shots:
