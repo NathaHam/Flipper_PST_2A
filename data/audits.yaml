@@ -1,32 +1,35 @@
 events:
   game_ended: 137
-  game_started: 541
+  game_started: 547
 missing_switches:
-  s_bottom_jet: 8
-  s_door_open: 122
-  s_down_service: 109
-  s_ennemi_fight: 11
-  s_enter_service: 109
-  s_escape_service: 109
-  s_heal_fight: 21
-  s_jukebox: 21
-  s_left_button: 30
-  s_left_inlane: 199
-  s_left_jet: 8
-  s_left_slingshot: 11
-  s_right_button: 30
-  s_right_inlane: 199
+  s_cabine_1: 6
+  s_cabine_2: 6
+  s_cabine_3: 6
+  s_cabine_4: 6
+  s_door_open: 128
+  s_down_service: 115
+  s_ennemi_fight: 17
+  s_enter_service: 115
+  s_escape_service: 115
+  s_heal_fight: 27
+  s_jukebox: 27
+  s_left_button: 36
+  s_left_inlane: 205
+  s_left_jet: 1
+  s_left_slingshot: 17
+  s_right_button: 36
+  s_right_inlane: 205
   s_right_jet: 1
-  s_right_slingshot: 10
-  s_start_button: 15
-  s_through_ball_1: 30
-  s_through_ball_2: 30
-  s_through_ball_3: 30
-  s_through_ball_4: 30
-  s_through_ball_5: 30
-  s_through_ball_6: 22
-  s_through_eject: 30
-  s_up_service: 109
+  s_right_slingshot: 16
+  s_start_button: 21
+  s_through_ball_1: 36
+  s_through_ball_2: 36
+  s_through_ball_3: 36
+  s_through_ball_4: 36
+  s_through_ball_5: 36
+  s_through_ball_6: 28
+  s_through_eject: 36
+  s_up_service: 115
 player:
   score:
     average: 1673540
@@ -44,9 +47,9 @@ player:
     total: 135
 shots:
   bierre_1: 136
-  bumper_bottom: 3428
-  bumper_left: 422
-  bumper_right: 176
+  bumper_bottom: 3484
+  bumper_left: 456
+  bumper_right: 204
   cabine1: 94
   cabine2: 74
   cabine3: 67
@@ -69,7 +72,7 @@ shots:
   slingshot_left: 3598
   slingshot_right: 3044
 switches:
-  s_bottom_jet: 3467
+  s_bottom_jet: 3523
   s_cabine_1: 97
   s_cabine_2: 74
   s_cabine_3: 67
@@ -86,13 +89,13 @@ switches:
   s_jukebox: 53
   s_left_button: 2492
   s_left_inlane: 5
-  s_left_jet: 422
+  s_left_jet: 456
   s_left_slingshot: 3759
   s_right_button: 2442
   s_right_inlane: 5
-  s_right_jet: 177
+  s_right_jet: 205
   s_right_slingshot: 3103
-  s_shooter_lane: 458
+  s_shooter_lane: 463
   s_start_button: 521
   s_through_ball_1: 418
   s_through_ball_2: 326

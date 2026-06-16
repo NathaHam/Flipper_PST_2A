@@ -1,0 +1,29 @@
+#config_version=6
+
+mode:
+  start_events: start_mode_multibilles
+  stop_events: stop_mode_multibilles
+  priority: 200
+
+event_player:
+  player_nb_hits_bumper{value >= 20}: multi_bumpers
+
+
+variable_player:
+  mode_multibilles_started:
+    nb_hits_bumper:
+      int: 0
+      action: set
+      
+  bumpers_hit:
+   nb_hits_bumper: 1
+   
+
+multiballs:
+  multiballs_bumpers:
+    ball_count: 6
+    ball_count_type: total
+    shoot_again: 5s
+    enable_events: multi_bumpers
+    disable_events: multiballs_bumpers_started
+    start_events: multi_bumpers

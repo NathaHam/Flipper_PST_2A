@@ -27,3 +27,8 @@ player_vars:
   
   cabine_active:
     initial_value: 0
+  
+  
+  #Utilisé pour le multibille
+  nb_hits_bumper:
+    initial_value: 0
