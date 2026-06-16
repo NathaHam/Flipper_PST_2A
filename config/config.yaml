@@ -37,7 +37,7 @@ playfields:
     default_source_device: bd_plunger
     tags: default
 
-#Activation des switch nécessaires sur la platform virtuelle. Uniquement pour les phases de test avec mpf -x.
+#Activation des switch necessaires sur la platform virtuelle. Uniquement pour les phases de test avec mpf -x.
 virtual_platform_start_active_switches: 
   - s_through_ball_1
   - s_through_ball_2
