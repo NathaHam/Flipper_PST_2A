@@ -106,15 +106,56 @@ variable_player:
       int: 5
       action: set
 
+random_event_player:
+  attaque_reussie:
+    events:
+      - play_punch_1
+      - play_punch_2
+      - play_punch_3
+      - play_punch_4
+      - play_punch_5
+
+
 
 slide_player:
   mode_fight_started: fight
+
 
 sound_player:
   mode_fight_started:
     action:
       bus: music
       action: play
-      
+  
+  attaque_ennemi:
+    Ennemy_punch_fight_mode:
+      bus: effects
+      action: play
+
+  play_punch_1:
+    Player_punch_1_fight_mode:
+      bus: effects
+      action: play
+  
+  play_punch_2:
+    Player_punch_2_fight_mode:
+      bus: effects
+      action: play
+  
+  play_punch_3:
+    Player_punch_3_fight_mode:
+      bus: effects
+      action: play
+  
+  play_punch_4:
+    Player_punch_4_fight_mode:
+      bus: effects
+      action: play
+  
+  play_punch_5:
+    Player_punch_5_fight_mode:
+      bus: effects
+      action: play
+
 show_player:
-  mode_attract_started: fight
+  mode_fight_started: fight
