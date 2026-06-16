@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://bfvhmv2eirpua" path="res://addons/mpf-gmc/classes/mpf_variable.gd" id="1_088fb"]
 [ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_l8l5g"]
 
-[node name="fight" type="Control"]
+[node name="telephone" type="Control"]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -51,17 +51,30 @@ text = "Hit the target matching the enlightened LED to answer the right phone"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="MPFVariable" type="Label" parent="."]
+[node name="score" type="Label" parent="."]
 layout_mode = 0
 offset_top = 610.0
 offset_right = 1919.0
 offset_bottom = 720.0
 theme_override_font_sizes/font_size = 80
-text = "Current score: 1,000,000"
+text = "score: 1,000,000"
 horizontal_alignment = 1
 script = ExtResource("1_088fb")
 variable_name = "score"
 comma_separate = true
 min_digits = 2
-template_string = "Current score: %s"
+template_string = "score: %s"
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="time" type="Label" parent="."]
+layout_mode = 0
+offset_left = 248.0
+offset_top = 816.0
+offset_right = 1764.0
+offset_bottom = 926.0
+theme_override_font_sizes/font_size = 80
+text = "remaining time to pick up the phone : 5"
+script = ExtResource("1_088fb")
+variable_name = "telephone_decroche_tick"
+template_string = "remaining time to pick up the phone : %s"
 metadata/_custom_type_script = "uid://bfvhmv2eirpua"

@@ -8,27 +8,15 @@ mode:
 shots:
   cabine_1:
     switch: s_cabine_1
-    enable_events: enable_shot_cabine_1
-    disable_events: disable_shot_cabine_1, start_mode_telephone, timer_decroche_complete
-    hit_events: cabine_1_hit
 
   cabine_2:
     switch: s_cabine_2
-    enable_events: enable_shot_cabine_2
-    disable_events: disable_shot_cabine_2, start_mode_telephone, timer_decroche_complete
-    hit_events: cabine_2_hit
 
   cabine_3:
     switch: s_cabine_3
-    enable_events: enable_shot_cabine_3
-    disable_events: disable_shot_cabine_3, start_mode_telephone, timer_decroche_complete
-    hit_events: cabine_3_hit
 
   cabine_4:
     switch: s_cabine_4
-    enable_events: enable_shot_cabine_4
-    disable_events: disable_shot_cabine_4, start_mode_telephone, timer_decroche_complete
-    hit_events: cabine_4_hit
 
 shot_groups:
  cabines:
@@ -53,11 +41,14 @@ timers:
     start_value: 15
     end_value: 0
     direction: down
-    start_running: true
+    start_running: false
     restart_on_complete: true
     control_events:
+      - action: start
+        event: start_timer_appel_suivant
+        
       - action: stop
-        event: stop_mode_telphone
+        event: stop_mode_telephone
         
       - action: reset
         event: stop_mode_telephone
@@ -66,7 +57,7 @@ timers:
     start_value: 5
     end_value: 0
     direction: down
-    start_running: false
+    start_running: true
     restart_on_complete: false
     control_events:
       - action: restart
@@ -84,50 +75,153 @@ random_event_player:
       - appel_cabine_2
       - appel_cabine_3
       - appel_cabine_4
- 
-event_player:
-  appel_cabine_1:
-    - enable_shot_cabine_1
-    - disable_shot_cabine_2
-    - disable_shot_cabine_3
-    - disable_shot_cabine_4
-    - restart_timer_decroche
+   
+  demarrage:
+    events:
+      - appel_cabine_1
+      - appel_cabine_2
+      - appel_cabine_3
+      - appel_cabine_4
 
-  appel_cabine_2:
-    - disable_shot_cabine_1
-    - enable_shot_cabine_2
-    - disable_shot_cabine_3
-    - disable_shot_cabine_4
+event_player:
+  mode_telephone_started:
+    - demarrage
+
+  appel_cabine_1:
     - restart_timer_decroche
+    - start_timer_appel_suivant
+  
+  appel_cabine_2:
+    - restart_timer_decroche
+    - start_timer_appel_suivant
+  
+  appel_cabine_3:
+    - restart_timer_decroche
+    - start_timer_appel_suivant
+  
+  appel_cabine_4:
+    - restart_timer_decroche
+    - start_timer_appel_suivant
+
+
+variable_player:
+  mode_telephone_started:
+    cabine_active:
+      int: 0
+      action: set
+
+  appel_cabine_1:
+    cabine_active:
+      int: 1
+      action: set
+  
+  appel_cabine_2:
+    cabine_active:
+      int: 2
+      action: set 
 
   appel_cabine_3:
-    - disable_shot_cabine_1
-    - disable_shot_cabine_2
-    - enable_shot_cabine_3
-    - disable_shot_cabine_4
-    - restart_timer_decroche
+    cabine_active:
+      int: 3
+      action: set
 
   appel_cabine_4:
-    - disable_shot_cabine_1
-    - disable_shot_cabine_2
-    - disable_shot_cabine_3
-    - enable_shot_cabine_4
-    - restart_timer_decroche
+    cabine_active:
+      int: 4
+      action: set
+
+  timer_decroche_complete:
+    cabine_active:
+      int: 0
+      action: set
+      
+  cabine_1_hit{current_player.cabine_active == 0}:
+    score: 50000
+  
+  cabine_2_hit{current_player.cabine_active == 0}:
+    score: 50000
+  
+  cabine_3_hit{current_player.cabine_active == 0}:
+    score: 50000
+  
+  cabine_4_hit{current_player.cabine_active == 0}:
+    score: 50000
+ 
+ 
+ 
+  cabine_1_hit{current_player.cabine_active == 1}:
+    score: 1000000
+  
+  cabine_2_hit{current_player.cabine_active == 1}:
+    score: 50000
+  
+  cabine_3_hit{current_player.cabine_active == 1}:
+    score: 50000
+  
+  cabine_4_hit{current_player.cabine_active == 1}:
+    score: 50000
+
+  
+  cabine_1_hit{current_player.cabine_active == 2}:
+    score: 50000
+  
+  cabine_2_hit{current_player.cabine_active == 2}:
+    score: 1000000
+  
+  cabine_3_hit{current_player.cabine_active == 2}:
+    score: 50000
+  
+  cabine_4_hit{current_player.cabine_active == 2}:
+    score: 50000
+    
+
+  cabine_1_hit{current_player.cabine_active == 3}:
+    score: 50000
+  
+  cabine_2_hit{current_player.cabine_active == 3}:
+    score: 50000
+  
+  cabine_3_hit{current_player.cabine_active == 3}:
+    score: 1000000
+  
+  cabine_4_hit{current_player.cabine_active == 3}:
+    score: 50000
+  
+
+  cabine_1_hit{current_player.cabine_active == 4}:
+    score: 50000
+  
+  cabine_2_hit{current_player.cabine_active == 4}:
+    score: 50000
+  
+  cabine_3_hit{current_player.cabine_active == 4}:
+    score: 50000
+  
+  cabine_4_hit{current_player.cabine_active == 4}:
+    score: 1000000
 
 slide_player:
   mode_telephone_started: telephone
 
 sound_player:
   mode_telephone_started:
-    action:
+    telephone:
       bus: music
       action: play
       
 show_player:
-  appel_cabine_1: cabine_1
+  appel_cabine_1: 
+    cabine_1:
+      loops: 0
   
-  appel_cabine_2: cabine_2
+  appel_cabine_2: 
+    cabine_2:
+      loops: 0
   
-  appel_cabine_3: cabine_3
+  appel_cabine_3:
+    cabine_3:
+      loops: 0
    
-  appel_cabine_4: cabine_4
+  appel_cabine_4: 
+    cabine_4:
+      loops: 0

@@ -22,3 +22,8 @@ player_vars:
   
   Fight_on:
     initial_value: 0
+  
+  #Utilisé pour le mode télépghone
+  
+  cabine_active:
+    initial_value: 0
