@@ -42,6 +42,36 @@ shot_groups:
  cible:
   shots: cible1, cible2
 
+
+light_player:
+  mode_cibles_started:
+    cible_heal: white
+    cible_ennemi: white
+    cible_jukebox: off
+  
+  mode_fight_stopped:
+    cible_heal: white
+    cible_ennemi: white
+    cible_jukebox: off
+  
+  mode_telephone_stopped:
+    cible_heal: white
+    cible_ennemi: white
+    cible_jukebox: off
+
+  s_heal_fight_active:
+    cible_heal: off
+
+  s_ennemi_fight_active:
+    cible_ennemi: off
+
+  wait_caroussel:
+    cible_jukebox: white
+
+  s_jukebox_active:
+    cible_jukebox: off
+
+
 accruals:
   lancer_fight:
     events:

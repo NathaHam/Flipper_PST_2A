@@ -1,0 +1,65 @@
+#show_version=6
+- duration: 1s
+  lights:
+    led0: red
+    flash: off
+    cabine_1: white
+    cabine_2: off
+    cabine_3: off
+    cabine_4: off
+- duration: 1s
+  lights:
+    led0: off
+    flash: green
+    cabine_1: off
+    cabine_2: blue
+    cabine_3: off
+    cabine_4: off
+- duration: 1s
+  lights:
+    led0: blue
+    flash: off
+    cabine_1: off
+    cabine_2: off
+    cabine_3: red
+    cabine_4: off
+- duration: 1s
+  lights:
+    led0: off
+    flash: white
+    cabine_1: off
+    cabine_2: off
+    cabine_3: off
+    cabine_4: green
+- duration: 1s
+  lights:
+    led0: white
+    flash: off
+    cabine_1: blue
+    cabine_2: off
+    cabine_3: white
+    cabine_4: off
+- duration: 1s
+  lights:
+    led0: off
+    flash: red
+    cabine_1: off
+    cabine_2: red
+    cabine_3: off
+    cabine_4: white
+- duration: 1s
+  lights:
+    led0: green
+    flash: off
+    cabine_1: off
+    cabine_2: off
+    cabine_3: green
+    cabine_4: off
+- duration: 1s
+  lights:
+    led0: off
+    flash: blue
+    cabine_1: white
+    cabine_2: off
+    cabine_3: off
+    cabine_4: red

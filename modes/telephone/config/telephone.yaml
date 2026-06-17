@@ -102,12 +102,22 @@ event_player:
   appel_cabine_4:
     - restart_timer_decroche
     - start_timer_appel_suivant
-
-
+  
+  player_nb_decroche{value>=3}: 
+    - victoire_tel
+    - stop_mode_telephone
+  
 variable_player:
   mode_telephone_started:
     cabine_active:
       int: 0
+      action: set
+    nb_decroche:
+      int: 0
+      action: set
+  
+    nb_points_telephone:
+      int: 1000000
       action: set
 
   appel_cabine_1:
@@ -151,6 +161,11 @@ variable_player:
  
   cabine_1_hit{current_player.cabine_active == 1}:
     score: 1000000
+    nb_decroche: 1
+    cabine_active:
+      int: 0
+      action: set
+    
   
   cabine_2_hit{current_player.cabine_active == 1}:
     score: 50000
@@ -167,7 +182,11 @@ variable_player:
   
   cabine_2_hit{current_player.cabine_active == 2}:
     score: 1000000
-  
+    nb_decroche: 1
+    cabine_active:
+      int: 0
+      action: set
+      
   cabine_3_hit{current_player.cabine_active == 2}:
     score: 50000
   
@@ -183,7 +202,11 @@ variable_player:
   
   cabine_3_hit{current_player.cabine_active == 3}:
     score: 1000000
-  
+    nb_decroche: 1
+    cabine_active:
+      int: 0
+      action: set
+      
   cabine_4_hit{current_player.cabine_active == 3}:
     score: 50000
   
@@ -199,6 +222,13 @@ variable_player:
   
   cabine_4_hit{current_player.cabine_active == 4}:
     score: 1000000
+    nb_decroche: 1
+    cabine_active:
+      int: 0
+      action: set
+  
+  victoire_tel:
+    score: 5000000
 
 slide_player:
   mode_telephone_started: telephone
@@ -213,7 +243,7 @@ show_player:
   mode_telephone_started:
     general:
       loops: -1
-
+      
   appel_cabine_1: 
     cabine_1:
       loops: 0

@@ -6,11 +6,6 @@ mode:
   priority: 200
 
 
-variable_player:
-  
-event_player:
- cabine_hit: start_mode_telephone
- 
 shots:
   cabine1:
     switch: s_cabine_1

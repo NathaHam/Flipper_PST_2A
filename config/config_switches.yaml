@@ -2,105 +2,112 @@
 
 #déclaration switches
 switches:
-
-  s_through_ball_1: #opto
-    number: A0-B0-0
-    type: NC
-   
-  s_through_ball_2:
-    number: A0-B0-1
-   
-  s_through_ball_3:
-    number: A0-B0-2
-   
-  s_through_ball_4:
-    number: A0-B0-3
-   
-  s_through_ball_5:
-    number: A0-B0-4
-   
-  s_through_ball_6:
-    number: A0-B0-5
-   
-  s_through_eject: #opto
-    number: A0-B0-6
-    type: NC
-   
-  s_shooter_lane:
-    number: A0-B0-7
-   
   s_left_button:
     number: A0-B1-0
-   
+    
   s_right_button:
     number: A0-B1-1
    
   s_start_button:
     number: A0-B1-2
     tags: start
-    
-  s_bottom_jet:
-    number: A0-B1-3
-    
+  
+  s_escape_service:
+    number: A0-B0-3
+    tags: service_esc
+  
+  s_down_service:
+    number: A0-B0-4
+    tags: service_down
+  
+  s_up_service:
+    number: A0-B0-5
+    tags: service_up
+  
+  s_enter_service:
+    number: A0-B0-6
+    tags: service_enter
+
+  s_door_open:
+    number: A0-B0-7
+    tags: service_door_open, power_off
+
+
+
+  s_through_ball_1: #opto
+    number: A2-B0-0
+    type: NC
+   
+  s_through_ball_2:
+    number: A2-B0-1
+   
+  s_through_ball_3:
+    number: A2-B0-2
+   
+  s_through_ball_4:
+    number: A2-B0-3
+   
+  s_through_ball_5:
+    number: A2-B0-4
+   
+  s_through_ball_6:
+    number: A2-B0-5
+   
+  s_through_eject: #opto
+    number: A2-B0-6
+    type: NC
+   
+  s_shooter_lane:
+    number: A2-B0-7
+   
   s_left_slingshot:
-    number: A0-B1-4
+    number: A2-B1-0
   
   s_right_slingshot:
-    number: A0-B1-5
-    
-  s_left_jet:
-    number: A0-B1-6
-  
-  s_right_jet:
-    number: A0-B1-7
-    
+    number: A2-B1-1
+      
   s_left_inlane:
-    number: A1-B0-0
+    number: A2-B1-2
     tags: playfield_active
   
   s_right_inlane:
-    number: A1-B1-1
+    number: A2-B1-3
     tags: playfield_active
+   
   
+  
+
+  s_bottom_jet:
+    number: A1-B1-3
+  
+  s_left_jet:
+    number: A1-B1-6
+  
+  s_right_jet:
+    number: A1-B1-7
+
+  s_jukebox:
+    number: A1-B0-0
+
   s_ennemi_fight:
-    number: A1-B1-2
+    number: A1-B0-1
     tags: fight
   
   s_heal_fight:
-    number: A1-B1-3
+    number: A1-B0-2
     tags: fight
 
-  s_enter_service:
-    number: A1-B1-4
-    tags: service_enter
-  
-  s_up_service:
-    number: A1-B1-5
-    tags: service_up
-  
-  s_down_service:
-    number: A1-B1-6
-    tags: service_down
-  
-  s_escape_service:
-    number: A1-B1-7
-    tags: service_esc
-
-  s_door_open:
-    number: A2-B0-0
-    tags: service_door_open, power_off
-  
-  s_jukebox:
-    number: A2-B0-1
+  s_middle_stand_target:
+    number: A1-B0-3    
   
   s_cabine_1:
-    number: A2-B0-2
+    number: A1-B0-4
   
   s_cabine_2:
-    number: A2-B0-3
+    number: A1-B0-5
   
   s_cabine_3:
-    number: A2-B0-4
+    number: A1-B0-6
     
   s_cabine_4:
-    number: A2-B0-5
+    number: A1-B0-7

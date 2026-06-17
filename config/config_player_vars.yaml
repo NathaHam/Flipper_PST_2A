@@ -23,10 +23,15 @@ player_vars:
   Fight_on:
     initial_value: 0
   
-  #Utilisé pour le mode télépghone
-  
+  #Utilisé pour le mode téléphone
   cabine_active:
     initial_value: 0
+  
+  nb_decroche:
+    initial_value: 0
+  
+  nb_points_telephone:
+    initial_value: 1000000
   
   
   #Utilisé pour le multibille

@@ -1,0 +1,31 @@
+2026-06-17 11:10:37,602 : INFO : root : Loading MPF Monitor Version 0.57.2
+2026-06-17 11:10:43,865 : INFO : Core : Looking for MPF at localhost:5051
+2026-06-17 11:10:44,952 : INFO : BCP Client : Connected to MPF.
+2026-06-17 11:13:55,685 : INFO : BCP Client : Connected to MPF.
+2026-06-17 11:25:07,726 : INFO : BCP Client : Connected to MPF.
+2026-06-17 11:26:36,585 : INFO : BCP Client : Connected to MPF.
+2026-06-17 11:27:11,899 : INFO : BCP Client : Connected to MPF.
+2026-06-17 11:37:51,211 : INFO : BCP Client : Connected to MPF.
+2026-06-17 11:38:07,335 : INFO : BCP Client : Connected to MPF.
+2026-06-17 11:43:47,862 : INFO : BCP Client : Connected to MPF.
+2026-06-17 11:50:53,332 : INFO : BCP Client : Connected to MPF.
+2026-06-17 11:55:12,257 : INFO : BCP Client : Connected to MPF.
+2026-06-17 11:58:53,521 : INFO : BCP Client : Connected to MPF.
+2026-06-17 12:00:35,858 : INFO : BCP Client : Connected to MPF.
+2026-06-17 12:04:29,149 : INFO : BCP Client : Connected to MPF.
+2026-06-17 12:06:48,324 : INFO : BCP Client : Connected to MPF.
+2026-06-17 12:10:20,630 : INFO : BCP Client : Connected to MPF.
+2026-06-17 12:13:30,729 : INFO : BCP Client : Connected to MPF.
+2026-06-17 12:17:56,829 : INFO : BCP Client : Connected to MPF.
+2026-06-17 12:18:12,965 : INFO : BCP Client : Connected to MPF.
+2026-06-17 12:20:07,253 : INFO : BCP Client : Connected to MPF.
+2026-06-17 13:45:01,641 : INFO : BCP Client : Connected to MPF.
+2026-06-17 13:48:25,127 : INFO : BCP Client : Connected to MPF.
+2026-06-17 13:53:05,713 : INFO : BCP Client : Connected to MPF.
+2026-06-17 13:54:14,308 : INFO : BCP Client : Connected to MPF.
+2026-06-17 14:04:32,404 : INFO : BCP Client : Connected to MPF.
+2026-06-17 14:14:02,028 : INFO : BCP Client : Connected to MPF.
+2026-06-17 14:16:59,990 : INFO : BCP Client : Connected to MPF.
+2026-06-17 14:22:11,647 : INFO : root : MPF Monitor run loop ended.
+2026-06-17 14:22:11,649 : INFO : root : Stopping child threads... (1 remaining)
+2026-06-17 14:22:14,336 : INFO : root : All child threads stopped.

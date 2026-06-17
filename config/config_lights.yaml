@@ -37,3 +37,22 @@ lights:
     number:
     platform_settings:
       polarity: true
+
+
+  cible_heal:
+    type: rgb
+    number:
+    platform_settings:
+      polarity: true 
+
+  cible_ennemi:
+    type: rgb
+    number:
+    platform_settings:
+      polarity: true 
+
+  cible_jukebox:
+    type: rgb
+    number:
+    platform_settings:
+      polarity: true 
