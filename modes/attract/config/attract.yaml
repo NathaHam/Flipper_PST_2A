@@ -2,15 +2,15 @@
 
 mode_settings:
   selectable_items:
+    - last_scores_1p{machine.player1_score and not machine.player2_score}
+    - last_scores_2p{machine.player2_score and not machine.player3_score}
+    - last_scores_3p{machine.player3_score and not machine.player4_score}
+    - last_scores_4p{machine.player4_score}
     - title
     - gameover
     - credits
     - flipdream_logo
     - mpf_logo
-    - last_scores_1p{machine.player1_score and not machine.player2_score}
-    - last_scores_2p{machine.player2_score and not machine.player3_score}
-    - last_scores_3p{machine.player3_score and not machine.player4_score}
-    - last_scores_4p{machine.player4_score}
     - Grand_Champion
     - High_Scores
   next_item_events: s_right_button_active, timer_attract_carousel_timer_complete

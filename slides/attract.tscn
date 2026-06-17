@@ -394,6 +394,7 @@ min_digits = 2
 metadata/_custom_type_script = "uid://bfvhmv2eirpua"
 
 [node name="High_Scores" type="Node2D" parent="MPFCarousel"]
+visible = false
 
 [node name="Meilleur_Score_1" type="Label" parent="MPFCarousel/High_Scores"]
 offset_left = 100.0
