@@ -1,0 +1,89 @@
+[gd_scene load_steps=4 format=3 uid="uid://by2fri47aqq7d"]
+
+[ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_mcm4h"]
+[ext_resource type="Script" uid="uid://bfvhmv2eirpua" path="res://addons/mpf-gmc/classes/mpf_variable.gd" id="2_imace"]
+[ext_resource type="VideoStream" uid="uid://b6c2r46gfko3y" path="res://medias/video/gameplay.ogv" id="2_mmuiy"]
+
+[node name="multibille" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_mcm4h")
+metadata/_custom_type_script = "uid://dru3usokwlhd3"
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+color = Color(0.8156863, 0.41568628, 0.3647059, 1)
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.5, 1.5)
+stream = ExtResource("2_mmuiy")
+autoplay = true
+loop = true
+
+[node name="player_score" type="Label" parent="."]
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+theme_override_constants/outline_size = 30
+theme_override_constants/shadow_outline_size = 50
+theme_override_font_sizes/font_size = 250
+text = "1,234,567"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("2_imace")
+variable_name = "score"
+comma_separate = true
+min_digits = 2
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="HFlowContainer" type="HFlowContainer" parent="."]
+layout_mode = 0
+offset_left = 25.0
+offset_top = 960.0
+offset_right = 725.0
+offset_bottom = 1070.0
+theme_override_constants/h_separation = 30
+
+[node name="player_number" type="Label" parent="HFlowContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_constants/shadow_outline_size = 10
+theme_override_font_sizes/font_size = 80
+text = "Player 1"
+script = ExtResource("2_imace")
+variable_name = "number"
+template_string = "Player %s"
+min_players = 2
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="player_ball" type="Label" parent="HFlowContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_constants/shadow_outline_size = 10
+theme_override_font_sizes/font_size = 80
+text = "Ball 1"
+script = ExtResource("2_imace")
+variable_name = "ball"
+template_string = "Ball %s"
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 268.0
+offset_top = 60.0
+offset_right = 1694.0
+offset_bottom = 415.0
+theme_override_font_sizes/font_size = 260
+text = "MULTIBALL"

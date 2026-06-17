@@ -27,3 +27,14 @@ multiballs:
     enable_events: multi_bumpers
     disable_events: multiballs_bumpers_started
     start_events: multi_bumpers
+
+slide_player:
+  multi_bumpers:
+    multibille:
+      action: play
+
+sound_player:
+  multi_bumpers:
+    multibille:
+      bus: music
+      action: play
