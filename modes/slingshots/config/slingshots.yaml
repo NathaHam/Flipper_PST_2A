@@ -7,7 +7,7 @@ mode:
 
 
 event_player:
-  logicblock_slingshot_count_complete: start_mode_hurryup
+  logicblock_slingshot_count_complete{current_player.Fight_on==0 and current_player.telephone_on==0}: start_mode_hurryup
   mode_hurryup_stopped: mode_base_started
 
 counters:
@@ -16,6 +16,7 @@ counters:
     starting_count: 0
     count_complete_value: 6
     reset_on_complete: true
+    disable_on_complete: false
 
 
 shots:
