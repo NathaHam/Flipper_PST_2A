@@ -35,18 +35,22 @@ coils:
   
   c_left_jet_bumper:
     number: A2-B0-6
+    label: "left_jet_bumper"
     default_pulse_ms: 20
   
   c_right_jet_bumper:
     number: A2-B0-7
+    label: "left_right_bumper"
     default_pulse_ms: 20
   
   c_bottom_jet_bumper:
     number: A2-B1-1
+    label: "bottom_jet_bumper"
     default_pulse_ms: 20
   
   c_jukebox:
     number: A2-B1-2
+    label: "jukebox vuk"
     default_pulse_ms: 40
 
 

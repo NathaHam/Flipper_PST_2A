@@ -484,3 +484,59 @@
 2026-06-17 17:28:57,901 : INFO : EventManager : Event: ======'jukebox_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
 2026-06-17 17:28:57,901 : INFO : EventManager : Event: ======'player_score'====== Args={'value': 40000, 'prev_value': 35000, 'change': 5000, 'player_num': 1, 'source': 'cibles'}
 2026-06-17 17:28:57,968 : INFO : SwitchController : <<<<<<< 's_jukebox' inactive >>>>>>>
+2026-06-17 17:40:54,978 : INFO : Machine : Shutting down...
+2026-06-17 17:40:54,978 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2026-06-17 17:40:54,979 : INFO : EventManager : Event: ======'mode_service_will_stop'====== Args={}
+2026-06-17 17:40:54,979 : INFO : EventManager : Event: ======'mode_service_stopping'====== Args={}
+2026-06-17 17:40:54,981 : INFO : Mode.service : Stopped.
+2026-06-17 17:40:54,981 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-17 17:40:54,981 : INFO : EventManager : Event: ======'mode_service_stopped'====== Args={}
+2026-06-17 17:40:54,981 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'service'}
+2026-06-17 17:40:54,983 : INFO : EventManager : Event: ======'mode_game_will_stop'====== Args={}
+2026-06-17 17:40:54,983 : INFO : EventManager : Event: ======'mode_game_stopping'====== Args={}
+2026-06-17 17:40:54,984 : INFO : EventManager : Event: ======'mode_bumpers_will_stop'====== Args={}
+2026-06-17 17:40:54,984 : INFO : EventManager : Event: ======'mode_bumpers_stopping'====== Args={}
+2026-06-17 17:40:54,984 : INFO : EventManager : Event: ======'mode_base_will_stop'====== Args={}
+2026-06-17 17:40:54,984 : INFO : EventManager : Event: ======'mode_base_stopping'====== Args={}
+2026-06-17 17:40:54,984 : INFO : EventManager : Event: ======'mode_cabines_will_stop'====== Args={}
+2026-06-17 17:40:54,985 : INFO : EventManager : Event: ======'mode_cabines_stopping'====== Args={}
+2026-06-17 17:40:54,985 : INFO : EventManager : Event: ======'mode_multibilles_will_stop'====== Args={}
+2026-06-17 17:40:54,985 : INFO : EventManager : Event: ======'mode_multibilles_stopping'====== Args={}
+2026-06-17 17:40:54,985 : INFO : EventManager : Event: ======'mode_cibles_will_stop'====== Args={}
+2026-06-17 17:40:54,985 : INFO : EventManager : Event: ======'mode_cibles_stopping'====== Args={}
+2026-06-17 17:40:54,985 : INFO : EventManager : Event: ======'mode_slingshots_will_stop'====== Args={}
+2026-06-17 17:40:54,985 : INFO : EventManager : Event: ======'mode_slingshots_stopping'====== Args={}
+2026-06-17 17:40:54,985 : INFO : EventManager : Event: ======'stop_mode_bumpers'====== Args={'priority': 0}
+2026-06-17 17:40:54,985 : INFO : EventManager : Event: ======'stop_mode_slingshots'====== Args={'priority': 0}
+2026-06-17 17:40:54,985 : INFO : EventManager : Event: ======'stop_mode_cibles'====== Args={'priority': 0}
+2026-06-17 17:40:54,986 : INFO : EventManager : Event: ======'stop_mode_cabines'====== Args={'priority': 0}
+2026-06-17 17:40:54,986 : INFO : EventManager : Event: ======'stop_mode_multibilles'====== Args={'priority': 0}
+2026-06-17 17:40:54,986 : INFO : Mode.slingshots : Stopped.
+2026-06-17 17:40:54,986 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-17 17:40:54,986 : INFO : EventManager : Event: ======'mode_slingshots_stopped'====== Args={}
+2026-06-17 17:40:54,986 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'slingshots'}
+2026-06-17 17:40:54,987 : INFO : Mode.cibles : Stopped.
+2026-06-17 17:40:54,987 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-17 17:40:54,988 : INFO : EventManager : Event: ======'mode_cibles_stopped'====== Args={}
+2026-06-17 17:40:54,988 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'cibles'}
+2026-06-17 17:40:54,989 : INFO : Mode.multibilles : Stopped.
+2026-06-17 17:40:54,989 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-17 17:40:54,989 : INFO : EventManager : Event: ======'mode_multibilles_stopped'====== Args={}
+2026-06-17 17:40:54,990 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'multibilles'}
+2026-06-17 17:40:54,990 : INFO : Mode.cabines : Stopped.
+2026-06-17 17:40:54,990 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-17 17:40:54,991 : INFO : EventManager : Event: ======'mode_cabines_stopped'====== Args={}
+2026-06-17 17:40:54,991 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'cabines'}
+2026-06-17 17:40:54,991 : INFO : Mode.base : Stopped.
+2026-06-17 17:40:54,992 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-17 17:40:54,992 : INFO : EventManager : Event: ======'mode_base_stopped'====== Args={}
+2026-06-17 17:40:54,992 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'base'}
+2026-06-17 17:40:54,992 : INFO : Mode.bumpers : Stopped.
+2026-06-17 17:40:54,992 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-17 17:40:54,992 : INFO : EventManager : Event: ======'mode_bumpers_stopped'====== Args={}
+2026-06-17 17:40:54,992 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'bumpers'}
+2026-06-17 17:40:54,993 : INFO : Mode.game : Stopped.
+2026-06-17 17:40:54,993 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-17 17:40:54,993 : INFO : EventManager : Event: ======'mode_game_stopped'====== Args={}
+2026-06-17 17:40:54,993 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'game'}
+2026-06-17 17:40:54,998 : INFO : root : MPF run loop ended.

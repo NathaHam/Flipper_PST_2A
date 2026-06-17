@@ -1,36 +1,38 @@
 events:
   game_ended: 138
-  game_started: 645
+  game_started: 646
 missing_switches:
-  s_bottom_jet: 2
-  s_cabine_1: 18
-  s_cabine_2: 17
-  s_cabine_3: 16
-  s_cabine_4: 16
-  s_door_open: 226
-  s_down_service: 213
-  s_ennemi_fight: 14
-  s_enter_service: 213
-  s_escape_service: 213
-  s_heal_fight: 14
-  s_left_button: 13
-  s_left_inlane: 303
-  s_left_jet: 13
-  s_left_slingshot: 13
-  s_middle_stand_target: 26
-  s_right_button: 13
-  s_right_inlane: 303
-  s_right_jet: 13
-  s_right_slingshot: 13
-  s_start_button: 6
-  s_through_ball_1: 2
-  s_through_ball_2: 2
-  s_through_ball_3: 2
-  s_through_ball_4: 2
-  s_through_ball_5: 2
-  s_through_ball_6: 2
-  s_through_eject: 13
-  s_up_service: 213
+  s_bottom_jet: 3
+  s_cabine_1: 19
+  s_cabine_2: 18
+  s_cabine_3: 17
+  s_cabine_4: 17
+  s_door_open: 227
+  s_down_service: 214
+  s_ennemi_fight: 15
+  s_enter_service: 214
+  s_escape_service: 214
+  s_heal_fight: 15
+  s_jukebox: 1
+  s_left_button: 14
+  s_left_inlane: 304
+  s_left_jet: 14
+  s_left_slingshot: 14
+  s_middle_stand_target: 27
+  s_right_button: 14
+  s_right_inlane: 304
+  s_right_jet: 14
+  s_right_slingshot: 14
+  s_shooter_lane: 1
+  s_start_button: 7
+  s_through_ball_1: 3
+  s_through_ball_2: 3
+  s_through_ball_3: 3
+  s_through_ball_4: 3
+  s_through_ball_5: 3
+  s_through_ball_6: 3
+  s_through_eject: 14
+  s_up_service: 214
 player:
   score:
     average: 1661322
