@@ -1,0 +1,1140 @@
+2026-06-17 15:54:22,107 : INFO : root : Loading config.
+2026-06-17 15:54:22,114 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2026-06-17 15:54:22,115 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\4f7338bc30cf2c233e3c9dded9ab9dcb.mpf_cache
+2026-06-17 15:54:22,301 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\24a639a11fa09fd97da7811b4dba77a8.mpf_cache
+2026-06-17 15:54:22,303 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\724b0e9d68b249d904bd47c677fcbcf2.mpf_cache
+2026-06-17 15:54:22,304 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\24a639a11fa09fd97da7811b4dba77a8.mpf_cache
+2026-06-17 15:54:22,306 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\08dded849c06c97dea46a0a9fd62657d.mpf_cache
+2026-06-17 15:54:22,307 : INFO : Machine : Mission Pinball Framework Core Engine v0.80.0.dev13
+2026-06-17 15:54:22,307 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': False, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2026-06-17-15-54-22-mpf-Secours.log', 'pause': False, 'production': False, 'text_ui': True, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': None, 'syslog_address': None, 'full_logfile_path': 'C:\\Users\\Julie\\OneDrive\\Documents\\ESIEA\\2A_2025_2026\\PST\\machine\\Flipper_PST_2A\\logs\\2026-06-17-15-54-22-mpf-Secours.log'}
+2026-06-17 15:54:22,308 : INFO : Machine : MPF path: C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf
+2026-06-17 15:54:22,308 : INFO : Machine : Machine path: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A
+2026-06-17 15:54:22,308 : INFO : Machine : Platform: win32
+2026-06-17 15:54:22,308 : INFO : Machine : Python executable location: C:\Users\Julie\Desktop\mpf080_env\Scripts\python.exe
+2026-06-17 15:54:22,308 : INFO : Machine : Python version: 3.12.3 (64-bit)
+2026-06-17 15:54:22,310 : INFO : Machine : Initializing MPF...
+2026-06-17 15:54:22,706 : INFO : P-Roc : Connecting to P-ROC
+2026-06-17 15:54:22,808 : INFO : P-Roc : Successfully connected to P-ROC/P3-ROC. Firmware Version: 2. Firmware Revision: 18. Hardware Board ID: 3
+2026-06-17 15:54:22,859 : INFO : EventManager : Event: ======'machine_var_p_roc_version'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2026-06-17 15:54:22,860 : INFO : EventManager : Event: ======'machine_var_p_roc_revision'====== Args={'value': 18, 'prev_value': None, 'change': True}
+2026-06-17 15:54:22,860 : INFO : EventManager : Event: ======'machine_var_p_roc_hardware_version'====== Args={'value': 3, 'prev_value': None, 'change': True}
+2026-06-17 15:54:22,860 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2026-06-17 15:54:22,909 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.2, 'prev_value': None, 'change': True}
+2026-06-17 15:54:22,909 : INFO : EventManager : Event: ======'machine_var_music_volume'====== Args={'value': 1.0, 'prev_value': None, 'change': True}
+2026-06-17 15:54:22,909 : INFO : EventManager : Event: ======'machine_var_player1_score'====== Args={'value': 203000, 'prev_value': None, 'change': True}
+2026-06-17 15:54:22,909 : INFO : EventManager : Event: ======'machine_var_voice_volume'====== Args={'value': 1.0, 'prev_value': None, 'change': True}
+2026-06-17 15:54:22,909 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.80.0.dev13', 'prev_value': None, 'change': True}
+2026-06-17 15:54:22,909 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.80.0.dev13, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2026-06-17 15:54:22,909 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.12.3', 'prev_value': None, 'change': True}
+2026-06-17 15:54:22,961 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-11-10.0.26200-SP0', 'prev_value': None, 'change': True}
+2026-06-17 15:54:22,961 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2026-06-17 15:54:22,961 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '11', 'prev_value': None, 'change': True}
+2026-06-17 15:54:22,961 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26200', 'prev_value': None, 'change': True}
+2026-06-17 15:54:22,962 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2026-06-17 15:54:22,962 : INFO : EventManager : Event: ======'machine_var_log_file_path'====== Args={'value': 'C:\\Users\\Julie\\OneDrive\\Documents\\ESIEA\\2A_2025_2026\\PST\\machine\\Flipper_PST_2A\\logs\\2026-06-17-15-54-22-mpf-Secours.log', 'prev_value': None, 'change': True}
+2026-06-17 15:54:22,962 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2026-06-17 15:54:23,011 : INFO : EventManager : Event: ======'init_phase_2'====== Args={}
+2026-06-17 15:54:23,053 : INFO : ball_device.bd_through : BCH: Initial count: 0
+2026-06-17 15:54:23,053 : INFO : ball_device.bd_through : State: idle
+2026-06-17 15:54:23,054 : INFO : ball_device.bd_plunger : BCH: Initial count: 0
+2026-06-17 15:54:23,054 : INFO : ball_device.bd_plunger : State: idle
+2026-06-17 15:54:23,075 : INFO : EventManager : Event: ======'init_phase_3'====== Args={}
+2026-06-17 15:54:23,078 : INFO : EventManager : Event: ======'init_phase_4'====== Args={}
+2026-06-17 15:54:23,078 : INFO : BallController : Initial balls found: 0
+2026-06-17 15:54:23,079 : INFO : EventManager : Event: ======'machine_var_audits_events_game_ended'====== Args={'value': 137, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,080 : INFO : EventManager : Event: ======'machine_var_audits_events_game_started'====== Args={'value': 629, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,080 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_bottom_jet'====== Args={'value': 82, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,080 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_cabine_1'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,080 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_cabine_2'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,080 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_door_open'====== Args={'value': 210, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,081 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_down_service'====== Args={'value': 197, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,081 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_enter_service'====== Args={'value': 197, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,081 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_escape_service'====== Args={'value': 197, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,081 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_button'====== Args={'value': 26, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,081 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_inlane'====== Args={'value': 287, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,081 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_jet'====== Args={'value': 83, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,081 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_slingshot'====== Args={'value': 99, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,081 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_middle_stand_target'====== Args={'value': 10, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,081 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_inlane'====== Args={'value': 287, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,081 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_jet'====== Args={'value': 33, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,082 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_slingshot'====== Args={'value': 68, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,082 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_start_button'====== Args={'value': 13, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,082 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_1'====== Args={'value': 118, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,082 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_2'====== Args={'value': 118, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,082 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_3'====== Args={'value': 118, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,082 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_4'====== Args={'value': 118, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,082 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_5'====== Args={'value': 66, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,082 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_6'====== Args={'value': 33, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,082 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_eject'====== Args={'value': 118, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,083 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_up_service'====== Args={'value': 197, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,083 : INFO : EventManager : Event: ======'machine_var_audits_player_score'====== Args={'value': {'average': 1673540, 'top': [26019000, 21707000, 16620000, 16601500, 16405000, 14272000, 11159500, 10367000, 10169000, 5354000], 'total': 135}, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,083 : INFO : EventManager : Event: ======'machine_var_audits_shots_bierre_1'====== Args={'value': 136, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,083 : INFO : EventManager : Event: ======'machine_var_audits_shots_bumper_bottom'====== Args={'value': 3484, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,083 : INFO : EventManager : Event: ======'machine_var_audits_shots_bumper_left'====== Args={'value': 456, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,083 : INFO : EventManager : Event: ======'machine_var_audits_shots_bumper_right'====== Args={'value': 205, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,083 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine1'====== Args={'value': 132, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,083 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine2'====== Args={'value': 185, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,083 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine3'====== Args={'value': 106, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,084 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine4'====== Args={'value': 79, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,084 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine_1'====== Args={'value': 77, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,084 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine_2'====== Args={'value': 217517, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,084 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine_3'====== Args={'value': 25075, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,084 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine_4'====== Args={'value': 7979, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,084 : INFO : EventManager : Event: ======'machine_var_audits_shots_cible1'====== Args={'value': 763, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,084 : INFO : EventManager : Event: ======'machine_var_audits_shots_cible2'====== Args={'value': 146, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,084 : INFO : EventManager : Event: ======'machine_var_audits_shots_cible_1'====== Args={'value': 249, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,084 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 82, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,084 : INFO : EventManager : Event: ======'machine_var_audits_shots_ennemi'====== Args={'value': 144, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,085 : INFO : EventManager : Event: ======'machine_var_audits_shots_heal_1'====== Args={'value': 108, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,085 : INFO : EventManager : Event: ======'machine_var_audits_shots_hurryup'====== Args={'value': 60, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,085 : INFO : EventManager : Event: ======'machine_var_audits_shots_hurryup_left'====== Args={'value': 1611, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,085 : INFO : EventManager : Event: ======'machine_var_audits_shots_hurryup_right'====== Args={'value': 1570, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,085 : INFO : EventManager : Event: ======'machine_var_audits_shots_jukebox'====== Args={'value': 144, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,085 : INFO : EventManager : Event: ======'machine_var_audits_shots_left_slingshot'====== Args={'value': 127, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,085 : INFO : EventManager : Event: ======'machine_var_audits_shots_slingshot_left'====== Args={'value': 3598, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,085 : INFO : EventManager : Event: ======'machine_var_audits_shots_slingshot_right'====== Args={'value': 3050, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,085 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 3523, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,086 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cabine_1'====== Args={'value': 135, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,086 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cabine_2'====== Args={'value': 185, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,086 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cabine_3'====== Args={'value': 106, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,086 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cabine_4'====== Args={'value': 79, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,086 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cible_bagarre_1'====== Args={'value': 306, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,086 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cible_fight_1'====== Args={'value': 128, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,086 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_door_open'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,087 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_down_service'====== Args={'value': 20, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,087 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 516, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,087 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_enter_service'====== Args={'value': 155, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,087 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_escape_service'====== Args={'value': 27, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,087 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_heal_bagarre'====== Args={'value': 130, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,087 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_heal_fight'====== Args={'value': 243, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,087 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_jukebox'====== Args={'value': 150, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,087 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_button'====== Args={'value': 2544, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,087 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_inlane'====== Args={'value': 5, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,088 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 456, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,088 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_slingshot'====== Args={'value': 3759, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,088 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_middle_stand_target'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,088 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_button'====== Args={'value': 2500, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,088 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_inlane'====== Args={'value': 5, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,088 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 206, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,088 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_slingshot'====== Args={'value': 3109, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,088 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_shooter_lane'====== Args={'value': 531, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,088 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_start_button'====== Args={'value': 539, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,089 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_1'====== Args={'value': 418, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,089 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_2'====== Args={'value': 326, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,089 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_3'====== Args={'value': 325, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,089 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_4'====== Args={'value': 326, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,089 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_5'====== Args={'value': 331, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,089 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_6'====== Args={'value': 661, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,089 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_eject'====== Args={'value': 349, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,089 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_up_service'====== Args={'value': 48, 'prev_value': None, 'change': True}
+2026-06-17 15:54:23,090 : INFO : EventManager : Event: ======'init_phase_5'====== Args={}
+2026-06-17 15:54:23,135 : INFO : EventManager : Event: ======'init_done'====== Args={}
+2026-06-17 15:54:23,137 : INFO : EventManager : Event: ======'machine_reset_phase_1'====== Args={}
+2026-06-17 15:54:23,137 : INFO : EventManager : Event: ======'machine_reset_phase_2'====== Args={}
+2026-06-17 15:54:23,137 : INFO : EventManager : Event: ======'machine_reset_phase_3'====== Args={}
+2026-06-17 15:54:23,137 : INFO : EventManager : Event: ======'reset_complete'====== Args={}
+2026-06-17 15:54:23,137 : INFO : EventManager : Event: ======'mode_attract_will_start'====== Args={}
+2026-06-17 15:54:23,138 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:54:23,138 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:54:23,138 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:54:23,139 : INFO : EventManager : Event: ======'mode_attract_starting'====== Args={}
+2026-06-17 15:54:23,139 : INFO : Mode.attract : Started. Priority: 10
+2026-06-17 15:54:23,139 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-17 15:54:23,139 : INFO : EventManager : Event: ======'mode_attract_started'====== Args={}
+2026-06-17 15:54:23,139 : INFO : EventManager : Event: ======'collecting_balls_complete'====== Args={}
+2026-06-17 15:54:23,140 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': None, 'item': 'title'}
+2026-06-17 15:54:23,140 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:54:23,173 : INFO : Machine : Starting the main run loop with active modes: [<Mode.attract>]
+2026-06-17 15:54:28,127 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:54:28,127 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:54:28,127 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:54:28,127 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:54:28,127 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'gameover'}
+2026-06-17 15:54:28,128 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:54:28,128 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:54:28,128 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:54:29,576 : INFO : SwitchController : <<<<<<< 's_through_ball_6' active >>>>>>>
+2026-06-17 15:54:29,621 : INFO : SwitchController : <<<<<<< 's_through_ball_6' inactive >>>>>>>
+2026-06-17 15:54:29,669 : INFO : SwitchController : <<<<<<< 's_through_ball_5' active >>>>>>>
+2026-06-17 15:54:29,715 : INFO : SwitchController : <<<<<<< 's_through_ball_5' inactive >>>>>>>
+2026-06-17 15:54:29,760 : INFO : SwitchController : <<<<<<< 's_through_ball_4' active >>>>>>>
+2026-06-17 15:54:29,807 : INFO : SwitchController : <<<<<<< 's_through_ball_4' inactive >>>>>>>
+2026-06-17 15:54:29,827 : INFO : SwitchController : <<<<<<< 's_through_ball_3' active >>>>>>>
+2026-06-17 15:54:29,856 : INFO : SwitchController : <<<<<<< 's_through_ball_3' inactive >>>>>>>
+2026-06-17 15:54:29,899 : INFO : SwitchController : <<<<<<< 's_through_ball_2' active >>>>>>>
+2026-06-17 15:54:29,931 : INFO : SwitchController : <<<<<<< 's_through_ball_2' inactive >>>>>>>
+2026-06-17 15:54:29,951 : INFO : SwitchController : <<<<<<< 's_through_ball_1' active >>>>>>>
+2026-06-17 15:54:29,952 : INFO : SwitchController : <<<<<<< 's_through_ball_6' active >>>>>>>
+2026-06-17 15:54:30,009 : INFO : SwitchController : <<<<<<< 's_through_ball_6' inactive >>>>>>>
+2026-06-17 15:54:30,056 : INFO : SwitchController : <<<<<<< 's_through_ball_5' active >>>>>>>
+2026-06-17 15:54:30,103 : INFO : SwitchController : <<<<<<< 's_through_ball_5' inactive >>>>>>>
+2026-06-17 15:54:30,122 : INFO : SwitchController : <<<<<<< 's_through_ball_4' active >>>>>>>
+2026-06-17 15:54:30,166 : INFO : SwitchController : <<<<<<< 's_through_ball_4' inactive >>>>>>>
+2026-06-17 15:54:30,186 : INFO : SwitchController : <<<<<<< 's_through_ball_3' active >>>>>>>
+2026-06-17 15:54:30,244 : INFO : SwitchController : <<<<<<< 's_through_ball_3' inactive >>>>>>>
+2026-06-17 15:54:30,291 : INFO : SwitchController : <<<<<<< 's_through_ball_2' active >>>>>>>
+2026-06-17 15:54:30,786 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_count_changed'====== Args={'balls': 2}
+2026-06-17 15:54:30,787 : INFO : ball_device.bd_through : Received unexpected ball
+2026-06-17 15:54:30,787 : INFO : EventManager : Event: ======'balldevice_captured_from_playfield'====== Args={'balls': 1}
+2026-06-17 15:54:30,787 : INFO : EventManager : Event: ======'sw_playfield_active'====== Args={'balls': 1}
+2026-06-17 15:54:30,787 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': None}
+2026-06-17 15:54:30,788 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-17 15:54:30,788 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': -1, 'change': -1}
+2026-06-17 15:54:30,788 : INFO : EventManager : Event: ======'balldevice_playfield_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'device': <playfield.playfield>}
+2026-06-17 15:54:30,788 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 0, 'change': 1}
+2026-06-17 15:54:30,788 : INFO : BallController : Found a new ball which was captured from playfield. Known balls: 1
+2026-06-17 15:54:30,789 : INFO : EventManager : Event: ======'found_new_ball'====== Args={}
+2026-06-17 15:54:30,789 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'new_available_balls': 1, 'device': <ball_device.bd_through>}
+2026-06-17 15:54:30,789 : INFO : EventManager : Event: ======'ball_drain'====== Args={'device': <ball_device.bd_through>, 'balls': 1}
+2026-06-17 15:54:30,789 : INFO : EventManager : Event: ======'balldevice_balls_available'====== Args={}
+2026-06-17 15:54:30,789 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_entered'====== Args={'new_balls': 1, 'device': <ball_device.bd_through>}
+2026-06-17 15:54:30,789 : INFO : ball_device.bd_through : Received unexpected ball
+2026-06-17 15:54:30,789 : INFO : EventManager : Event: ======'balldevice_captured_from_playfield'====== Args={'balls': 1}
+2026-06-17 15:54:30,789 : INFO : EventManager : Event: ======'sw_playfield_active'====== Args={'balls': 1}
+2026-06-17 15:54:30,789 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': None}
+2026-06-17 15:54:30,789 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-17 15:54:30,789 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': -1, 'change': -1}
+2026-06-17 15:54:30,789 : INFO : EventManager : Event: ======'balldevice_playfield_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'device': <playfield.playfield>}
+2026-06-17 15:54:30,790 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 0, 'change': 1}
+2026-06-17 15:54:30,790 : INFO : BallController : Found a new ball which was captured from playfield. Known balls: 2
+2026-06-17 15:54:30,790 : INFO : EventManager : Event: ======'found_new_ball'====== Args={}
+2026-06-17 15:54:30,790 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'new_available_balls': 1, 'device': <ball_device.bd_through>}
+2026-06-17 15:54:30,790 : INFO : EventManager : Event: ======'ball_drain'====== Args={'device': <ball_device.bd_through>, 'balls': 1}
+2026-06-17 15:54:30,790 : INFO : EventManager : Event: ======'balldevice_balls_available'====== Args={}
+2026-06-17 15:54:30,790 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_entered'====== Args={'new_balls': 1, 'device': <ball_device.bd_through>}
+2026-06-17 15:54:31,499 : INFO : SwitchController : <<<<<<< 's_through_ball_6' active >>>>>>>
+2026-06-17 15:54:31,530 : INFO : SwitchController : <<<<<<< 's_through_ball_6' inactive >>>>>>>
+2026-06-17 15:54:31,585 : INFO : SwitchController : <<<<<<< 's_through_ball_5' active >>>>>>>
+2026-06-17 15:54:31,633 : INFO : SwitchController : <<<<<<< 's_through_ball_5' inactive >>>>>>>
+2026-06-17 15:54:31,678 : INFO : SwitchController : <<<<<<< 's_through_ball_4' active >>>>>>>
+2026-06-17 15:54:31,710 : INFO : SwitchController : <<<<<<< 's_through_ball_4' inactive >>>>>>>
+2026-06-17 15:54:31,758 : INFO : SwitchController : <<<<<<< 's_through_ball_3' active >>>>>>>
+2026-06-17 15:54:32,257 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_count_changed'====== Args={'balls': 3}
+2026-06-17 15:54:32,258 : INFO : ball_device.bd_through : Received unexpected ball
+2026-06-17 15:54:32,258 : INFO : EventManager : Event: ======'balldevice_captured_from_playfield'====== Args={'balls': 1}
+2026-06-17 15:54:32,258 : INFO : EventManager : Event: ======'sw_playfield_active'====== Args={'balls': 1}
+2026-06-17 15:54:32,258 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': None}
+2026-06-17 15:54:32,258 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-17 15:54:32,259 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': -1, 'change': -1}
+2026-06-17 15:54:32,259 : INFO : EventManager : Event: ======'balldevice_playfield_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'device': <playfield.playfield>}
+2026-06-17 15:54:32,259 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 0, 'change': 1}
+2026-06-17 15:54:32,259 : INFO : BallController : Found a new ball which was captured from playfield. Known balls: 3
+2026-06-17 15:54:32,259 : INFO : EventManager : Event: ======'found_new_ball'====== Args={}
+2026-06-17 15:54:32,259 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'new_available_balls': 1, 'device': <ball_device.bd_through>}
+2026-06-17 15:54:32,259 : INFO : EventManager : Event: ======'ball_drain'====== Args={'device': <ball_device.bd_through>, 'balls': 1}
+2026-06-17 15:54:32,259 : INFO : EventManager : Event: ======'balldevice_balls_available'====== Args={}
+2026-06-17 15:54:32,259 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_entered'====== Args={'new_balls': 1, 'device': <ball_device.bd_through>}
+2026-06-17 15:54:32,678 : INFO : SwitchController : <<<<<<< 's_through_ball_6' active >>>>>>>
+2026-06-17 15:54:32,742 : INFO : SwitchController : <<<<<<< 's_through_ball_6' inactive >>>>>>>
+2026-06-17 15:54:32,787 : INFO : SwitchController : <<<<<<< 's_through_ball_5' active >>>>>>>
+2026-06-17 15:54:32,835 : INFO : SwitchController : <<<<<<< 's_through_ball_5' inactive >>>>>>>
+2026-06-17 15:54:32,866 : INFO : SwitchController : <<<<<<< 's_through_ball_4' active >>>>>>>
+2026-06-17 15:54:33,134 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:54:33,134 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:54:33,135 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:54:33,135 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:54:33,136 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'credits'}
+2026-06-17 15:54:33,136 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:54:33,136 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:54:33,137 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:54:33,368 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_count_changed'====== Args={'balls': 4}
+2026-06-17 15:54:33,368 : INFO : ball_device.bd_through : Received unexpected ball
+2026-06-17 15:54:33,369 : INFO : EventManager : Event: ======'balldevice_captured_from_playfield'====== Args={'balls': 1}
+2026-06-17 15:54:33,369 : INFO : EventManager : Event: ======'sw_playfield_active'====== Args={'balls': 1}
+2026-06-17 15:54:33,369 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': None}
+2026-06-17 15:54:33,369 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-17 15:54:33,369 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': -1, 'change': -1}
+2026-06-17 15:54:33,369 : INFO : EventManager : Event: ======'balldevice_playfield_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'device': <playfield.playfield>}
+2026-06-17 15:54:33,370 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 0, 'change': 1}
+2026-06-17 15:54:33,370 : INFO : BallController : Found a new ball which was captured from playfield. Known balls: 4
+2026-06-17 15:54:33,370 : INFO : EventManager : Event: ======'found_new_ball'====== Args={}
+2026-06-17 15:54:33,370 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'new_available_balls': 1, 'device': <ball_device.bd_through>}
+2026-06-17 15:54:33,370 : INFO : EventManager : Event: ======'ball_drain'====== Args={'device': <ball_device.bd_through>, 'balls': 1}
+2026-06-17 15:54:33,370 : INFO : EventManager : Event: ======'balldevice_balls_available'====== Args={}
+2026-06-17 15:54:33,371 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_entered'====== Args={'new_balls': 1, 'device': <ball_device.bd_through>}
+2026-06-17 15:54:33,794 : INFO : SwitchController : <<<<<<< 's_through_ball_6' active >>>>>>>
+2026-06-17 15:54:33,842 : INFO : SwitchController : <<<<<<< 's_through_ball_6' inactive >>>>>>>
+2026-06-17 15:54:33,888 : INFO : SwitchController : <<<<<<< 's_through_ball_5' active >>>>>>>
+2026-06-17 15:54:34,388 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_count_changed'====== Args={'balls': 5}
+2026-06-17 15:54:34,389 : INFO : ball_device.bd_through : Received unexpected ball
+2026-06-17 15:54:34,389 : INFO : EventManager : Event: ======'balldevice_captured_from_playfield'====== Args={'balls': 1}
+2026-06-17 15:54:34,389 : INFO : EventManager : Event: ======'sw_playfield_active'====== Args={'balls': 1}
+2026-06-17 15:54:34,389 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': None}
+2026-06-17 15:54:34,389 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-17 15:54:34,389 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': -1, 'change': -1}
+2026-06-17 15:54:34,390 : INFO : EventManager : Event: ======'balldevice_playfield_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'device': <playfield.playfield>}
+2026-06-17 15:54:34,390 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 0, 'change': 1}
+2026-06-17 15:54:34,390 : INFO : BallController : Found a new ball which was captured from playfield. Known balls: 5
+2026-06-17 15:54:34,390 : INFO : EventManager : Event: ======'found_new_ball'====== Args={}
+2026-06-17 15:54:34,390 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'new_available_balls': 1, 'device': <ball_device.bd_through>}
+2026-06-17 15:54:34,390 : INFO : EventManager : Event: ======'ball_drain'====== Args={'device': <ball_device.bd_through>, 'balls': 1}
+2026-06-17 15:54:34,392 : INFO : EventManager : Event: ======'balldevice_balls_available'====== Args={}
+2026-06-17 15:54:34,392 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_entered'====== Args={'new_balls': 1, 'device': <ball_device.bd_through>}
+2026-06-17 15:54:34,843 : INFO : SwitchController : <<<<<<< 's_through_ball_6' active >>>>>>>
+2026-06-17 15:54:35,359 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_count_changed'====== Args={'balls': 6}
+2026-06-17 15:54:35,359 : INFO : ball_device.bd_through : Received unexpected ball
+2026-06-17 15:54:35,359 : INFO : EventManager : Event: ======'balldevice_captured_from_playfield'====== Args={'balls': 1}
+2026-06-17 15:54:35,359 : INFO : EventManager : Event: ======'sw_playfield_active'====== Args={'balls': 1}
+2026-06-17 15:54:35,359 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': None}
+2026-06-17 15:54:35,359 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-17 15:54:35,360 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': -1, 'change': -1}
+2026-06-17 15:54:35,360 : INFO : EventManager : Event: ======'balldevice_playfield_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'device': <playfield.playfield>}
+2026-06-17 15:54:35,361 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 0, 'change': 1}
+2026-06-17 15:54:35,361 : INFO : BallController : Found a new ball which was captured from playfield. Known balls: 6
+2026-06-17 15:54:35,361 : INFO : EventManager : Event: ======'found_new_ball'====== Args={}
+2026-06-17 15:54:35,362 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'new_available_balls': 1, 'device': <ball_device.bd_through>}
+2026-06-17 15:54:35,362 : INFO : EventManager : Event: ======'ball_drain'====== Args={'device': <ball_device.bd_through>, 'balls': 1}
+2026-06-17 15:54:35,362 : INFO : EventManager : Event: ======'balldevice_balls_available'====== Args={}
+2026-06-17 15:54:35,362 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_entered'====== Args={'new_balls': 1, 'device': <ball_device.bd_through>}
+2026-06-17 15:54:36,864 : INFO : SwitchController : <<<<<<< 's_start_button' active >>>>>>>
+2026-06-17 15:54:36,958 : INFO : SwitchController : <<<<<<< 's_start_button' inactive >>>>>>>
+2026-06-17 15:54:36,958 : INFO : EventManager : Event: ======'request_to_start_game'====== Args={}
+2026-06-17 15:54:36,959 : INFO : EventManager : Event: ======'game_start'====== Args={'buttons': [], 'hold_time': 0.09400000000005093}
+2026-06-17 15:54:36,959 : INFO : EventManager : Event: ======'mode_game_will_start'====== Args={'buttons': [], 'hold_time': 0.09400000000005093}
+2026-06-17 15:54:36,960 : INFO : EventManager : Event: ======'mode_game_starting'====== Args={'buttons': [], 'hold_time': 0.09400000000005093}
+2026-06-17 15:54:36,960 : INFO : EventManager : Event: ======'mode_attract_will_stop'====== Args={}
+2026-06-17 15:54:36,961 : INFO : EventManager : Event: ======'mode_attract_stopping'====== Args={}
+2026-06-17 15:54:36,961 : INFO : Mode.attract : Stopped.
+2026-06-17 15:54:36,961 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-17 15:54:36,961 : INFO : EventManager : Event: ======'mode_attract_stopped'====== Args={}
+2026-06-17 15:54:36,961 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'attract'}
+2026-06-17 15:54:36,961 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:54:36,962 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:54:36,962 : INFO : Mode.game : Started. Priority: 20
+2026-06-17 15:54:36,962 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-17 15:54:36,962 : INFO : EventManager : Event: ======'mode_game_started'====== Args={'buttons': [], 'hold_time': 0.09400000000005093}
+2026-06-17 15:54:36,968 : INFO : EventManager : Event: ======'game_will_start'====== Args={}
+2026-06-17 15:54:36,968 : INFO : EventManager : Event: ======'game_starting'====== Args={'game': <Mode.game>}
+2026-06-17 15:54:36,969 : INFO : EventManager : Unordered handler for class <Auditor> on event game_ended with priority 1. Handlers: [RegisteredHandler(callback=<bound method Auditor.disable of <Auditor>>, priority=1, kwargs={}, key=UUID('a734368a-7b91-4c96-b9c7-f87c99f86902'), condition=None, blocking_facility=None), RegisteredHandler(callback=<bound method Auditor._save_audits of <Auditor>>, priority=1, kwargs={}, key=UUID('8aeaea95-d5f8-4a88-abc5-c6f4ed3061a7'), condition=None, blocking_facility=None)]. The order of those handlers is not defined and they will be executed in random order. This might lead to race conditions and potential bugs.
+2026-06-17 15:54:36,970 : INFO : EventManager : Event: ======'player_add_request'====== Args={}
+2026-06-17 15:54:36,970 : INFO : EventManager : Event: ======'player_will_add'====== Args={'number': 1}
+2026-06-17 15:54:36,970 : INFO : EventManager : Event: ======'player_adding'====== Args={'player': <Player 1>, 'number': 1}
+2026-06-17 15:54:36,970 : INFO : EventManager : Event: ======'player_added'====== Args={'player': <Player 1>, 'num': 1}
+2026-06-17 15:54:36,970 : INFO : Mode.game : Player added successfully. Total players: 1
+2026-06-17 15:54:36,971 : INFO : EventManager : Event: ======'player_index'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-06-17 15:54:36,971 : INFO : EventManager : Event: ======'player_number'====== Args={'value': 1, 'prev_value': 1, 'change': 0, 'player_num': 1}
+2026-06-17 15:54:36,971 : INFO : EventManager : Event: ======'player_bumpers_bonus'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-06-17 15:54:36,971 : INFO : EventManager : Event: ======'player_nb_hits_heal'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-06-17 15:54:36,971 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-06-17 15:54:36,971 : INFO : EventManager : Event: ======'player_HP_ennemi'====== Args={'value': 5, 'prev_value': 5, 'change': 0, 'player_num': 1}
+2026-06-17 15:54:36,971 : INFO : EventManager : Event: ======'player_HP_joueur'====== Args={'value': 5, 'prev_value': 5, 'change': 0, 'player_num': 1}
+2026-06-17 15:54:36,971 : INFO : EventManager : Event: ======'player_Fight_on'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-06-17 15:54:36,971 : INFO : EventManager : Event: ======'player_cabine_active'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-06-17 15:54:36,971 : INFO : EventManager : Event: ======'player_nb_decroche'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-06-17 15:54:36,971 : INFO : EventManager : Event: ======'player_nb_points_telephone'====== Args={'value': 1000000, 'prev_value': 1000000, 'change': 0, 'player_num': 1}
+2026-06-17 15:54:36,971 : INFO : EventManager : Event: ======'player_nb_hits_bumper'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-06-17 15:54:36,971 : INFO : EventManager : Event: ======'player_current_caroussel_item'====== Args={'value': 'fight', 'prev_value': 'fight', 'change': False, 'player_num': 1}
+2026-06-17 15:54:36,971 : INFO : EventManager : Event: ======'player_score'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-06-17 15:54:36,973 : INFO : EventManager : Event: ======'game_started'====== Args={}
+2026-06-17 15:54:36,990 : INFO : EventManager : Event: ======'player_turn_will_start'====== Args={'player': <Player 1>, 'number': 1}
+2026-06-17 15:54:36,990 : INFO : EventManager : Event: ======'player_turn_starting'====== Args={'player': <Player 1>, 'number': 1}
+2026-06-17 15:54:36,991 : INFO : EventManager : Event: ======'player_ball'====== Args={'value': 1, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-17 15:54:36,991 : INFO : EventManager : Event: ======'player_turn_started'====== Args={'player': <Player 1>, 'number': 1}
+2026-06-17 15:54:36,992 : INFO : EventManager : Event: ======'ball_will_start'====== Args={'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-06-17 15:54:36,996 : INFO : EventManager : Event: ======'ball_starting'====== Args={'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-06-17 15:54:36,996 : INFO : EventManager : Event: ======'balls_in_play'====== Args={'balls': 1}
+2026-06-17 15:54:36,996 : INFO : EventManager : Event: ======'ball_started'====== Args={'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-06-17 15:54:37,015 : INFO : EventManager : Event: ======'single_player_ball_started'====== Args={}
+2026-06-17 15:54:37,015 : INFO : EventManager : Event: ======'ball_start_target'====== Args={'target': 'playfield'}
+2026-06-17 15:54:37,015 : INFO : ball_device.bd_plunger : Setting up player-controlled eject. Balls: 1, Target: <playfield.playfield>, player_controlled_eject_event: None
+2026-06-17 15:54:37,015 : INFO : EventManager : Event: ======'balldevice_balls_available'====== Args={}
+2026-06-17 15:54:37,016 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-06-17 15:54:37,016 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 0}
+2026-06-17 15:54:37,016 : INFO : ball_device.bd_plunger : State: waiting_for_ball
+2026-06-17 15:54:37,016 : INFO : ball_device.bd_through : State: ejecting
+2026-06-17 15:54:37,017 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-06-17 15:54:37,017 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 0}
+2026-06-17 15:54:37,018 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-06-17 15:54:37,018 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-17 15:54:37,068 : INFO : SwitchController : <<<<<<< 's_through_eject' active >>>>>>>
+2026-06-17 15:54:37,068 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_eject'====== Args={'value': 350, 'prev_value': 349, 'change': 1}
+2026-06-17 15:54:37,069 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_through_ball_1 from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-17 15:54:37,089 : INFO : SwitchController : <<<<<<< 's_through_eject' inactive >>>>>>>
+2026-06-17 15:54:37,089 : INFO : SwitchController : <<<<<<< 's_through_ball_1' inactive >>>>>>>
+2026-06-17 15:54:37,096 : INFO : ball_device.bd_through : State: ball_left
+2026-06-17 15:54:37,096 : INFO : ball_device.bd_through : Ball left
+2026-06-17 15:54:37,096 : INFO : ball_device.bd_through : Wait for confirm with timeout 0.5
+2026-06-17 15:54:37,209 : INFO : SwitchController : <<<<<<< 's_through_ball_2' inactive >>>>>>>
+2026-06-17 15:54:37,209 : INFO : SwitchController : <<<<<<< 's_through_ball_3' inactive >>>>>>>
+2026-06-17 15:54:37,209 : INFO : SwitchController : <<<<<<< 's_through_ball_4' inactive >>>>>>>
+2026-06-17 15:54:37,209 : INFO : SwitchController : <<<<<<< 's_through_ball_6' inactive >>>>>>>
+2026-06-17 15:54:37,256 : INFO : SwitchController : <<<<<<< 's_through_ball_5' inactive >>>>>>>
+2026-06-17 15:54:37,276 : INFO : SwitchController : <<<<<<< 's_through_ball_1' active >>>>>>>
+2026-06-17 15:54:37,276 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_1'====== Args={'value': 419, 'prev_value': 418, 'change': 1}
+2026-06-17 15:54:37,308 : INFO : SwitchController : <<<<<<< 's_through_ball_2' active >>>>>>>
+2026-06-17 15:54:37,309 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_2'====== Args={'value': 327, 'prev_value': 326, 'change': 1}
+2026-06-17 15:54:37,309 : INFO : SwitchController : <<<<<<< 's_through_ball_3' active >>>>>>>
+2026-06-17 15:54:37,309 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_3'====== Args={'value': 326, 'prev_value': 325, 'change': 1}
+2026-06-17 15:54:37,341 : INFO : SwitchController : <<<<<<< 's_through_ball_4' active >>>>>>>
+2026-06-17 15:54:37,341 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_4'====== Args={'value': 327, 'prev_value': 326, 'change': 1}
+2026-06-17 15:54:37,341 : INFO : SwitchController : <<<<<<< 's_through_ball_5' active >>>>>>>
+2026-06-17 15:54:37,342 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_5'====== Args={'value': 332, 'prev_value': 331, 'change': 1}
+2026-06-17 15:54:37,583 : INFO : ball_device.bd_through : State: failed_confirm
+2026-06-17 15:54:37,583 : INFO : ball_device.bd_through : Got timeout (0.5s) before confirm from <ball_device.bd_plunger>
+2026-06-17 15:54:37,584 : INFO : ball_device.bd_plunger : Expecting incoming ball which may skip the device.
+2026-06-17 15:54:37,584 : INFO : EventManager : Event: ======'balldevice_bd_plunger_ejecting_ball'====== Args={'balls': 1, 'target': <playfield.playfield>, 'source': <ball_device.bd_plunger>, 'mechanical_eject': False, 'num_attempts': 1}
+2026-06-17 15:54:37,585 : INFO : SwitchController : <<<<<<< 's_shooter_lane' active >>>>>>>
+2026-06-17 15:54:37,585 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_shooter_lane'====== Args={'value': 532, 'prev_value': 531, 'change': 1}
+2026-06-17 15:54:38,084 : INFO : ball_device.bd_plunger : Got confirm for skipping ball.
+2026-06-17 15:54:38,084 : INFO : ball_device.bd_plunger : Eject successful
+2026-06-17 15:54:38,084 : INFO : EventManager : Event: ======'balldevice_bd_plunger_ball_eject_success'====== Args={'balls': 1, 'target': <playfield.playfield>}
+2026-06-17 15:54:38,084 : INFO : EventManager : Event: ======'balldevice_playfield_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'device': <playfield.playfield>}
+2026-06-17 15:54:38,085 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 1, 'change': 1}
+2026-06-17 15:54:38,085 : INFO : ball_device.bd_plunger : State: idle
+2026-06-17 15:54:38,085 : INFO : EventManager : Event: ======'balldevice_bd_plunger_ball_count_changed'====== Args={'balls': 1}
+2026-06-17 15:54:38,085 : INFO : ball_device.bd_plunger : Received unexpected ball
+2026-06-17 15:54:38,085 : INFO : EventManager : Event: ======'balldevice_captured_from_playfield'====== Args={'balls': 1}
+2026-06-17 15:54:38,085 : INFO : EventManager : Event: ======'sw_playfield_active'====== Args={'balls': 1}
+2026-06-17 15:54:38,086 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 0, 'change': -1}
+2026-06-17 15:54:38,086 : INFO : EventManager : Event: ======'balldevice_bd_plunger_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'new_available_balls': 1, 'device': <ball_device.bd_plunger>}
+2026-06-17 15:54:38,086 : INFO : ball_device.bd_through : Eject successful
+2026-06-17 15:54:38,086 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_success'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>}
+2026-06-17 15:54:38,086 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_count_changed'====== Args={'balls': 5}
+2026-06-17 15:54:38,086 : INFO : ball_device.bd_through : State: idle
+2026-06-17 15:54:38,086 : INFO : ball_device.bd_plunger : Ejecting 1 unexpected balls using path deque([<ball_device.bd_plunger>, <playfield.playfield>])
+2026-06-17 15:54:38,087 : INFO : EventManager : Event: ======'balldevice_balls_available'====== Args={}
+2026-06-17 15:54:38,087 : INFO : EventManager : Event: ======'balldevice_balls_available'====== Args={}
+2026-06-17 15:54:38,087 : INFO : EventManager : Event: ======'balldevice_bd_plunger_ball_entered'====== Args={'new_balls': 1, 'device': <ball_device.bd_plunger>}
+2026-06-17 15:54:38,087 : INFO : ball_device.bd_plunger : State: waiting_for_target_ready
+2026-06-17 15:54:38,087 : INFO : EventManager : Event: ======'balldevice_bd_plunger_ball_eject_attempt'====== Args={'balls': 1, 'target': <playfield.playfield>, 'source': <ball_device.bd_plunger>, 'mechanical_eject': False, 'num_attempts': 0}
+2026-06-17 15:54:38,088 : INFO : ball_device.bd_plunger : State: ejecting
+2026-06-17 15:54:38,088 : INFO : ball_device.bd_plunger : Ejecting ball to <playfield.playfield>
+2026-06-17 15:54:38,088 : INFO : EventManager : Event: ======'balldevice_bd_plunger_ejecting_ball'====== Args={'balls': 1, 'target': <playfield.playfield>, 'source': <ball_device.bd_plunger>, 'mechanical_eject': False, 'num_attempts': 0}
+2026-06-17 15:54:38,088 : INFO : ball_device.bd_plunger : Wait for ball to leave device
+2026-06-17 15:54:38,088 : INFO : coil.c_auto_launch : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-17 15:54:38,133 : INFO : SwitchController : <<<<<<< 's_shooter_lane' inactive >>>>>>>
+2026-06-17 15:54:38,159 : INFO : ball_device.bd_plunger : State: ball_left
+2026-06-17 15:54:38,159 : INFO : ball_device.bd_plunger : Ball left
+2026-06-17 15:54:38,159 : INFO : ball_device.bd_plunger : Wait for confirm with timeout 0.5
+2026-06-17 15:54:38,668 : INFO : ball_device.bd_plunger : State: failed_confirm
+2026-06-17 15:54:38,668 : INFO : ball_device.bd_plunger : Got timeout (0.5s) before confirm from <playfield.playfield>
+2026-06-17 15:54:38,763 : INFO : ball_device.bd_plunger : Confirming eject because target is playfield and ball did not return.
+2026-06-17 15:54:38,763 : INFO : ball_device.bd_plunger : Eject successful
+2026-06-17 15:54:38,763 : INFO : EventManager : Event: ======'balldevice_bd_plunger_ball_eject_success'====== Args={'balls': 1, 'target': <playfield.playfield>}
+2026-06-17 15:54:38,763 : INFO : EventManager : Event: ======'balldevice_playfield_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'device': <playfield.playfield>}
+2026-06-17 15:54:38,763 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 1, 'change': 1}
+2026-06-17 15:54:38,764 : INFO : EventManager : Event: ======'balldevice_bd_plunger_ball_count_changed'====== Args={'balls': 0}
+2026-06-17 15:54:38,764 : INFO : ball_device.bd_plunger : State: idle
+2026-06-17 15:54:41,296 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2026-06-17 15:54:41,296 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_button'====== Args={'value': 2545, 'prev_value': 2544, 'change': 1}
+2026-06-17 15:54:41,389 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2026-06-17 15:54:41,464 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2026-06-17 15:54:41,465 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_button'====== Args={'value': 2501, 'prev_value': 2500, 'change': 1}
+2026-06-17 15:54:41,624 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2026-06-17 15:55:34,114 : INFO : SwitchController : <<<<<<< 's_left_slingshot' active >>>>>>>
+2026-06-17 15:55:34,115 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_slingshot'====== Args={'value': 3760, 'prev_value': 3759, 'change': 1}
+2026-06-17 15:55:34,138 : INFO : SwitchController : <<<<<<< 's_left_slingshot' inactive >>>>>>>
+2026-06-17 15:55:34,224 : INFO : SwitchController : <<<<<<< 's_left_slingshot' active >>>>>>>
+2026-06-17 15:55:34,224 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_slingshot'====== Args={'value': 3761, 'prev_value': 3760, 'change': 1}
+2026-06-17 15:55:34,245 : INFO : SwitchController : <<<<<<< 's_left_slingshot' inactive >>>>>>>
+2026-06-17 15:55:34,837 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_slingshot from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-17 15:55:35,441 : INFO : SwitchController : <<<<<<< 's_left_slingshot' active >>>>>>>
+2026-06-17 15:55:35,442 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_slingshot'====== Args={'value': 3762, 'prev_value': 3761, 'change': 1}
+2026-06-17 15:55:35,475 : INFO : SwitchController : <<<<<<< 's_left_slingshot' inactive >>>>>>>
+2026-06-17 15:55:35,678 : INFO : SwitchController : <<<<<<< 's_left_slingshot' active >>>>>>>
+2026-06-17 15:55:35,678 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_slingshot'====== Args={'value': 3763, 'prev_value': 3762, 'change': 1}
+2026-06-17 15:55:35,703 : INFO : SwitchController : <<<<<<< 's_left_slingshot' inactive >>>>>>>
+2026-06-17 15:55:46,238 : INFO : SwitchController : <<<<<<< 's_right_slingshot' active >>>>>>>
+2026-06-17 15:55:46,238 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_slingshot'====== Args={'value': 3110, 'prev_value': 3109, 'change': 1}
+2026-06-17 15:55:46,238 : INFO : SwitchController : <<<<<<< 's_right_slingshot' inactive >>>>>>>
+2026-06-17 15:55:46,645 : INFO : SwitchController : <<<<<<< 's_right_slingshot' active >>>>>>>
+2026-06-17 15:55:46,646 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_slingshot'====== Args={'value': 3111, 'prev_value': 3110, 'change': 1}
+2026-06-17 15:55:46,669 : INFO : SwitchController : <<<<<<< 's_right_slingshot' inactive >>>>>>>
+2026-06-17 15:55:46,959 : INFO : SwitchController : <<<<<<< 's_right_slingshot' active >>>>>>>
+2026-06-17 15:55:46,960 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_slingshot'====== Args={'value': 3112, 'prev_value': 3111, 'change': 1}
+2026-06-17 15:55:46,986 : INFO : SwitchController : <<<<<<< 's_right_slingshot' inactive >>>>>>>
+2026-06-17 15:55:47,068 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_right_slingshot from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-17 15:55:47,549 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_slingshot from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-17 15:55:53,598 : INFO : SwitchController : <<<<<<< 's_right_slingshot' active >>>>>>>
+2026-06-17 15:55:53,598 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_slingshot'====== Args={'value': 3113, 'prev_value': 3112, 'change': 1}
+2026-06-17 15:55:53,620 : INFO : SwitchController : <<<<<<< 's_right_slingshot' inactive >>>>>>>
+2026-06-17 15:55:54,007 : INFO : SwitchController : <<<<<<< 's_right_slingshot' active >>>>>>>
+2026-06-17 15:55:54,008 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_slingshot'====== Args={'value': 3114, 'prev_value': 3113, 'change': 1}
+2026-06-17 15:55:54,049 : INFO : SwitchController : <<<<<<< 's_right_slingshot' inactive >>>>>>>
+2026-06-17 15:55:54,383 : INFO : SwitchController : <<<<<<< 's_right_slingshot' active >>>>>>>
+2026-06-17 15:55:54,384 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_slingshot'====== Args={'value': 3115, 'prev_value': 3114, 'change': 1}
+2026-06-17 15:55:54,434 : INFO : SwitchController : <<<<<<< 's_right_slingshot' inactive >>>>>>>
+2026-06-17 15:55:54,777 : INFO : SwitchController : <<<<<<< 's_right_slingshot' active >>>>>>>
+2026-06-17 15:55:54,777 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_slingshot'====== Args={'value': 3116, 'prev_value': 3115, 'change': 1}
+2026-06-17 15:55:54,799 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_right_slingshot from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-17 15:55:54,799 : INFO : SwitchController : <<<<<<< 's_right_slingshot' inactive >>>>>>>
+2026-06-17 15:56:02,077 : INFO : SwitchController : <<<<<<< 's_through_ball_3' inactive >>>>>>>
+2026-06-17 15:56:02,077 : INFO : SwitchController : <<<<<<< 's_through_ball_4' inactive >>>>>>>
+2026-06-17 15:56:02,078 : INFO : SwitchController : <<<<<<< 's_through_ball_5' inactive >>>>>>>
+2026-06-17 15:56:02,265 : INFO : SwitchController : <<<<<<< 's_through_ball_5' active >>>>>>>
+2026-06-17 15:56:02,265 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_5'====== Args={'value': 333, 'prev_value': 332, 'change': 1}
+2026-06-17 15:56:02,328 : INFO : SwitchController : <<<<<<< 's_through_ball_5' inactive >>>>>>>
+2026-06-17 15:56:07,833 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_count_changed'====== Args={'balls': 2}
+2026-06-17 15:56:07,834 : WARNING : ball_device.bd_through : Ball disappeared while idle. This should not normally happen.
+2026-06-17 15:56:07,834 : INFO : EventManager : Event: ======'balldevice_playfield_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'device': <playfield.playfield>}
+2026-06-17 15:56:07,835 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 2, 'change': 1}
+2026-06-17 15:56:07,835 : INFO : ball_device.bd_through : 1 ball(s) missing from device. Mechanical eject? False
+2026-06-17 15:56:07,835 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_missing'====== Args={'balls': 1}
+2026-06-17 15:56:07,837 : INFO : EventManager : Event: ======'balldevice_ball_missing'====== Args={'balls': 1, 'name': 'bd_through'}
+2026-06-17 15:56:07,839 : WARNING : ball_device.bd_through : Ball disappeared while idle. This should not normally happen.
+2026-06-17 15:56:07,839 : INFO : EventManager : Event: ======'balldevice_playfield_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'device': <playfield.playfield>}
+2026-06-17 15:56:07,840 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 3, 'change': 1}
+2026-06-17 15:56:07,840 : INFO : ball_device.bd_through : 1 ball(s) missing from device. Mechanical eject? False
+2026-06-17 15:56:07,840 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_missing'====== Args={'balls': 1}
+2026-06-17 15:56:07,841 : INFO : EventManager : Event: ======'balldevice_ball_missing'====== Args={'balls': 1, 'name': 'bd_through'}
+2026-06-17 15:56:07,841 : WARNING : ball_device.bd_through : Ball disappeared while idle. This should not normally happen.
+2026-06-17 15:56:07,841 : INFO : EventManager : Event: ======'balldevice_playfield_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'device': <playfield.playfield>}
+2026-06-17 15:56:07,843 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 4, 'change': 1}
+2026-06-17 15:56:07,843 : INFO : ball_device.bd_through : 1 ball(s) missing from device. Mechanical eject? False
+2026-06-17 15:56:07,843 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_missing'====== Args={'balls': 1}
+2026-06-17 15:56:07,843 : INFO : EventManager : Event: ======'balldevice_ball_missing'====== Args={'balls': 1, 'name': 'bd_through'}
+2026-06-17 15:56:42,522 : INFO : SwitchController : <<<<<<< 's_through_eject' active >>>>>>>
+2026-06-17 15:56:42,523 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_eject'====== Args={'value': 351, 'prev_value': 350, 'change': 1}
+2026-06-17 15:56:42,541 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_through_ball_1 from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-17 15:56:42,569 : INFO : SwitchController : <<<<<<< 's_through_ball_2' inactive >>>>>>>
+2026-06-17 15:56:42,570 : INFO : SwitchController : <<<<<<< 's_through_ball_1' inactive >>>>>>>
+2026-06-17 15:56:42,620 : INFO : SwitchController : <<<<<<< 's_through_eject' inactive >>>>>>>
+2026-06-17 15:56:42,771 : INFO : SwitchController : <<<<<<< 's_through_ball_2' active >>>>>>>
+2026-06-17 15:56:42,771 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_2'====== Args={'value': 328, 'prev_value': 327, 'change': 1}
+2026-06-17 15:56:42,772 : INFO : SwitchController : <<<<<<< 's_through_eject' active >>>>>>>
+2026-06-17 15:56:42,772 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_eject'====== Args={'value': 352, 'prev_value': 351, 'change': 1}
+2026-06-17 15:56:42,817 : INFO : SwitchController : <<<<<<< 's_through_ball_2' inactive >>>>>>>
+2026-06-17 15:56:42,842 : INFO : SwitchController : <<<<<<< 's_through_ball_1' active >>>>>>>
+2026-06-17 15:56:42,842 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_1'====== Args={'value': 420, 'prev_value': 419, 'change': 1}
+2026-06-17 15:56:42,873 : INFO : SwitchController : <<<<<<< 's_through_ball_2' active >>>>>>>
+2026-06-17 15:56:42,874 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_2'====== Args={'value': 329, 'prev_value': 328, 'change': 1}
+2026-06-17 15:56:42,913 : INFO : SwitchController : <<<<<<< 's_through_eject' inactive >>>>>>>
+2026-06-17 15:56:43,295 : INFO : SwitchController : <<<<<<< 's_through_ball_1' inactive >>>>>>>
+2026-06-17 15:56:43,311 : INFO : SwitchController : <<<<<<< 's_through_eject' active >>>>>>>
+2026-06-17 15:56:43,311 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_eject'====== Args={'value': 353, 'prev_value': 352, 'change': 1}
+2026-06-17 15:56:43,344 : INFO : SwitchController : <<<<<<< 's_through_ball_2' inactive >>>>>>>
+2026-06-17 15:56:43,418 : INFO : SwitchController : <<<<<<< 's_through_ball_1' active >>>>>>>
+2026-06-17 15:56:43,420 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_1'====== Args={'value': 421, 'prev_value': 420, 'change': 1}
+2026-06-17 15:56:43,451 : INFO : SwitchController : <<<<<<< 's_through_ball_2' active >>>>>>>
+2026-06-17 15:56:43,452 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_2'====== Args={'value': 330, 'prev_value': 329, 'change': 1}
+2026-06-17 15:56:43,498 : INFO : SwitchController : <<<<<<< 's_through_eject' inactive >>>>>>>
+2026-06-17 15:56:43,577 : INFO : SwitchController : <<<<<<< 's_through_eject' active >>>>>>>
+2026-06-17 15:56:43,577 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_eject'====== Args={'value': 354, 'prev_value': 353, 'change': 1}
+2026-06-17 15:56:43,578 : INFO : SwitchController : <<<<<<< 's_through_ball_1' inactive >>>>>>>
+2026-06-17 15:56:43,591 : INFO : SwitchController : <<<<<<< 's_through_ball_1' active >>>>>>>
+2026-06-17 15:56:43,591 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_1'====== Args={'value': 422, 'prev_value': 421, 'change': 1}
+2026-06-17 15:56:43,592 : INFO : SwitchController : <<<<<<< 's_through_ball_2' inactive >>>>>>>
+2026-06-17 15:56:43,705 : INFO : SwitchController : <<<<<<< 's_through_ball_1' inactive >>>>>>>
+2026-06-17 15:56:43,753 : INFO : SwitchController : <<<<<<< 's_through_eject' inactive >>>>>>>
+2026-06-17 15:56:43,775 : INFO : SwitchController : <<<<<<< 's_through_ball_1' active >>>>>>>
+2026-06-17 15:56:43,775 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_1'====== Args={'value': 423, 'prev_value': 422, 'change': 1}
+2026-06-17 15:56:44,211 : INFO : SwitchController : <<<<<<< 's_through_ball_1' inactive >>>>>>>
+2026-06-17 15:56:44,211 : INFO : SwitchController : <<<<<<< 's_through_eject' active >>>>>>>
+2026-06-17 15:56:44,211 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_eject'====== Args={'value': 355, 'prev_value': 354, 'change': 1}
+2026-06-17 15:56:44,622 : INFO : SwitchController : <<<<<<< 's_through_eject' inactive >>>>>>>
+2026-06-17 15:56:46,701 : INFO : SwitchController : <<<<<<< 's_through_ball_1' active >>>>>>>
+2026-06-17 15:56:46,701 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_1'====== Args={'value': 424, 'prev_value': 423, 'change': 1}
+2026-06-17 15:56:47,030 : INFO : SwitchController : <<<<<<< 's_through_ball_1' inactive >>>>>>>
+2026-06-17 15:56:47,928 : INFO : SwitchController : <<<<<<< 's_through_ball_1' active >>>>>>>
+2026-06-17 15:56:47,928 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_1'====== Args={'value': 425, 'prev_value': 424, 'change': 1}
+2026-06-17 15:56:48,064 : INFO : SwitchController : <<<<<<< 's_through_ball_1' inactive >>>>>>>
+2026-06-17 15:56:48,412 : INFO : SwitchController : <<<<<<< 's_through_ball_1' active >>>>>>>
+2026-06-17 15:56:48,412 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_1'====== Args={'value': 426, 'prev_value': 425, 'change': 1}
+2026-06-17 15:56:48,648 : INFO : SwitchController : <<<<<<< 's_through_ball_1' inactive >>>>>>>
+2026-06-17 15:56:50,112 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_count_changed'====== Args={'balls': 0}
+2026-06-17 15:56:50,113 : WARNING : ball_device.bd_through : Ball disappeared while idle. This should not normally happen.
+2026-06-17 15:56:50,113 : INFO : EventManager : Event: ======'balldevice_playfield_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'device': <playfield.playfield>}
+2026-06-17 15:56:50,114 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 5, 'change': 1}
+2026-06-17 15:56:50,114 : INFO : ball_device.bd_through : 1 ball(s) missing from device. Mechanical eject? False
+2026-06-17 15:56:50,114 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_missing'====== Args={'balls': 1}
+2026-06-17 15:56:50,114 : INFO : EventManager : Event: ======'balldevice_ball_missing'====== Args={'balls': 1, 'name': 'bd_through'}
+2026-06-17 15:56:50,115 : WARNING : ball_device.bd_through : Ball disappeared while idle. This should not normally happen.
+2026-06-17 15:56:50,115 : INFO : EventManager : Event: ======'balldevice_playfield_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'device': <playfield.playfield>}
+2026-06-17 15:56:50,115 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 6, 'change': 1}
+2026-06-17 15:56:50,115 : INFO : ball_device.bd_through : 1 ball(s) missing from device. Mechanical eject? False
+2026-06-17 15:56:50,115 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_missing'====== Args={'balls': 1}
+2026-06-17 15:56:50,116 : INFO : EventManager : Event: ======'balldevice_ball_missing'====== Args={'balls': 1, 'name': 'bd_through'}
+2026-06-17 15:56:52,773 : INFO : SwitchController : <<<<<<< 's_through_eject' active >>>>>>>
+2026-06-17 15:56:52,773 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_eject'====== Args={'value': 356, 'prev_value': 355, 'change': 1}
+2026-06-17 15:56:53,023 : INFO : SwitchController : <<<<<<< 's_through_eject' inactive >>>>>>>
+2026-06-17 15:56:53,024 : INFO : SwitchController : <<<<<<< 's_through_ball_1' active >>>>>>>
+2026-06-17 15:56:53,024 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_1'====== Args={'value': 427, 'prev_value': 426, 'change': 1}
+2026-06-17 15:56:53,521 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_count_changed'====== Args={'balls': 1}
+2026-06-17 15:56:53,522 : INFO : ball_device.bd_through : Received unexpected ball
+2026-06-17 15:56:53,522 : INFO : EventManager : Event: ======'balldevice_captured_from_playfield'====== Args={'balls': 1}
+2026-06-17 15:56:53,523 : INFO : EventManager : Event: ======'sw_playfield_active'====== Args={'balls': 1}
+2026-06-17 15:56:53,523 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 5, 'change': -1}
+2026-06-17 15:56:53,523 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'new_available_balls': 1, 'device': <ball_device.bd_through>}
+2026-06-17 15:56:53,524 : INFO : EventManager : Event: ======'ball_drain'====== Args={'device': <ball_device.bd_through>, 'balls': 1}
+2026-06-17 15:56:53,524 : INFO : EventManager : Event: ======'ball_will_end'====== Args={}
+2026-06-17 15:56:53,524 : INFO : EventManager : Event: ======'balldevice_balls_available'====== Args={}
+2026-06-17 15:56:53,525 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_entered'====== Args={'new_balls': 1, 'device': <ball_device.bd_through>}
+2026-06-17 15:56:53,534 : INFO : EventManager : Event: ======'ball_ending'====== Args={}
+2026-06-17 15:56:53,535 : INFO : EventManager : Event: ======'ball_ended'====== Args={}
+2026-06-17 15:56:53,537 : INFO : EventManager : Event: ======'player_turn_will_end'====== Args={'player': <Player 1>, 'number': 1}
+2026-06-17 15:56:53,542 : INFO : EventManager : Event: ======'player_turn_ending'====== Args={'player': <Player 1>, 'number': 1}
+2026-06-17 15:56:53,544 : INFO : EventManager : Event: ======'player_turn_ended'====== Args={'player': <Player 1>, 'number': 1}
+2026-06-17 15:56:53,544 : INFO : EventManager : Event: ======'player_turn_will_start'====== Args={'player': <Player 1>, 'number': 1}
+2026-06-17 15:56:53,544 : INFO : EventManager : Event: ======'player_turn_starting'====== Args={'player': <Player 1>, 'number': 1}
+2026-06-17 15:56:53,544 : INFO : EventManager : Event: ======'player_ball'====== Args={'value': 2, 'prev_value': 1, 'change': 1, 'player_num': 1}
+2026-06-17 15:56:53,545 : INFO : EventManager : Event: ======'player_turn_started'====== Args={'player': <Player 1>, 'number': 1}
+2026-06-17 15:56:53,547 : INFO : EventManager : Event: ======'ball_will_start'====== Args={'player': 1, 'ball': 2, 'balls_remaining': 1, 'is_extra_ball': False}
+2026-06-17 15:56:53,552 : INFO : BallController : Found 5 ball(s) on playfield.
+2026-06-17 15:56:53,552 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:56:54,547 : INFO : BallController : Found 5 ball(s) on playfield.
+2026-06-17 15:56:54,547 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:56:55,561 : INFO : BallController : Found 5 ball(s) on playfield.
+2026-06-17 15:56:55,561 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:56:56,554 : INFO : BallController : Found 5 ball(s) on playfield.
+2026-06-17 15:56:56,554 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:56:57,543 : INFO : SwitchController : <<<<<<< 's_through_ball_1' inactive >>>>>>>
+2026-06-17 15:56:57,544 : INFO : SwitchController : <<<<<<< 's_through_eject' active >>>>>>>
+2026-06-17 15:56:57,544 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_eject'====== Args={'value': 357, 'prev_value': 356, 'change': 1}
+2026-06-17 15:56:57,570 : INFO : BallController : Found 5 ball(s) on playfield.
+2026-06-17 15:56:57,570 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:56:57,637 : INFO : SwitchController : <<<<<<< 's_through_eject' inactive >>>>>>>
+2026-06-17 15:56:58,555 : INFO : BallController : Found 5 ball(s) on playfield.
+2026-06-17 15:56:58,556 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:56:59,554 : INFO : BallController : Found 5 ball(s) on playfield.
+2026-06-17 15:56:59,554 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:00,553 : INFO : BallController : Found 5 ball(s) on playfield.
+2026-06-17 15:57:00,553 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:01,555 : INFO : BallController : Found 5 ball(s) on playfield.
+2026-06-17 15:57:01,555 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:02,554 : INFO : BallController : Found 5 ball(s) on playfield.
+2026-06-17 15:57:02,555 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:03,134 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_count_changed'====== Args={'balls': 0}
+2026-06-17 15:57:03,134 : WARNING : ball_device.bd_through : Ball disappeared while idle. This should not normally happen.
+2026-06-17 15:57:03,135 : INFO : EventManager : Event: ======'balldevice_playfield_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'device': <playfield.playfield>}
+2026-06-17 15:57:03,135 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 6, 'change': 1}
+2026-06-17 15:57:03,135 : INFO : ball_device.bd_through : 1 ball(s) missing from device. Mechanical eject? False
+2026-06-17 15:57:03,135 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_missing'====== Args={'balls': 1}
+2026-06-17 15:57:03,135 : INFO : EventManager : Event: ======'balldevice_ball_missing'====== Args={'balls': 1, 'name': 'bd_through'}
+2026-06-17 15:57:03,560 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:03,560 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:04,556 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:04,556 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:05,547 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:05,548 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:06,554 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:06,554 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:07,550 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:07,552 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:08,549 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:08,550 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:09,549 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:09,549 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:10,547 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:10,547 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:11,552 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:11,552 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:12,553 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:12,553 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:13,553 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:13,553 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:14,554 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:14,554 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:15,556 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:15,556 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:16,556 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:16,556 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:17,560 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:17,560 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:18,547 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:18,547 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:19,553 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:19,553 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:20,557 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:20,557 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:21,547 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:21,547 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:22,550 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:22,550 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:23,551 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:23,551 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:24,552 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:24,552 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:25,551 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:25,552 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:26,551 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:26,551 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:27,552 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:27,552 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:28,553 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:28,553 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:29,561 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:29,561 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:30,552 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:30,552 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:31,555 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:31,555 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:32,558 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:32,558 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:33,549 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:33,549 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:34,553 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:34,553 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:35,552 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:35,552 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:35,854 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2026-06-17 15:57:35,854 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_button'====== Args={'value': 2502, 'prev_value': 2501, 'change': 1}
+2026-06-17 15:57:36,557 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:36,557 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:36,682 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2026-06-17 15:57:37,120 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2026-06-17 15:57:37,120 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_button'====== Args={'value': 2503, 'prev_value': 2502, 'change': 1}
+2026-06-17 15:57:37,370 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2026-06-17 15:57:37,560 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:37,560 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:37,814 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2026-06-17 15:57:37,814 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_button'====== Args={'value': 2504, 'prev_value': 2503, 'change': 1}
+2026-06-17 15:57:38,175 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2026-06-17 15:57:38,555 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:38,555 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:39,546 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:39,546 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:40,549 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:40,549 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:41,551 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:41,551 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:42,550 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:42,550 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:43,549 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:43,549 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:44,560 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:44,560 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:45,557 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:45,557 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:46,554 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:46,554 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:47,554 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:47,554 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:48,554 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:48,554 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:49,555 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:49,555 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:50,555 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:50,555 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:51,560 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:51,560 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:52,548 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:52,548 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:53,550 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:53,550 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:54,548 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:54,548 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:55,553 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:55,553 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:56,554 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:56,554 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:57,547 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:57,547 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:58,548 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:58,548 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:57:59,556 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:57:59,556 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:00,561 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:00,561 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:01,549 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:01,549 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:02,551 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:02,551 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:03,556 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:03,556 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:04,546 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:04,546 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:05,551 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:05,552 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:06,559 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:06,559 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:07,548 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:07,549 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:08,548 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:08,548 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:09,555 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:09,555 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:10,555 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:10,555 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:11,557 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:11,557 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:12,558 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:12,558 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:13,562 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:13,562 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:14,546 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:14,546 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:15,549 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:15,549 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:16,550 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:16,550 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:17,549 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:17,549 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:18,549 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:18,550 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:19,559 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:19,560 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:20,557 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:20,557 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:21,555 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:21,555 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:22,560 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:22,560 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:23,546 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:23,546 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:24,549 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:24,549 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:25,548 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:25,548 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:26,552 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:26,552 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:27,554 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:27,554 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:28,556 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:28,556 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:29,558 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:29,558 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:30,560 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:30,560 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:31,557 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:31,557 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:32,560 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:32,560 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:33,561 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:33,561 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:34,546 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:34,546 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:35,552 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:35,552 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:36,549 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:36,550 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:37,552 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:37,552 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:38,559 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:38,559 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:39,560 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:39,560 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:40,547 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:40,547 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:41,547 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:41,547 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:42,550 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:42,550 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:43,549 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:43,550 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:44,552 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:44,552 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:45,551 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:45,551 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:46,557 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:46,557 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:47,546 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:47,546 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:48,547 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:48,547 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:49,552 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:49,552 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:50,557 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:50,557 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:51,553 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:51,553 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:52,556 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:52,556 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:53,555 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:53,555 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:54,547 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:54,548 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:55,549 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:55,549 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:56,551 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:56,551 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:57,556 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:57,556 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:58,548 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:58,548 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:58:59,561 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:58:59,561 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:00,548 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:00,548 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:01,546 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:01,546 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:02,547 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:02,547 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:03,558 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:03,558 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:04,560 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:04,560 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:05,548 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:05,548 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:06,551 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:06,551 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:07,551 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:07,551 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:08,554 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:08,554 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:09,554 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:09,554 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:10,555 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:10,555 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:11,557 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:11,557 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:12,556 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:12,556 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:13,557 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:13,557 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:14,547 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:14,547 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:15,547 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:15,547 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:16,552 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:16,553 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:17,550 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:17,550 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:18,549 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:18,550 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:19,555 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:19,555 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:20,554 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:20,554 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:21,551 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:21,551 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:22,551 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:22,551 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:23,553 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:23,553 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:24,558 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:24,558 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:25,561 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:25,561 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:26,548 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:26,548 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:27,549 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:27,549 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:28,554 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:28,554 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:29,558 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:29,558 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:30,557 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:30,557 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:31,561 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:31,561 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:32,548 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:32,548 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:33,553 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:33,553 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:34,553 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:34,553 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:35,553 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:35,553 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:36,552 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:36,553 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:37,553 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:37,553 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:38,558 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:38,558 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:39,547 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:39,547 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:40,551 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:40,552 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:41,553 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:41,553 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:42,560 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:42,560 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:43,558 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:43,558 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:44,546 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:44,546 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:45,553 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:45,553 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:46,555 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:46,555 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:47,556 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:47,556 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:48,556 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:48,556 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:49,553 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:49,554 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:50,552 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:50,552 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:51,554 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:51,554 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:52,561 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:52,562 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:53,547 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:53,547 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:54,559 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:54,559 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:55,560 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:55,560 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:56,559 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:56,560 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:57,556 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:57,556 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:58,555 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:58,555 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 15:59:59,555 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 15:59:59,555 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:00,561 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:00,562 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:01,547 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:01,547 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:02,553 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:02,553 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:03,555 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:03,556 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:04,547 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:04,547 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:05,549 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:05,549 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:06,552 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:06,552 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:07,557 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:07,558 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:08,559 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:08,559 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:09,559 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:09,559 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:10,560 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:10,560 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:11,560 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:11,561 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:12,546 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:12,546 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:13,552 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:13,552 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:14,293 : INFO : SwitchController : <<<<<<< 's_bottom_jet' active >>>>>>>
+2026-06-17 16:00:14,293 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 3524, 'prev_value': 3523, 'change': 1}
+2026-06-17 16:00:14,366 : INFO : SwitchController : <<<<<<< 's_bottom_jet' inactive >>>>>>>
+2026-06-17 16:00:14,561 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:14,561 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:14,562 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_bottom_jet from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-17 16:00:14,720 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_bottom_jet from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-17 16:00:14,736 : INFO : SwitchController : <<<<<<< 's_bottom_jet' active >>>>>>>
+2026-06-17 16:00:14,737 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 3525, 'prev_value': 3524, 'change': 1}
+2026-06-17 16:00:14,737 : INFO : SwitchController : <<<<<<< 's_bottom_jet' inactive >>>>>>>
+2026-06-17 16:00:14,754 : INFO : SwitchController : <<<<<<< 's_bottom_jet' active >>>>>>>
+2026-06-17 16:00:14,755 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 3526, 'prev_value': 3525, 'change': 1}
+2026-06-17 16:00:14,955 : INFO : SwitchController : <<<<<<< 's_bottom_jet' inactive >>>>>>>
+2026-06-17 16:00:15,552 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:15,552 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:15,868 : INFO : SwitchController : <<<<<<< 's_bottom_jet' active >>>>>>>
+2026-06-17 16:00:15,869 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 3527, 'prev_value': 3526, 'change': 1}
+2026-06-17 16:00:15,994 : INFO : SwitchController : <<<<<<< 's_bottom_jet' inactive >>>>>>>
+2026-06-17 16:00:16,182 : INFO : SwitchController : <<<<<<< 's_bottom_jet' active >>>>>>>
+2026-06-17 16:00:16,183 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 3528, 'prev_value': 3527, 'change': 1}
+2026-06-17 16:00:16,221 : INFO : SwitchController : <<<<<<< 's_bottom_jet' inactive >>>>>>>
+2026-06-17 16:00:16,221 : INFO : SwitchController : <<<<<<< 's_bottom_jet' active >>>>>>>
+2026-06-17 16:00:16,221 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 3529, 'prev_value': 3528, 'change': 1}
+2026-06-17 16:00:16,342 : INFO : SwitchController : <<<<<<< 's_bottom_jet' inactive >>>>>>>
+2026-06-17 16:00:16,559 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:16,560 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:16,972 : INFO : SwitchController : <<<<<<< 's_bottom_jet' active >>>>>>>
+2026-06-17 16:00:16,973 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 3530, 'prev_value': 3529, 'change': 1}
+2026-06-17 16:00:16,973 : INFO : SwitchController : <<<<<<< 's_bottom_jet' inactive >>>>>>>
+2026-06-17 16:00:16,991 : INFO : SwitchController : <<<<<<< 's_bottom_jet' active >>>>>>>
+2026-06-17 16:00:16,992 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 3531, 'prev_value': 3530, 'change': 1}
+2026-06-17 16:00:17,066 : INFO : SwitchController : <<<<<<< 's_bottom_jet' inactive >>>>>>>
+2026-06-17 16:00:17,177 : INFO : SwitchController : <<<<<<< 's_bottom_jet' active >>>>>>>
+2026-06-17 16:00:17,178 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 3532, 'prev_value': 3531, 'change': 1}
+2026-06-17 16:00:17,256 : INFO : SwitchController : <<<<<<< 's_bottom_jet' inactive >>>>>>>
+2026-06-17 16:00:17,308 : INFO : SwitchController : <<<<<<< 's_bottom_jet' active >>>>>>>
+2026-06-17 16:00:17,308 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 3533, 'prev_value': 3532, 'change': 1}
+2026-06-17 16:00:17,308 : INFO : SwitchController : <<<<<<< 's_bottom_jet' inactive >>>>>>>
+2026-06-17 16:00:17,525 : INFO : SwitchController : <<<<<<< 's_bottom_jet' active >>>>>>>
+2026-06-17 16:00:17,525 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 3534, 'prev_value': 3533, 'change': 1}
+2026-06-17 16:00:17,548 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:17,548 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:17,635 : INFO : SwitchController : <<<<<<< 's_bottom_jet' inactive >>>>>>>
+2026-06-17 16:00:17,666 : INFO : SwitchController : <<<<<<< 's_bottom_jet' active >>>>>>>
+2026-06-17 16:00:17,666 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 3535, 'prev_value': 3534, 'change': 1}
+2026-06-17 16:00:17,667 : INFO : SwitchController : <<<<<<< 's_bottom_jet' inactive >>>>>>>
+2026-06-17 16:00:17,903 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_bottom_jet from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-17 16:00:17,919 : INFO : SwitchController : <<<<<<< 's_bottom_jet' active >>>>>>>
+2026-06-17 16:00:17,919 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 3536, 'prev_value': 3535, 'change': 1}
+2026-06-17 16:00:18,011 : INFO : SwitchController : <<<<<<< 's_bottom_jet' inactive >>>>>>>
+2026-06-17 16:00:18,036 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_bottom_jet from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-17 16:00:18,558 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:18,558 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:18,605 : INFO : SwitchController : <<<<<<< 's_bottom_jet' active >>>>>>>
+2026-06-17 16:00:18,605 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 3537, 'prev_value': 3536, 'change': 1}
+2026-06-17 16:00:18,714 : INFO : SwitchController : <<<<<<< 's_bottom_jet' inactive >>>>>>>
+2026-06-17 16:00:18,760 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_bottom_jet from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-17 16:00:19,090 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_bottom_jet from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-17 16:00:19,107 : INFO : SwitchController : <<<<<<< 's_bottom_jet' active >>>>>>>
+2026-06-17 16:00:19,107 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 3538, 'prev_value': 3537, 'change': 1}
+2026-06-17 16:00:19,247 : INFO : SwitchController : <<<<<<< 's_bottom_jet' inactive >>>>>>>
+2026-06-17 16:00:19,311 : INFO : SwitchController : <<<<<<< 's_bottom_jet' active >>>>>>>
+2026-06-17 16:00:19,311 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 3539, 'prev_value': 3538, 'change': 1}
+2026-06-17 16:00:19,311 : INFO : SwitchController : <<<<<<< 's_bottom_jet' inactive >>>>>>>
+2026-06-17 16:00:19,555 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:19,555 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:20,557 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:20,557 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:21,514 : INFO : SwitchController : <<<<<<< 's_bottom_jet' active >>>>>>>
+2026-06-17 16:00:21,514 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 3540, 'prev_value': 3539, 'change': 1}
+2026-06-17 16:00:21,560 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:21,560 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:21,561 : INFO : SwitchController : <<<<<<< 's_bottom_jet' inactive >>>>>>>
+2026-06-17 16:00:21,568 : INFO : SwitchController : <<<<<<< 's_bottom_jet' active >>>>>>>
+2026-06-17 16:00:21,568 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 3541, 'prev_value': 3540, 'change': 1}
+2026-06-17 16:00:21,704 : INFO : SwitchController : <<<<<<< 's_bottom_jet' inactive >>>>>>>
+2026-06-17 16:00:21,766 : INFO : SwitchController : <<<<<<< 's_bottom_jet' active >>>>>>>
+2026-06-17 16:00:21,767 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 3542, 'prev_value': 3541, 'change': 1}
+2026-06-17 16:00:21,814 : INFO : SwitchController : <<<<<<< 's_bottom_jet' inactive >>>>>>>
+2026-06-17 16:00:22,051 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_bottom_jet from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-17 16:00:22,066 : INFO : SwitchController : <<<<<<< 's_bottom_jet' active >>>>>>>
+2026-06-17 16:00:22,066 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 3543, 'prev_value': 3542, 'change': 1}
+2026-06-17 16:00:22,177 : INFO : SwitchController : <<<<<<< 's_bottom_jet' inactive >>>>>>>
+2026-06-17 16:00:22,232 : INFO : SwitchController : <<<<<<< 's_bottom_jet' active >>>>>>>
+2026-06-17 16:00:22,232 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 3544, 'prev_value': 3543, 'change': 1}
+2026-06-17 16:00:22,232 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_bottom_jet from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-17 16:00:22,262 : INFO : SwitchController : <<<<<<< 's_bottom_jet' inactive >>>>>>>
+2026-06-17 16:00:22,521 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_bottom_jet from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-17 16:00:22,536 : INFO : SwitchController : <<<<<<< 's_bottom_jet' active >>>>>>>
+2026-06-17 16:00:22,536 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 3545, 'prev_value': 3544, 'change': 1}
+2026-06-17 16:00:22,559 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:22,559 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:22,614 : INFO : SwitchController : <<<<<<< 's_bottom_jet' inactive >>>>>>>
+2026-06-17 16:00:22,643 : INFO : SwitchController : <<<<<<< 's_bottom_jet' active >>>>>>>
+2026-06-17 16:00:22,644 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 3546, 'prev_value': 3545, 'change': 1}
+2026-06-17 16:00:22,644 : INFO : SwitchController : <<<<<<< 's_bottom_jet' inactive >>>>>>>
+2026-06-17 16:00:22,664 : INFO : SwitchController : <<<<<<< 's_bottom_jet' active >>>>>>>
+2026-06-17 16:00:22,666 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 3547, 'prev_value': 3546, 'change': 1}
+2026-06-17 16:00:22,666 : INFO : SwitchController : <<<<<<< 's_bottom_jet' inactive >>>>>>>
+2026-06-17 16:00:22,943 : INFO : SwitchController : <<<<<<< 's_bottom_jet' active >>>>>>>
+2026-06-17 16:00:22,943 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 3548, 'prev_value': 3547, 'change': 1}
+2026-06-17 16:00:22,967 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_bottom_jet from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-17 16:00:23,083 : INFO : SwitchController : <<<<<<< 's_bottom_jet' inactive >>>>>>>
+2026-06-17 16:00:23,142 : INFO : SwitchController : <<<<<<< 's_bottom_jet' active >>>>>>>
+2026-06-17 16:00:23,143 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 3549, 'prev_value': 3548, 'change': 1}
+2026-06-17 16:00:23,143 : INFO : SwitchController : <<<<<<< 's_bottom_jet' inactive >>>>>>>
+2026-06-17 16:00:23,550 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:23,550 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:24,548 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:24,548 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:24,736 : INFO : SwitchController : <<<<<<< 's_right_jet' active >>>>>>>
+2026-06-17 16:00:24,737 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 207, 'prev_value': 206, 'change': 1}
+2026-06-17 16:00:24,761 : INFO : SwitchController : <<<<<<< 's_right_jet' inactive >>>>>>>
+2026-06-17 16:00:24,985 : INFO : SwitchController : <<<<<<< 's_right_jet' active >>>>>>>
+2026-06-17 16:00:24,986 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 208, 'prev_value': 207, 'change': 1}
+2026-06-17 16:00:25,079 : INFO : SwitchController : <<<<<<< 's_right_jet' inactive >>>>>>>
+2026-06-17 16:00:25,516 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_right_jet from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-17 16:00:25,562 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:25,562 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:25,783 : INFO : SwitchController : <<<<<<< 's_right_jet' active >>>>>>>
+2026-06-17 16:00:25,784 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 209, 'prev_value': 208, 'change': 1}
+2026-06-17 16:00:25,784 : INFO : SwitchController : <<<<<<< 's_right_jet' inactive >>>>>>>
+2026-06-17 16:00:26,554 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:26,554 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:27,548 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:27,548 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:28,551 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:28,551 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:29,548 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:29,548 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:30,546 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:30,546 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:31,550 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:31,550 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:32,559 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:32,560 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:33,550 : INFO : BallController : Found 6 ball(s) on playfield.
+2026-06-17 16:00:33,551 : WARNING : BallController : Playfields still contain balls. Waiting for those to drain.
+2026-06-17 16:00:33,893 : INFO : Machine : Shutting down...
+2026-06-17 16:00:33,893 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2026-06-17 16:00:33,896 : INFO : EventManager : Event: ======'mode_game_will_stop'====== Args={}
+2026-06-17 16:00:33,896 : INFO : EventManager : Event: ======'mode_game_stopping'====== Args={}
+2026-06-17 16:00:33,897 : INFO : Mode.game : Stopped.
+2026-06-17 16:00:33,897 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-17 16:00:33,897 : INFO : EventManager : Event: ======'mode_game_stopped'====== Args={}
+2026-06-17 16:00:33,897 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'game'}
+2026-06-17 16:00:33,903 : INFO : root : MPF run loop ended.

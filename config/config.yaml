@@ -17,7 +17,7 @@ config:
 modes:
   - attract
   - base
-  #- double
+  - double
   - bumpers
   - hurryup
   - slingshots

@@ -1,0 +1,1173 @@
+2026-06-17 15:46:48,341 : INFO : root : Loading config.
+2026-06-17 15:46:48,356 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2026-06-17 15:46:48,358 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\4f7338bc30cf2c233e3c9dded9ab9dcb.mpf_cache
+2026-06-17 15:46:48,580 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\24a639a11fa09fd97da7811b4dba77a8.mpf_cache
+2026-06-17 15:46:48,582 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\724b0e9d68b249d904bd47c677fcbcf2.mpf_cache
+2026-06-17 15:46:48,584 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\24a639a11fa09fd97da7811b4dba77a8.mpf_cache
+2026-06-17 15:46:48,587 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\08dded849c06c97dea46a0a9fd62657d.mpf_cache
+2026-06-17 15:46:48,588 : INFO : Machine : Mission Pinball Framework Core Engine v0.80.0.dev13
+2026-06-17 15:46:48,588 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': False, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2026-06-17-15-46-48-mpf-Secours.log', 'pause': False, 'production': False, 'text_ui': True, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': None, 'syslog_address': None, 'full_logfile_path': 'C:\\Users\\Julie\\OneDrive\\Documents\\ESIEA\\2A_2025_2026\\PST\\machine\\Flipper_PST_2A\\logs\\2026-06-17-15-46-48-mpf-Secours.log'}
+2026-06-17 15:46:48,588 : INFO : Machine : MPF path: C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf
+2026-06-17 15:46:48,588 : INFO : Machine : Machine path: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A
+2026-06-17 15:46:48,588 : INFO : Machine : Platform: win32
+2026-06-17 15:46:48,588 : INFO : Machine : Python executable location: C:\Users\Julie\Desktop\mpf080_env\Scripts\python.exe
+2026-06-17 15:46:48,588 : INFO : Machine : Python version: 3.12.3 (64-bit)
+2026-06-17 15:46:48,590 : INFO : Machine : Initializing MPF...
+2026-06-17 15:46:49,059 : INFO : P-Roc : Connecting to P-ROC
+2026-06-17 15:46:49,426 : INFO : P-Roc : Successfully connected to P-ROC/P3-ROC. Firmware Version: 2. Firmware Revision: 18. Hardware Board ID: 3
+2026-06-17 15:46:49,492 : INFO : EventManager : Event: ======'machine_var_p_roc_version'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,493 : INFO : EventManager : Event: ======'machine_var_p_roc_revision'====== Args={'value': 18, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,493 : INFO : EventManager : Event: ======'machine_var_p_roc_hardware_version'====== Args={'value': 3, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,494 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,561 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.2, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,561 : INFO : EventManager : Event: ======'machine_var_music_volume'====== Args={'value': 1.0, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,561 : INFO : EventManager : Event: ======'machine_var_player1_score'====== Args={'value': 203000, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,562 : INFO : EventManager : Event: ======'machine_var_voice_volume'====== Args={'value': 1.0, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,562 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.80.0.dev13', 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,562 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.80.0.dev13, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,562 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.12.3', 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,638 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-11-10.0.26200-SP0', 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,638 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,639 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '11', 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,639 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26200', 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,639 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,639 : INFO : EventManager : Event: ======'machine_var_log_file_path'====== Args={'value': 'C:\\Users\\Julie\\OneDrive\\Documents\\ESIEA\\2A_2025_2026\\PST\\machine\\Flipper_PST_2A\\logs\\2026-06-17-15-46-48-mpf-Secours.log', 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,639 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2026-06-17 15:46:49,690 : INFO : EventManager : Event: ======'init_phase_2'====== Args={}
+2026-06-17 15:46:49,711 : INFO : SwitchController : Found active switch: (33, <Platform.P3-ROC>) <switch.s_through_ball_2>
+2026-06-17 15:46:49,711 : INFO : SwitchController : Found active switch: (38, <Platform.P3-ROC>) <switch.s_through_eject>
+2026-06-17 15:46:49,718 : INFO : ball_device.bd_through : BCH: Initial count: 2
+2026-06-17 15:46:49,719 : INFO : ball_device.bd_through : State: idle
+2026-06-17 15:46:49,719 : INFO : ball_device.bd_plunger : BCH: Initial count: 0
+2026-06-17 15:46:49,719 : INFO : ball_device.bd_plunger : State: idle
+2026-06-17 15:46:49,740 : INFO : EventManager : Event: ======'init_phase_3'====== Args={}
+2026-06-17 15:46:49,742 : INFO : EventManager : Event: ======'init_phase_4'====== Args={}
+2026-06-17 15:46:49,743 : INFO : BallController : Initial balls found: 2
+2026-06-17 15:46:49,744 : INFO : EventManager : Event: ======'machine_var_audits_events_game_ended'====== Args={'value': 137, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,745 : INFO : EventManager : Event: ======'machine_var_audits_events_game_started'====== Args={'value': 629, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,745 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_bottom_jet'====== Args={'value': 82, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,745 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_cabine_1'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,745 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_cabine_2'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,745 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_door_open'====== Args={'value': 210, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,745 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_down_service'====== Args={'value': 197, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,746 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_enter_service'====== Args={'value': 197, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,746 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_escape_service'====== Args={'value': 197, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,746 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_button'====== Args={'value': 26, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,746 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_inlane'====== Args={'value': 287, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,746 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_jet'====== Args={'value': 83, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,746 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_slingshot'====== Args={'value': 99, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,746 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_middle_stand_target'====== Args={'value': 10, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,746 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_inlane'====== Args={'value': 287, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,746 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_jet'====== Args={'value': 33, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,746 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_slingshot'====== Args={'value': 68, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,747 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_start_button'====== Args={'value': 13, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,747 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_1'====== Args={'value': 118, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,747 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_2'====== Args={'value': 118, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,747 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_3'====== Args={'value': 118, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,747 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_4'====== Args={'value': 118, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,747 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_5'====== Args={'value': 66, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,747 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_6'====== Args={'value': 33, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,747 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_eject'====== Args={'value': 118, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,747 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_up_service'====== Args={'value': 197, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,748 : INFO : EventManager : Event: ======'machine_var_audits_player_score'====== Args={'value': {'average': 1673540, 'top': [26019000, 21707000, 16620000, 16601500, 16405000, 14272000, 11159500, 10367000, 10169000, 5354000], 'total': 135}, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,748 : INFO : EventManager : Event: ======'machine_var_audits_shots_bierre_1'====== Args={'value': 136, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,748 : INFO : EventManager : Event: ======'machine_var_audits_shots_bumper_bottom'====== Args={'value': 3484, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,748 : INFO : EventManager : Event: ======'machine_var_audits_shots_bumper_left'====== Args={'value': 456, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,748 : INFO : EventManager : Event: ======'machine_var_audits_shots_bumper_right'====== Args={'value': 205, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,748 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine1'====== Args={'value': 132, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,748 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine2'====== Args={'value': 185, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,748 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine3'====== Args={'value': 106, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,748 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine4'====== Args={'value': 79, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,748 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine_1'====== Args={'value': 77, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,749 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine_2'====== Args={'value': 217517, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,749 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine_3'====== Args={'value': 25075, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,749 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine_4'====== Args={'value': 7979, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,749 : INFO : EventManager : Event: ======'machine_var_audits_shots_cible1'====== Args={'value': 763, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,749 : INFO : EventManager : Event: ======'machine_var_audits_shots_cible2'====== Args={'value': 146, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,749 : INFO : EventManager : Event: ======'machine_var_audits_shots_cible_1'====== Args={'value': 249, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,749 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 82, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,750 : INFO : EventManager : Event: ======'machine_var_audits_shots_ennemi'====== Args={'value': 144, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,750 : INFO : EventManager : Event: ======'machine_var_audits_shots_heal_1'====== Args={'value': 108, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,750 : INFO : EventManager : Event: ======'machine_var_audits_shots_hurryup'====== Args={'value': 60, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,750 : INFO : EventManager : Event: ======'machine_var_audits_shots_hurryup_left'====== Args={'value': 1611, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,750 : INFO : EventManager : Event: ======'machine_var_audits_shots_hurryup_right'====== Args={'value': 1570, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,750 : INFO : EventManager : Event: ======'machine_var_audits_shots_jukebox'====== Args={'value': 144, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,750 : INFO : EventManager : Event: ======'machine_var_audits_shots_left_slingshot'====== Args={'value': 127, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,750 : INFO : EventManager : Event: ======'machine_var_audits_shots_slingshot_left'====== Args={'value': 3598, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,750 : INFO : EventManager : Event: ======'machine_var_audits_shots_slingshot_right'====== Args={'value': 3050, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,751 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 3523, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,751 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cabine_1'====== Args={'value': 135, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,751 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cabine_2'====== Args={'value': 185, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,751 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cabine_3'====== Args={'value': 106, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,751 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cabine_4'====== Args={'value': 79, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,751 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cible_bagarre_1'====== Args={'value': 306, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,751 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cible_fight_1'====== Args={'value': 128, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,751 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_door_open'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,751 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_down_service'====== Args={'value': 20, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,752 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 516, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,752 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_enter_service'====== Args={'value': 155, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,752 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_escape_service'====== Args={'value': 27, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,752 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_heal_bagarre'====== Args={'value': 130, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,752 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_heal_fight'====== Args={'value': 243, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,753 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_jukebox'====== Args={'value': 150, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,753 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_button'====== Args={'value': 2544, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,753 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_inlane'====== Args={'value': 5, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,753 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 456, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,753 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_slingshot'====== Args={'value': 3759, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,753 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_middle_stand_target'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,753 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_button'====== Args={'value': 2500, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,753 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_inlane'====== Args={'value': 5, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,753 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 206, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,753 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_slingshot'====== Args={'value': 3109, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,754 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_shooter_lane'====== Args={'value': 531, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,754 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_start_button'====== Args={'value': 539, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,754 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_1'====== Args={'value': 418, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,754 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_2'====== Args={'value': 326, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,754 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_3'====== Args={'value': 325, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,754 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_4'====== Args={'value': 326, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,754 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_5'====== Args={'value': 331, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,754 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_6'====== Args={'value': 661, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,754 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_eject'====== Args={'value': 349, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,755 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_up_service'====== Args={'value': 48, 'prev_value': None, 'change': True}
+2026-06-17 15:46:49,755 : INFO : EventManager : Event: ======'init_phase_5'====== Args={}
+2026-06-17 15:46:49,822 : INFO : ball_device.bd_through : BCH: Count is unstable. Trying to reorder balls.
+2026-06-17 15:46:49,822 : WARNING : ball_device.bd_through : Cannot reorder device because eject_coil_reorder_pulse is not configured
+2026-06-17 15:46:49,822 : INFO : ball_device.bd_through : BCH: Repulse done. Waiting for balls to settle.
+2026-06-17 15:46:49,822 : INFO : ball_device.bd_through : BCH: Reordered count: 2
+2026-06-17 15:46:49,822 : INFO : EventManager : Event: ======'init_done'====== Args={}
+2026-06-17 15:46:49,823 : INFO : EventManager : Event: ======'machine_reset_phase_1'====== Args={}
+2026-06-17 15:46:49,823 : INFO : EventManager : Event: ======'machine_reset_phase_2'====== Args={}
+2026-06-17 15:46:49,824 : INFO : EventManager : Event: ======'machine_reset_phase_3'====== Args={}
+2026-06-17 15:46:49,824 : INFO : EventManager : Event: ======'reset_complete'====== Args={}
+2026-06-17 15:46:49,824 : INFO : EventManager : Event: ======'mode_attract_will_start'====== Args={}
+2026-06-17 15:46:49,824 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:46:49,824 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:46:49,825 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:46:49,825 : INFO : EventManager : Event: ======'mode_attract_starting'====== Args={}
+2026-06-17 15:46:49,825 : INFO : Mode.attract : Started. Priority: 10
+2026-06-17 15:46:49,825 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-17 15:46:49,826 : INFO : EventManager : Event: ======'mode_attract_started'====== Args={}
+2026-06-17 15:46:49,826 : INFO : EventManager : Event: ======'collecting_balls_complete'====== Args={}
+2026-06-17 15:46:49,827 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': None, 'item': 'title'}
+2026-06-17 15:46:49,827 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:46:49,854 : INFO : Machine : Starting the main run loop with active modes: [<Mode.attract>]
+2026-06-17 15:46:52,657 : INFO : SwitchController : <<<<<<< 's_shooter_lane' active >>>>>>>
+2026-06-17 15:46:53,158 : INFO : EventManager : Event: ======'balldevice_bd_plunger_ball_count_changed'====== Args={'balls': 1}
+2026-06-17 15:46:53,159 : INFO : ball_device.bd_plunger : Received unexpected ball
+2026-06-17 15:46:53,159 : INFO : EventManager : Event: ======'balldevice_captured_from_playfield'====== Args={'balls': 1}
+2026-06-17 15:46:53,159 : INFO : EventManager : Event: ======'sw_playfield_active'====== Args={'balls': 1}
+2026-06-17 15:46:53,159 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': None}
+2026-06-17 15:46:53,159 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-17 15:46:53,160 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': -1, 'change': -1}
+2026-06-17 15:46:53,160 : INFO : EventManager : Event: ======'balldevice_playfield_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'device': <playfield.playfield>}
+2026-06-17 15:46:53,160 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 0, 'change': 1}
+2026-06-17 15:46:53,160 : INFO : BallController : Found a new ball which was captured from playfield. Known balls: 3
+2026-06-17 15:46:53,160 : INFO : EventManager : Event: ======'found_new_ball'====== Args={}
+2026-06-17 15:46:53,161 : INFO : EventManager : Event: ======'balldevice_bd_plunger_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'new_available_balls': 1, 'device': <ball_device.bd_plunger>}
+2026-06-17 15:46:53,161 : INFO : ball_device.bd_plunger : Ejecting 1 unexpected balls using path deque([<ball_device.bd_plunger>, <playfield.playfield>])
+2026-06-17 15:46:53,161 : INFO : EventManager : Event: ======'balldevice_balls_available'====== Args={}
+2026-06-17 15:46:53,161 : INFO : EventManager : Event: ======'balldevice_balls_available'====== Args={}
+2026-06-17 15:46:53,161 : INFO : EventManager : Event: ======'balldevice_bd_plunger_ball_entered'====== Args={'new_balls': 1, 'device': <ball_device.bd_plunger>}
+2026-06-17 15:46:53,162 : INFO : ball_device.bd_plunger : State: waiting_for_target_ready
+2026-06-17 15:46:53,162 : INFO : EventManager : Event: ======'balldevice_bd_plunger_ball_eject_attempt'====== Args={'balls': 1, 'target': <playfield.playfield>, 'source': <ball_device.bd_plunger>, 'mechanical_eject': False, 'num_attempts': 0}
+2026-06-17 15:46:53,162 : INFO : ball_device.bd_plunger : State: ejecting
+2026-06-17 15:46:53,162 : INFO : ball_device.bd_plunger : Ejecting ball to <playfield.playfield>
+2026-06-17 15:46:53,163 : INFO : EventManager : Event: ======'balldevice_bd_plunger_ejecting_ball'====== Args={'balls': 1, 'target': <playfield.playfield>, 'source': <ball_device.bd_plunger>, 'mechanical_eject': False, 'num_attempts': 0}
+2026-06-17 15:46:53,164 : INFO : ball_device.bd_plunger : Wait for ball to leave device
+2026-06-17 15:46:53,164 : INFO : coil.c_auto_launch : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-17 15:46:53,206 : INFO : SwitchController : <<<<<<< 's_shooter_lane' inactive >>>>>>>
+2026-06-17 15:46:53,212 : INFO : ball_device.bd_plunger : State: ball_left
+2026-06-17 15:46:53,213 : INFO : ball_device.bd_plunger : Ball left
+2026-06-17 15:46:53,213 : INFO : ball_device.bd_plunger : Wait for confirm with timeout 0.5
+2026-06-17 15:46:53,708 : INFO : ball_device.bd_plunger : State: failed_confirm
+2026-06-17 15:46:53,708 : INFO : ball_device.bd_plunger : Got timeout (0.5s) before confirm from <playfield.playfield>
+2026-06-17 15:46:53,802 : INFO : ball_device.bd_plunger : Confirming eject because target is playfield and ball did not return.
+2026-06-17 15:46:53,802 : INFO : ball_device.bd_plunger : Eject successful
+2026-06-17 15:46:53,802 : INFO : EventManager : Event: ======'balldevice_bd_plunger_ball_eject_success'====== Args={'balls': 1, 'target': <playfield.playfield>}
+2026-06-17 15:46:53,804 : INFO : EventManager : Event: ======'balldevice_playfield_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'device': <playfield.playfield>}
+2026-06-17 15:46:53,805 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 1, 'change': 1}
+2026-06-17 15:46:53,805 : INFO : EventManager : Event: ======'balldevice_bd_plunger_ball_count_changed'====== Args={'balls': 0}
+2026-06-17 15:46:53,805 : INFO : ball_device.bd_plunger : State: idle
+2026-06-17 15:46:54,841 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:46:54,842 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:46:54,842 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:46:54,842 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:46:54,842 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'gameover'}
+2026-06-17 15:46:54,843 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:46:54,843 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:46:54,843 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:46:59,833 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:46:59,833 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:46:59,834 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:46:59,834 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:46:59,834 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'credits'}
+2026-06-17 15:46:59,834 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:46:59,835 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:46:59,835 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:47:00,996 : INFO : SwitchController : <<<<<<< 's_through_ball_3' active >>>>>>>
+2026-06-17 15:47:01,357 : INFO : SwitchController : <<<<<<< 's_through_ball_3' inactive >>>>>>>
+2026-06-17 15:47:01,557 : INFO : SwitchController : <<<<<<< 's_through_ball_3' active >>>>>>>
+2026-06-17 15:47:01,901 : INFO : SwitchController : <<<<<<< 's_through_ball_3' inactive >>>>>>>
+2026-06-17 15:47:02,120 : INFO : SwitchController : <<<<<<< 's_through_ball_3' active >>>>>>>
+2026-06-17 15:47:02,403 : INFO : SwitchController : <<<<<<< 's_through_ball_3' inactive >>>>>>>
+2026-06-17 15:47:02,655 : INFO : SwitchController : <<<<<<< 's_through_ball_3' active >>>>>>>
+2026-06-17 15:47:02,972 : INFO : SwitchController : <<<<<<< 's_through_ball_3' inactive >>>>>>>
+2026-06-17 15:47:03,304 : INFO : SwitchController : <<<<<<< 's_through_ball_3' active >>>>>>>
+2026-06-17 15:47:03,807 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_count_changed'====== Args={'balls': 3}
+2026-06-17 15:47:03,807 : INFO : ball_device.bd_through : Received unexpected ball
+2026-06-17 15:47:03,808 : INFO : EventManager : Event: ======'balldevice_captured_from_playfield'====== Args={'balls': 1}
+2026-06-17 15:47:03,808 : INFO : EventManager : Event: ======'sw_playfield_active'====== Args={'balls': 1}
+2026-06-17 15:47:03,808 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 0, 'change': -1}
+2026-06-17 15:47:03,809 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'new_available_balls': 1, 'device': <ball_device.bd_through>}
+2026-06-17 15:47:03,809 : INFO : EventManager : Event: ======'ball_drain'====== Args={'device': <ball_device.bd_through>, 'balls': 1}
+2026-06-17 15:47:03,809 : INFO : EventManager : Event: ======'balldevice_balls_available'====== Args={}
+2026-06-17 15:47:03,809 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_entered'====== Args={'new_balls': 1, 'device': <ball_device.bd_through>}
+2026-06-17 15:47:03,811 : INFO : SwitchController : <<<<<<< 's_through_ball_3' inactive >>>>>>>
+2026-06-17 15:47:04,831 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:47:04,831 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:47:04,831 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:47:04,831 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:47:04,832 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'flipdream_logo'}
+2026-06-17 15:47:04,832 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:47:04,832 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:47:04,833 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:47:08,116 : INFO : SwitchController : <<<<<<< 's_through_ball_5' active >>>>>>>
+2026-06-17 15:47:08,444 : INFO : SwitchController : <<<<<<< 's_through_ball_5' inactive >>>>>>>
+2026-06-17 15:47:08,695 : INFO : SwitchController : <<<<<<< 's_through_ball_5' active >>>>>>>
+2026-06-17 15:47:09,041 : INFO : SwitchController : <<<<<<< 's_through_ball_5' inactive >>>>>>>
+2026-06-17 15:47:09,307 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_count_changed'====== Args={'balls': 2}
+2026-06-17 15:47:09,307 : WARNING : ball_device.bd_through : Ball disappeared while idle. This should not normally happen.
+2026-06-17 15:47:09,307 : INFO : EventManager : Event: ======'balldevice_playfield_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'device': <playfield.playfield>}
+2026-06-17 15:47:09,307 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 1, 'change': 1}
+2026-06-17 15:47:09,307 : INFO : ball_device.bd_through : 1 ball(s) missing from device. Mechanical eject? False
+2026-06-17 15:47:09,307 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_missing'====== Args={'balls': 1}
+2026-06-17 15:47:09,308 : INFO : EventManager : Event: ======'balldevice_ball_missing'====== Args={'balls': 1, 'name': 'bd_through'}
+2026-06-17 15:47:09,496 : INFO : SwitchController : <<<<<<< 's_through_ball_5' active >>>>>>>
+2026-06-17 15:47:09,733 : INFO : SwitchController : <<<<<<< 's_through_ball_5' inactive >>>>>>>
+2026-06-17 15:47:09,858 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:47:09,859 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:47:09,859 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:47:09,860 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:47:09,860 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'mpf_logo'}
+2026-06-17 15:47:09,861 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:47:09,861 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:47:09,861 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:47:09,937 : INFO : SwitchController : <<<<<<< 's_through_ball_5' active >>>>>>>
+2026-06-17 15:47:10,283 : INFO : SwitchController : <<<<<<< 's_through_ball_5' inactive >>>>>>>
+2026-06-17 15:47:10,800 : INFO : SwitchController : <<<<<<< 's_through_ball_6' active >>>>>>>
+2026-06-17 15:47:11,004 : INFO : SwitchController : <<<<<<< 's_through_ball_6' inactive >>>>>>>
+2026-06-17 15:47:11,302 : INFO : SwitchController : <<<<<<< 's_through_ball_6' active >>>>>>>
+2026-06-17 15:47:11,506 : INFO : SwitchController : <<<<<<< 's_through_ball_6' inactive >>>>>>>
+2026-06-17 15:47:11,802 : INFO : SwitchController : <<<<<<< 's_through_ball_6' active >>>>>>>
+2026-06-17 15:47:12,129 : INFO : SwitchController : <<<<<<< 's_through_ball_6' inactive >>>>>>>
+2026-06-17 15:47:14,871 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:47:14,871 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:47:14,871 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:47:14,871 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:47:14,871 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'last_scores_1p'}
+2026-06-17 15:47:14,871 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:47:14,871 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:47:14,871 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:47:19,874 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:47:19,874 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:47:19,874 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:47:19,874 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:47:19,875 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'Grand_Champion'}
+2026-06-17 15:47:19,875 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:47:19,875 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:47:19,875 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:47:22,718 : INFO : SwitchController : <<<<<<< 's_through_ball_6' active >>>>>>>
+2026-06-17 15:47:23,218 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_count_changed'====== Args={'balls': 3}
+2026-06-17 15:47:23,219 : INFO : ball_device.bd_through : Received unexpected ball
+2026-06-17 15:47:23,219 : INFO : EventManager : Event: ======'balldevice_captured_from_playfield'====== Args={'balls': 1}
+2026-06-17 15:47:23,219 : INFO : EventManager : Event: ======'sw_playfield_active'====== Args={'balls': 1}
+2026-06-17 15:47:23,219 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 0, 'change': -1}
+2026-06-17 15:47:23,220 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'new_available_balls': 1, 'device': <ball_device.bd_through>}
+2026-06-17 15:47:23,220 : INFO : EventManager : Event: ======'ball_drain'====== Args={'device': <ball_device.bd_through>, 'balls': 1}
+2026-06-17 15:47:23,220 : INFO : EventManager : Event: ======'balldevice_balls_available'====== Args={}
+2026-06-17 15:47:23,220 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_entered'====== Args={'new_balls': 1, 'device': <ball_device.bd_through>}
+2026-06-17 15:47:23,582 : INFO : SwitchController : <<<<<<< 's_through_ball_6' inactive >>>>>>>
+2026-06-17 15:47:23,819 : INFO : SwitchController : <<<<<<< 's_through_ball_6' active >>>>>>>
+2026-06-17 15:47:24,556 : INFO : SwitchController : <<<<<<< 's_through_ball_6' inactive >>>>>>>
+2026-06-17 15:47:24,767 : INFO : SwitchController : <<<<<<< 's_through_ball_6' active >>>>>>>
+2026-06-17 15:47:24,884 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:47:24,885 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:47:24,885 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:47:24,885 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:47:24,885 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'High_Scores'}
+2026-06-17 15:47:24,885 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:47:24,886 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:47:24,886 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:47:25,859 : INFO : SwitchController : <<<<<<< 's_through_ball_6' inactive >>>>>>>
+2026-06-17 15:47:29,887 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:47:29,887 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:47:29,887 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:47:29,887 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:47:29,887 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'title'}
+2026-06-17 15:47:29,888 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:47:29,888 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:47:29,888 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:47:31,365 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_count_changed'====== Args={'balls': 2}
+2026-06-17 15:47:31,365 : WARNING : ball_device.bd_through : Ball disappeared while idle. This should not normally happen.
+2026-06-17 15:47:31,365 : INFO : EventManager : Event: ======'balldevice_playfield_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'device': <playfield.playfield>}
+2026-06-17 15:47:31,365 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 1, 'change': 1}
+2026-06-17 15:47:31,365 : INFO : ball_device.bd_through : 1 ball(s) missing from device. Mechanical eject? False
+2026-06-17 15:47:31,366 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_missing'====== Args={'balls': 1}
+2026-06-17 15:47:31,366 : INFO : EventManager : Event: ======'balldevice_ball_missing'====== Args={'balls': 1, 'name': 'bd_through'}
+2026-06-17 15:47:34,889 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:47:34,889 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:47:34,890 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:47:34,890 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:47:34,890 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'gameover'}
+2026-06-17 15:47:34,890 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:47:34,890 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:47:34,891 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:47:39,888 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:47:39,889 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:47:39,889 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:47:39,889 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:47:39,889 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'credits'}
+2026-06-17 15:47:39,890 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:47:39,890 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:47:39,890 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:47:44,874 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:47:44,876 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:47:44,876 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:47:44,877 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:47:44,877 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'flipdream_logo'}
+2026-06-17 15:47:44,878 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:47:44,878 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:47:44,878 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:47:49,887 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:47:49,888 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:47:49,889 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:47:49,889 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:47:49,889 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'mpf_logo'}
+2026-06-17 15:47:49,890 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:47:49,890 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:47:49,890 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:47:54,881 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:47:54,881 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:47:54,881 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:47:54,881 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:47:54,881 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'last_scores_1p'}
+2026-06-17 15:47:54,881 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:47:54,881 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:47:54,881 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:47:59,900 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:47:59,901 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:47:59,901 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:47:59,901 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:47:59,902 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'Grand_Champion'}
+2026-06-17 15:47:59,903 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:47:59,903 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:47:59,904 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:48:04,884 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:48:04,884 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:48:04,885 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:48:04,885 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:48:04,885 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'High_Scores'}
+2026-06-17 15:48:04,885 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:48:04,885 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:48:04,885 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:48:07,326 : INFO : SwitchController : <<<<<<< 's_through_ball_6' active >>>>>>>
+2026-06-17 15:48:07,419 : INFO : SwitchController : <<<<<<< 's_through_ball_6' inactive >>>>>>>
+2026-06-17 15:48:08,168 : INFO : SwitchController : <<<<<<< 's_through_ball_6' active >>>>>>>
+2026-06-17 15:48:08,264 : INFO : SwitchController : <<<<<<< 's_through_ball_6' inactive >>>>>>>
+2026-06-17 15:48:08,325 : INFO : SwitchController : <<<<<<< 's_through_ball_6' active >>>>>>>
+2026-06-17 15:48:08,374 : INFO : SwitchController : <<<<<<< 's_through_ball_6' inactive >>>>>>>
+2026-06-17 15:48:08,394 : INFO : SwitchController : <<<<<<< 's_through_ball_6' active >>>>>>>
+2026-06-17 15:48:08,468 : INFO : SwitchController : <<<<<<< 's_through_ball_6' inactive >>>>>>>
+2026-06-17 15:48:09,771 : INFO : SwitchController : <<<<<<< 's_through_ball_6' active >>>>>>>
+2026-06-17 15:48:09,849 : INFO : SwitchController : <<<<<<< 's_through_ball_6' inactive >>>>>>>
+2026-06-17 15:48:09,895 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:48:09,895 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:48:09,895 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:48:09,895 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:48:09,896 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'title'}
+2026-06-17 15:48:09,896 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:48:09,896 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:48:09,896 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:48:14,876 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:48:14,876 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:48:14,876 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:48:14,876 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:48:14,877 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'gameover'}
+2026-06-17 15:48:14,877 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:48:14,877 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:48:14,877 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:48:19,878 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:48:19,878 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:48:19,878 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:48:19,878 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:48:19,878 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'credits'}
+2026-06-17 15:48:19,878 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:48:19,879 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:48:19,879 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:48:24,876 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:48:24,876 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:48:24,876 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:48:24,877 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:48:24,877 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'flipdream_logo'}
+2026-06-17 15:48:24,877 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:48:24,877 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:48:24,877 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:48:29,885 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:48:29,885 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:48:29,886 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:48:29,886 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:48:29,886 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'mpf_logo'}
+2026-06-17 15:48:29,887 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:48:29,887 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:48:29,888 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:48:34,883 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:48:34,884 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:48:34,884 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:48:34,884 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:48:34,884 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'last_scores_1p'}
+2026-06-17 15:48:34,885 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:48:34,885 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:48:34,885 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:48:39,880 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:48:39,880 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:48:39,880 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:48:39,880 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:48:39,882 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'Grand_Champion'}
+2026-06-17 15:48:39,882 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:48:39,882 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:48:39,882 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:48:44,880 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:48:44,880 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:48:44,881 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:48:44,881 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:48:44,881 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'High_Scores'}
+2026-06-17 15:48:44,881 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:48:44,881 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:48:44,882 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:48:49,881 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:48:49,882 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:48:49,882 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:48:49,882 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:48:49,882 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'title'}
+2026-06-17 15:48:49,882 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:48:49,882 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:48:49,883 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:48:54,885 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:48:54,885 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:48:54,885 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:48:54,885 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:48:54,885 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'gameover'}
+2026-06-17 15:48:54,886 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:48:54,886 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:48:54,886 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:48:59,883 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:48:59,883 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:48:59,883 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:48:59,884 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:48:59,884 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'credits'}
+2026-06-17 15:48:59,884 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:48:59,884 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:48:59,884 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:49:01,715 : INFO : SwitchController : <<<<<<< 's_shooter_lane' active >>>>>>>
+2026-06-17 15:49:01,822 : INFO : SwitchController : <<<<<<< 's_shooter_lane' inactive >>>>>>>
+2026-06-17 15:49:02,917 : INFO : SwitchController : <<<<<<< 's_shooter_lane' active >>>>>>>
+2026-06-17 15:49:03,075 : INFO : SwitchController : <<<<<<< 's_shooter_lane' inactive >>>>>>>
+2026-06-17 15:49:04,877 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:49:04,878 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:49:04,878 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:49:04,878 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:49:04,878 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'flipdream_logo'}
+2026-06-17 15:49:04,878 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:49:04,879 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:49:04,879 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:49:09,878 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:49:09,878 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:49:09,878 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:49:09,879 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:49:09,879 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'mpf_logo'}
+2026-06-17 15:49:09,879 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:49:09,879 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:49:09,879 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:49:14,875 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:49:14,876 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:49:14,876 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:49:14,876 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:49:14,877 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'last_scores_1p'}
+2026-06-17 15:49:14,877 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:49:14,877 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:49:14,878 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:49:19,882 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:49:19,883 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:49:19,883 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:49:19,883 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:49:19,883 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'Grand_Champion'}
+2026-06-17 15:49:19,883 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:49:19,883 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:49:19,884 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:49:24,321 : INFO : SwitchController : <<<<<<< 's_through_eject' inactive >>>>>>>
+2026-06-17 15:49:24,558 : INFO : SwitchController : <<<<<<< 's_through_eject' active >>>>>>>
+2026-06-17 15:49:24,857 : INFO : SwitchController : <<<<<<< 's_through_eject' inactive >>>>>>>
+2026-06-17 15:49:24,879 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:49:24,879 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:49:24,879 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:49:24,880 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:49:24,880 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'High_Scores'}
+2026-06-17 15:49:24,880 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:49:24,880 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:49:24,880 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:49:25,140 : INFO : SwitchController : <<<<<<< 's_through_eject' active >>>>>>>
+2026-06-17 15:49:25,485 : INFO : SwitchController : <<<<<<< 's_through_eject' inactive >>>>>>>
+2026-06-17 15:49:25,736 : INFO : SwitchController : <<<<<<< 's_through_eject' active >>>>>>>
+2026-06-17 15:49:26,283 : INFO : SwitchController : <<<<<<< 's_through_eject' inactive >>>>>>>
+2026-06-17 15:49:26,879 : INFO : SwitchController : <<<<<<< 's_through_eject' active >>>>>>>
+2026-06-17 15:49:27,330 : INFO : SwitchController : <<<<<<< 's_through_eject' inactive >>>>>>>
+2026-06-17 15:49:27,659 : INFO : SwitchController : <<<<<<< 's_through_eject' active >>>>>>>
+2026-06-17 15:49:29,877 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:49:29,877 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:49:29,877 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:49:29,877 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:49:29,877 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'title'}
+2026-06-17 15:49:29,877 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:49:29,877 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:49:29,877 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:49:34,876 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:49:34,877 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:49:34,877 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:49:34,877 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:49:34,877 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'gameover'}
+2026-06-17 15:49:34,878 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:49:34,878 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:49:34,878 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:49:39,879 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:49:39,879 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:49:39,879 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:49:39,879 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:49:39,880 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'credits'}
+2026-06-17 15:49:39,880 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:49:39,880 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:49:39,880 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:49:44,881 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:49:44,881 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:49:44,882 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:49:44,882 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:49:44,882 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'flipdream_logo'}
+2026-06-17 15:49:44,882 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:49:44,882 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:49:44,882 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:49:49,887 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:49:49,888 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:49:49,888 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:49:49,888 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:49:49,889 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'mpf_logo'}
+2026-06-17 15:49:49,889 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:49:49,890 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:49:49,890 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:49:51,601 : INFO : SwitchController : <<<<<<< 's_through_ball_2' inactive >>>>>>>
+2026-06-17 15:49:51,710 : INFO : SwitchController : <<<<<<< 's_through_ball_2' active >>>>>>>
+2026-06-17 15:49:51,730 : INFO : SwitchController : <<<<<<< 's_through_ball_2' inactive >>>>>>>
+2026-06-17 15:49:51,766 : INFO : SwitchController : <<<<<<< 's_through_ball_2' active >>>>>>>
+2026-06-17 15:49:51,767 : INFO : SwitchController : <<<<<<< 's_through_ball_2' inactive >>>>>>>
+2026-06-17 15:49:52,165 : INFO : SwitchController : <<<<<<< 's_through_ball_2' active >>>>>>>
+2026-06-17 15:49:52,460 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_through_ball_2 from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-17 15:49:52,460 : INFO : SwitchController : <<<<<<< 's_through_ball_2' inactive >>>>>>>
+2026-06-17 15:49:52,963 : INFO : ball_device.bd_through : BCH: Count is unstable. Trying to reorder balls.
+2026-06-17 15:49:52,964 : WARNING : ball_device.bd_through : Cannot reorder device because eject_coil_reorder_pulse is not configured
+2026-06-17 15:49:52,964 : INFO : ball_device.bd_through : BCH: Repulse done. Waiting for balls to settle.
+2026-06-17 15:49:54,880 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:49:54,881 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:49:54,881 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:49:54,881 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:49:54,882 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'last_scores_1p'}
+2026-06-17 15:49:54,882 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:49:54,882 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:49:54,882 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:49:59,886 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:49:59,886 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:49:59,886 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:49:59,886 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:49:59,887 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'Grand_Champion'}
+2026-06-17 15:49:59,887 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:49:59,887 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:49:59,887 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:49:59,917 : INFO : SwitchController : <<<<<<< 's_through_eject' inactive >>>>>>>
+2026-06-17 15:50:00,720 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_through_eject from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-17 15:50:00,798 : INFO : SwitchController : <<<<<<< 's_through_eject' active >>>>>>>
+2026-06-17 15:50:00,956 : INFO : SwitchController : <<<<<<< 's_through_eject' inactive >>>>>>>
+2026-06-17 15:50:04,803 : INFO : SwitchController : <<<<<<< 's_through_eject' active >>>>>>>
+2026-06-17 15:50:04,881 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:50:04,881 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:50:04,881 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:50:04,882 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:50:04,882 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'High_Scores'}
+2026-06-17 15:50:04,882 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:50:04,882 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:50:04,882 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:50:05,101 : INFO : SwitchController : <<<<<<< 's_through_eject' inactive >>>>>>>
+2026-06-17 15:50:05,148 : INFO : SwitchController : <<<<<<< 's_through_eject' active >>>>>>>
+2026-06-17 15:50:05,414 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_count_changed'====== Args={'balls': 0}
+2026-06-17 15:50:05,415 : WARNING : ball_device.bd_through : Ball disappeared while idle. This should not normally happen.
+2026-06-17 15:50:05,415 : INFO : EventManager : Event: ======'balldevice_playfield_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'device': <playfield.playfield>}
+2026-06-17 15:50:05,415 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 2, 'change': 1}
+2026-06-17 15:50:05,415 : INFO : ball_device.bd_through : 1 ball(s) missing from device. Mechanical eject? False
+2026-06-17 15:50:05,415 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_missing'====== Args={'balls': 1}
+2026-06-17 15:50:05,416 : INFO : EventManager : Event: ======'balldevice_ball_missing'====== Args={'balls': 1, 'name': 'bd_through'}
+2026-06-17 15:50:05,416 : WARNING : ball_device.bd_through : Ball disappeared while idle. This should not normally happen.
+2026-06-17 15:50:05,416 : INFO : EventManager : Event: ======'balldevice_playfield_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'device': <playfield.playfield>}
+2026-06-17 15:50:05,416 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 3, 'change': 1}
+2026-06-17 15:50:05,416 : INFO : ball_device.bd_through : 1 ball(s) missing from device. Mechanical eject? False
+2026-06-17 15:50:05,416 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_missing'====== Args={'balls': 1}
+2026-06-17 15:50:05,416 : INFO : EventManager : Event: ======'balldevice_ball_missing'====== Args={'balls': 1, 'name': 'bd_through'}
+2026-06-17 15:50:05,649 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_count_changed'====== Args={'balls': 1}
+2026-06-17 15:50:05,649 : INFO : ball_device.bd_through : Received unexpected ball
+2026-06-17 15:50:05,649 : INFO : EventManager : Event: ======'balldevice_captured_from_playfield'====== Args={'balls': 1}
+2026-06-17 15:50:05,650 : INFO : EventManager : Event: ======'sw_playfield_active'====== Args={'balls': 1}
+2026-06-17 15:50:05,650 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 2, 'change': -1}
+2026-06-17 15:50:05,650 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'new_available_balls': 1, 'device': <ball_device.bd_through>}
+2026-06-17 15:50:05,650 : INFO : EventManager : Event: ======'ball_drain'====== Args={'device': <ball_device.bd_through>, 'balls': 1}
+2026-06-17 15:50:05,650 : INFO : EventManager : Event: ======'balldevice_balls_available'====== Args={}
+2026-06-17 15:50:05,651 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_entered'====== Args={'new_balls': 1, 'device': <ball_device.bd_through>}
+2026-06-17 15:50:05,823 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_through_eject from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-17 15:50:05,839 : INFO : SwitchController : <<<<<<< 's_through_eject' inactive >>>>>>>
+2026-06-17 15:50:05,869 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_through_eject from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-17 15:50:05,869 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_through_eject from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-17 15:50:05,900 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_through_eject from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-17 15:50:05,932 : INFO : SwitchController : <<<<<<< 's_through_eject' active >>>>>>>
+2026-06-17 15:50:05,980 : INFO : SwitchController : <<<<<<< 's_through_eject' inactive >>>>>>>
+2026-06-17 15:50:05,980 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_through_eject from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-17 15:50:06,027 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_through_eject from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-17 15:50:06,059 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_through_eject from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-17 15:50:06,074 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_through_eject from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-17 15:50:06,152 : INFO : SwitchController : <<<<<<< 's_through_eject' active >>>>>>>
+2026-06-17 15:50:06,370 : INFO : SwitchController : <<<<<<< 's_through_eject' inactive >>>>>>>
+2026-06-17 15:50:06,418 : INFO : SwitchController : <<<<<<< 's_through_eject' active >>>>>>>
+2026-06-17 15:50:06,919 : INFO : ball_device.bd_through : BCH: Count is unstable. Trying to reorder balls.
+2026-06-17 15:50:06,919 : WARNING : ball_device.bd_through : Cannot reorder device because eject_coil_reorder_pulse is not configured
+2026-06-17 15:50:06,919 : INFO : ball_device.bd_through : BCH: Repulse done. Waiting for balls to settle.
+2026-06-17 15:50:07,029 : INFO : SwitchController : <<<<<<< 's_through_eject' inactive >>>>>>>
+2026-06-17 15:50:07,828 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_through_eject from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-17 15:50:07,857 : INFO : SwitchController : <<<<<<< 's_through_eject' active >>>>>>>
+2026-06-17 15:50:07,950 : INFO : SwitchController : <<<<<<< 's_through_eject' inactive >>>>>>>
+2026-06-17 15:50:07,998 : INFO : SwitchController : <<<<<<< 's_through_eject' active >>>>>>>
+2026-06-17 15:50:08,046 : INFO : SwitchController : <<<<<<< 's_through_eject' inactive >>>>>>>
+2026-06-17 15:50:08,108 : INFO : SwitchController : <<<<<<< 's_through_eject' active >>>>>>>
+2026-06-17 15:50:08,140 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_through_eject from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-17 15:50:08,187 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_through_eject from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-17 15:50:08,233 : INFO : SwitchController : <<<<<<< 's_through_eject' inactive >>>>>>>
+2026-06-17 15:50:08,389 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_through_eject from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-17 15:50:08,436 : INFO : SwitchController : <<<<<<< 's_through_eject' active >>>>>>>
+2026-06-17 15:50:08,529 : INFO : SwitchController : <<<<<<< 's_through_eject' inactive >>>>>>>
+2026-06-17 15:50:08,529 : INFO : SwitchController : <<<<<<< 's_through_eject' active >>>>>>>
+2026-06-17 15:50:08,686 : INFO : SwitchController : <<<<<<< 's_through_eject' inactive >>>>>>>
+2026-06-17 15:50:08,706 : INFO : SwitchController : <<<<<<< 's_through_eject' active >>>>>>>
+2026-06-17 15:50:09,090 : INFO : SwitchController : <<<<<<< 's_through_eject' inactive >>>>>>>
+2026-06-17 15:50:09,137 : INFO : SwitchController : <<<<<<< 's_through_eject' active >>>>>>>
+2026-06-17 15:50:09,137 : INFO : SwitchController : <<<<<<< 's_through_eject' inactive >>>>>>>
+2026-06-17 15:50:09,184 : INFO : SwitchController : <<<<<<< 's_through_eject' active >>>>>>>
+2026-06-17 15:50:09,203 : INFO : SwitchController : <<<<<<< 's_through_eject' inactive >>>>>>>
+2026-06-17 15:50:09,235 : INFO : SwitchController : <<<<<<< 's_through_eject' active >>>>>>>
+2026-06-17 15:50:09,884 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:50:09,884 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:50:09,884 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:50:09,884 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:50:09,885 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'title'}
+2026-06-17 15:50:09,885 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:50:09,885 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:50:09,885 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:50:10,148 : INFO : SwitchController : <<<<<<< 's_through_eject' inactive >>>>>>>
+2026-06-17 15:50:14,886 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:50:14,886 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:50:14,886 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:50:14,886 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:50:14,887 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'gameover'}
+2026-06-17 15:50:14,887 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:50:14,887 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:50:14,887 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:50:15,633 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_count_changed'====== Args={'balls': 0}
+2026-06-17 15:50:15,633 : WARNING : ball_device.bd_through : Ball disappeared while idle. This should not normally happen.
+2026-06-17 15:50:15,633 : INFO : EventManager : Event: ======'balldevice_playfield_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'device': <playfield.playfield>}
+2026-06-17 15:50:15,634 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 3, 'change': 1}
+2026-06-17 15:50:15,634 : INFO : ball_device.bd_through : 1 ball(s) missing from device. Mechanical eject? False
+2026-06-17 15:50:15,634 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_missing'====== Args={'balls': 1}
+2026-06-17 15:50:15,634 : INFO : EventManager : Event: ======'balldevice_ball_missing'====== Args={'balls': 1, 'name': 'bd_through'}
+2026-06-17 15:50:15,665 : INFO : SwitchController : <<<<<<< 's_through_ball_1' active >>>>>>>
+2026-06-17 15:50:16,169 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_count_changed'====== Args={'balls': 1}
+2026-06-17 15:50:16,170 : INFO : ball_device.bd_through : Received unexpected ball
+2026-06-17 15:50:16,170 : INFO : EventManager : Event: ======'balldevice_captured_from_playfield'====== Args={'balls': 1}
+2026-06-17 15:50:16,170 : INFO : EventManager : Event: ======'sw_playfield_active'====== Args={'balls': 1}
+2026-06-17 15:50:16,170 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 2, 'change': -1}
+2026-06-17 15:50:16,170 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'new_available_balls': 1, 'device': <ball_device.bd_through>}
+2026-06-17 15:50:16,170 : INFO : EventManager : Event: ======'ball_drain'====== Args={'device': <ball_device.bd_through>, 'balls': 1}
+2026-06-17 15:50:16,171 : INFO : EventManager : Event: ======'balldevice_balls_available'====== Args={}
+2026-06-17 15:50:16,171 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_entered'====== Args={'new_balls': 1, 'device': <ball_device.bd_through>}
+2026-06-17 15:50:16,173 : INFO : SwitchController : <<<<<<< 's_through_ball_1' inactive >>>>>>>
+2026-06-17 15:50:17,255 : INFO : SwitchController : <<<<<<< 's_through_ball_1' active >>>>>>>
+2026-06-17 15:50:17,598 : INFO : SwitchController : <<<<<<< 's_through_ball_1' inactive >>>>>>>
+2026-06-17 15:50:19,882 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:50:19,882 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:50:19,882 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:50:19,882 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:50:19,882 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'credits'}
+2026-06-17 15:50:19,883 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:50:19,883 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:50:19,883 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:50:21,674 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_count_changed'====== Args={'balls': 0}
+2026-06-17 15:50:21,675 : WARNING : ball_device.bd_through : Ball disappeared while idle. This should not normally happen.
+2026-06-17 15:50:21,675 : INFO : EventManager : Event: ======'balldevice_playfield_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'device': <playfield.playfield>}
+2026-06-17 15:50:21,675 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 3, 'change': 1}
+2026-06-17 15:50:21,675 : INFO : ball_device.bd_through : 1 ball(s) missing from device. Mechanical eject? False
+2026-06-17 15:50:21,675 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_missing'====== Args={'balls': 1}
+2026-06-17 15:50:21,676 : INFO : EventManager : Event: ======'balldevice_ball_missing'====== Args={'balls': 1, 'name': 'bd_through'}
+2026-06-17 15:50:24,885 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:50:24,886 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:50:24,886 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:50:24,886 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:50:24,886 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'flipdream_logo'}
+2026-06-17 15:50:24,886 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:50:24,886 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:50:24,886 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:50:29,884 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:50:29,884 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:50:29,886 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:50:29,886 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:50:29,886 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'mpf_logo'}
+2026-06-17 15:50:29,887 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:50:29,887 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:50:29,887 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:50:34,882 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:50:34,882 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:50:34,883 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:50:34,883 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:50:34,883 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'last_scores_1p'}
+2026-06-17 15:50:34,883 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:50:34,884 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:50:34,884 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:50:39,887 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:50:39,887 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:50:39,888 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:50:39,888 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:50:39,888 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'Grand_Champion'}
+2026-06-17 15:50:39,888 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:50:39,888 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:50:39,889 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:50:44,874 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:50:44,875 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:50:44,875 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:50:44,875 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:50:44,875 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'High_Scores'}
+2026-06-17 15:50:44,876 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:50:44,876 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:50:44,876 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:50:49,885 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:50:49,885 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:50:49,885 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:50:49,886 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:50:49,886 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'title'}
+2026-06-17 15:50:49,886 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:50:49,886 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:50:49,886 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:50:54,879 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:50:54,879 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:50:54,879 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:50:54,879 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:50:54,879 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'gameover'}
+2026-06-17 15:50:54,881 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:50:54,881 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:50:54,881 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:50:55,964 : INFO : SwitchController : <<<<<<< 's_through_ball_2' active >>>>>>>
+2026-06-17 15:50:56,467 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_count_changed'====== Args={'balls': 1}
+2026-06-17 15:50:56,467 : INFO : ball_device.bd_through : Received unexpected ball
+2026-06-17 15:50:56,467 : INFO : EventManager : Event: ======'balldevice_captured_from_playfield'====== Args={'balls': 1}
+2026-06-17 15:50:56,467 : INFO : EventManager : Event: ======'sw_playfield_active'====== Args={'balls': 1}
+2026-06-17 15:50:56,467 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 2, 'change': -1}
+2026-06-17 15:50:56,468 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'new_available_balls': 1, 'device': <ball_device.bd_through>}
+2026-06-17 15:50:56,468 : INFO : EventManager : Event: ======'ball_drain'====== Args={'device': <ball_device.bd_through>, 'balls': 1}
+2026-06-17 15:50:56,468 : INFO : EventManager : Event: ======'balldevice_balls_available'====== Args={}
+2026-06-17 15:50:56,469 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_entered'====== Args={'new_balls': 1, 'device': <ball_device.bd_through>}
+2026-06-17 15:50:56,970 : INFO : SwitchController : <<<<<<< 's_through_ball_2' inactive >>>>>>>
+2026-06-17 15:50:57,532 : INFO : SwitchController : <<<<<<< 's_through_ball_2' active >>>>>>>
+2026-06-17 15:50:57,879 : INFO : SwitchController : <<<<<<< 's_through_ball_2' inactive >>>>>>>
+2026-06-17 15:50:58,240 : INFO : SwitchController : <<<<<<< 's_through_ball_2' active >>>>>>>
+2026-06-17 15:50:58,428 : INFO : SwitchController : <<<<<<< 's_through_ball_2' inactive >>>>>>>
+2026-06-17 15:50:59,132 : INFO : SwitchController : <<<<<<< 's_through_ball_4' active >>>>>>>
+2026-06-17 15:50:59,597 : INFO : SwitchController : <<<<<<< 's_through_ball_4' inactive >>>>>>>
+2026-06-17 15:50:59,831 : INFO : SwitchController : <<<<<<< 's_through_ball_4' active >>>>>>>
+2026-06-17 15:50:59,878 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:50:59,878 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:50:59,878 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:50:59,878 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:50:59,879 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'credits'}
+2026-06-17 15:50:59,879 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:50:59,879 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:50:59,879 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:51:00,195 : INFO : SwitchController : <<<<<<< 's_through_ball_4' inactive >>>>>>>
+2026-06-17 15:51:00,492 : INFO : SwitchController : <<<<<<< 's_through_ball_4' active >>>>>>>
+2026-06-17 15:51:00,778 : INFO : SwitchController : <<<<<<< 's_through_ball_4' inactive >>>>>>>
+2026-06-17 15:51:02,466 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_count_changed'====== Args={'balls': 0}
+2026-06-17 15:51:02,466 : WARNING : ball_device.bd_through : Ball disappeared while idle. This should not normally happen.
+2026-06-17 15:51:02,466 : INFO : EventManager : Event: ======'balldevice_playfield_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'device': <playfield.playfield>}
+2026-06-17 15:51:02,467 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 3, 'change': 1}
+2026-06-17 15:51:02,467 : INFO : ball_device.bd_through : 1 ball(s) missing from device. Mechanical eject? False
+2026-06-17 15:51:02,467 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_missing'====== Args={'balls': 1}
+2026-06-17 15:51:02,467 : INFO : EventManager : Event: ======'balldevice_ball_missing'====== Args={'balls': 1, 'name': 'bd_through'}
+2026-06-17 15:51:04,881 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:51:04,881 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:51:04,881 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:51:04,881 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:51:04,881 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'flipdream_logo'}
+2026-06-17 15:51:04,881 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:51:04,881 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:51:04,881 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:51:09,882 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:51:09,883 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:51:09,883 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:51:09,883 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:51:09,885 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'mpf_logo'}
+2026-06-17 15:51:09,885 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:51:09,886 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:51:09,886 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:51:14,883 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:51:14,884 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:51:14,884 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:51:14,884 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:51:14,885 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'last_scores_1p'}
+2026-06-17 15:51:14,885 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:51:14,885 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:51:14,885 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:51:19,877 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:51:19,877 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:51:19,877 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:51:19,877 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:51:19,878 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'Grand_Champion'}
+2026-06-17 15:51:19,878 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:51:19,878 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:51:19,878 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:51:24,882 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:51:24,882 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:51:24,882 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:51:24,882 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:51:24,882 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'High_Scores'}
+2026-06-17 15:51:24,883 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:51:24,883 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:51:24,883 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:51:27,199 : INFO : SwitchController : <<<<<<< 's_through_ball_3' active >>>>>>>
+2026-06-17 15:51:27,543 : INFO : SwitchController : <<<<<<< 's_through_ball_3' inactive >>>>>>>
+2026-06-17 15:51:27,795 : INFO : SwitchController : <<<<<<< 's_through_ball_3' active >>>>>>>
+2026-06-17 15:51:28,106 : INFO : SwitchController : <<<<<<< 's_through_ball_3' inactive >>>>>>>
+2026-06-17 15:51:28,374 : INFO : SwitchController : <<<<<<< 's_through_ball_3' active >>>>>>>
+2026-06-17 15:51:28,767 : INFO : SwitchController : <<<<<<< 's_through_ball_3' inactive >>>>>>>
+2026-06-17 15:51:29,250 : INFO : SwitchController : <<<<<<< 's_through_ball_3' active >>>>>>>
+2026-06-17 15:51:29,549 : INFO : SwitchController : <<<<<<< 's_through_ball_3' inactive >>>>>>>
+2026-06-17 15:51:29,875 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:51:29,875 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:51:29,875 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:51:29,875 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:51:29,876 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'title'}
+2026-06-17 15:51:29,876 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:51:29,876 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:51:29,876 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:51:30,004 : INFO : SwitchController : <<<<<<< 's_through_ball_3' active >>>>>>>
+2026-06-17 15:51:30,317 : INFO : SwitchController : <<<<<<< 's_through_ball_3' inactive >>>>>>>
+2026-06-17 15:51:30,909 : INFO : SwitchController : <<<<<<< 's_through_ball_3' active >>>>>>>
+2026-06-17 15:51:31,095 : INFO : SwitchController : <<<<<<< 's_through_ball_3' inactive >>>>>>>
+2026-06-17 15:51:31,551 : INFO : SwitchController : <<<<<<< 's_through_ball_6' active >>>>>>>
+2026-06-17 15:51:31,802 : INFO : SwitchController : <<<<<<< 's_through_ball_6' inactive >>>>>>>
+2026-06-17 15:51:32,038 : INFO : SwitchController : <<<<<<< 's_through_ball_6' active >>>>>>>
+2026-06-17 15:51:32,334 : INFO : SwitchController : <<<<<<< 's_through_ball_6' inactive >>>>>>>
+2026-06-17 15:51:32,615 : INFO : SwitchController : <<<<<<< 's_through_ball_6' active >>>>>>>
+2026-06-17 15:51:32,896 : INFO : SwitchController : <<<<<<< 's_through_ball_6' inactive >>>>>>>
+2026-06-17 15:51:33,226 : INFO : SwitchController : <<<<<<< 's_through_ball_6' active >>>>>>>
+2026-06-17 15:51:33,616 : INFO : SwitchController : <<<<<<< 's_through_ball_6' inactive >>>>>>>
+2026-06-17 15:51:33,678 : INFO : SwitchController : <<<<<<< 's_through_ball_6' active >>>>>>>
+2026-06-17 15:51:33,819 : INFO : SwitchController : <<<<<<< 's_through_ball_6' inactive >>>>>>>
+2026-06-17 15:51:34,880 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:51:34,880 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:51:34,880 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:51:34,880 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:51:34,881 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'gameover'}
+2026-06-17 15:51:34,881 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:51:34,881 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:51:34,881 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:51:39,884 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:51:39,884 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:51:39,884 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:51:39,884 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:51:39,885 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'credits'}
+2026-06-17 15:51:39,885 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:51:39,885 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:51:39,885 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:51:44,888 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:51:44,888 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:51:44,889 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:51:44,889 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:51:44,889 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'flipdream_logo'}
+2026-06-17 15:51:44,889 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:51:44,889 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:51:44,890 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:51:49,877 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:51:49,878 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:51:49,878 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:51:49,878 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:51:49,878 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'mpf_logo'}
+2026-06-17 15:51:49,878 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:51:49,879 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:51:49,879 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:51:54,881 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:51:54,881 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:51:54,882 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:51:54,882 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:51:54,882 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'last_scores_1p'}
+2026-06-17 15:51:54,882 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:51:54,882 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:51:54,883 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:51:59,887 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:51:59,887 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:51:59,887 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:51:59,887 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:51:59,889 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'Grand_Champion'}
+2026-06-17 15:51:59,890 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:51:59,890 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:51:59,890 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:52:04,877 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:52:04,878 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:52:04,878 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:52:04,878 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:52:04,878 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'High_Scores'}
+2026-06-17 15:52:04,878 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:52:04,879 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:52:04,879 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:52:07,928 : INFO : SwitchController : <<<<<<< 's_through_ball_4' active >>>>>>>
+2026-06-17 15:52:08,399 : INFO : SwitchController : <<<<<<< 's_through_ball_4' inactive >>>>>>>
+2026-06-17 15:52:08,684 : INFO : SwitchController : <<<<<<< 's_through_ball_4' active >>>>>>>
+2026-06-17 15:52:09,060 : INFO : SwitchController : <<<<<<< 's_through_ball_4' inactive >>>>>>>
+2026-06-17 15:52:09,340 : INFO : SwitchController : <<<<<<< 's_through_ball_4' active >>>>>>>
+2026-06-17 15:52:09,543 : INFO : SwitchController : <<<<<<< 's_through_ball_4' inactive >>>>>>>
+2026-06-17 15:52:09,544 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_through_ball_4 from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-17 15:52:09,839 : INFO : SwitchController : <<<<<<< 's_through_ball_3' active >>>>>>>
+2026-06-17 15:52:09,886 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:52:09,886 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:52:09,886 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:52:09,886 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:52:09,887 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'title'}
+2026-06-17 15:52:09,887 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:52:09,887 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:52:09,887 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:52:10,342 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_count_changed'====== Args={'balls': 1}
+2026-06-17 15:52:10,342 : INFO : ball_device.bd_through : Received unexpected ball
+2026-06-17 15:52:10,342 : INFO : EventManager : Event: ======'balldevice_captured_from_playfield'====== Args={'balls': 1}
+2026-06-17 15:52:10,342 : INFO : EventManager : Event: ======'sw_playfield_active'====== Args={'balls': 1}
+2026-06-17 15:52:10,343 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 2, 'change': -1}
+2026-06-17 15:52:10,343 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'new_available_balls': 1, 'device': <ball_device.bd_through>}
+2026-06-17 15:52:10,343 : INFO : EventManager : Event: ======'ball_drain'====== Args={'device': <ball_device.bd_through>, 'balls': 1}
+2026-06-17 15:52:10,343 : INFO : EventManager : Event: ======'balldevice_balls_available'====== Args={}
+2026-06-17 15:52:10,344 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_entered'====== Args={'new_balls': 1, 'device': <ball_device.bd_through>}
+2026-06-17 15:52:10,924 : INFO : SwitchController : <<<<<<< 's_through_ball_3' inactive >>>>>>>
+2026-06-17 15:52:11,111 : INFO : SwitchController : <<<<<<< 's_through_ball_3' active >>>>>>>
+2026-06-17 15:52:11,313 : INFO : SwitchController : <<<<<<< 's_through_ball_3' inactive >>>>>>>
+2026-06-17 15:52:11,675 : INFO : SwitchController : <<<<<<< 's_through_ball_4' active >>>>>>>
+2026-06-17 15:52:11,863 : INFO : SwitchController : <<<<<<< 's_through_ball_4' inactive >>>>>>>
+2026-06-17 15:52:12,051 : INFO : SwitchController : <<<<<<< 's_through_ball_4' active >>>>>>>
+2026-06-17 15:52:12,225 : INFO : SwitchController : <<<<<<< 's_through_ball_4' inactive >>>>>>>
+2026-06-17 15:52:12,364 : INFO : SwitchController : <<<<<<< 's_through_ball_4' active >>>>>>>
+2026-06-17 15:52:12,490 : INFO : SwitchController : <<<<<<< 's_through_ball_4' inactive >>>>>>>
+2026-06-17 15:52:12,803 : INFO : SwitchController : <<<<<<< 's_through_ball_5' active >>>>>>>
+2026-06-17 15:52:13,129 : INFO : SwitchController : <<<<<<< 's_through_ball_5' inactive >>>>>>>
+2026-06-17 15:52:13,300 : INFO : SwitchController : <<<<<<< 's_through_ball_5' active >>>>>>>
+2026-06-17 15:52:13,538 : INFO : SwitchController : <<<<<<< 's_through_ball_5' inactive >>>>>>>
+2026-06-17 15:52:13,693 : INFO : SwitchController : <<<<<<< 's_through_ball_5' active >>>>>>>
+2026-06-17 15:52:13,927 : INFO : SwitchController : <<<<<<< 's_through_ball_5' inactive >>>>>>>
+2026-06-17 15:52:14,083 : INFO : SwitchController : <<<<<<< 's_through_ball_5' active >>>>>>>
+2026-06-17 15:52:14,191 : INFO : SwitchController : <<<<<<< 's_through_ball_5' inactive >>>>>>>
+2026-06-17 15:52:14,881 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:52:14,883 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:52:14,883 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:52:14,883 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:52:14,883 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'gameover'}
+2026-06-17 15:52:14,883 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:52:14,884 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:52:14,884 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:52:19,677 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_count_changed'====== Args={'balls': 0}
+2026-06-17 15:52:19,677 : WARNING : ball_device.bd_through : Ball disappeared while idle. This should not normally happen.
+2026-06-17 15:52:19,677 : INFO : EventManager : Event: ======'balldevice_playfield_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'device': <playfield.playfield>}
+2026-06-17 15:52:19,678 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 3, 'change': 1}
+2026-06-17 15:52:19,678 : INFO : ball_device.bd_through : 1 ball(s) missing from device. Mechanical eject? False
+2026-06-17 15:52:19,678 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_missing'====== Args={'balls': 1}
+2026-06-17 15:52:19,678 : INFO : EventManager : Event: ======'balldevice_ball_missing'====== Args={'balls': 1, 'name': 'bd_through'}
+2026-06-17 15:52:19,883 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:52:19,883 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:52:19,884 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:52:19,884 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:52:19,884 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'credits'}
+2026-06-17 15:52:19,884 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:52:19,884 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:52:19,884 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:52:24,881 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:52:24,881 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:52:24,881 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:52:24,882 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:52:24,882 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'flipdream_logo'}
+2026-06-17 15:52:24,882 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:52:24,883 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:52:24,883 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:52:29,877 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:52:29,878 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:52:29,878 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:52:29,878 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:52:29,878 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'mpf_logo'}
+2026-06-17 15:52:29,878 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:52:29,878 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:52:29,879 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:52:30,253 : INFO : SwitchController : <<<<<<< 's_through_ball_6' active >>>>>>>
+2026-06-17 15:52:30,502 : INFO : SwitchController : <<<<<<< 's_through_ball_6' inactive >>>>>>>
+2026-06-17 15:52:30,675 : INFO : SwitchController : <<<<<<< 's_through_ball_6' active >>>>>>>
+2026-06-17 15:52:30,909 : INFO : SwitchController : <<<<<<< 's_through_ball_6' inactive >>>>>>>
+2026-06-17 15:52:31,109 : INFO : SwitchController : <<<<<<< 's_through_ball_6' active >>>>>>>
+2026-06-17 15:52:31,395 : INFO : SwitchController : <<<<<<< 's_through_ball_6' inactive >>>>>>>
+2026-06-17 15:52:31,566 : INFO : SwitchController : <<<<<<< 's_through_ball_6' active >>>>>>>
+2026-06-17 15:52:31,643 : INFO : SwitchController : <<<<<<< 's_through_ball_6' inactive >>>>>>>
+2026-06-17 15:52:34,889 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:52:34,889 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:52:34,889 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:52:34,890 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:52:34,890 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'last_scores_1p'}
+2026-06-17 15:52:34,890 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:52:34,890 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:52:34,890 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:52:39,883 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:52:39,883 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:52:39,883 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:52:39,883 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:52:39,884 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'Grand_Champion'}
+2026-06-17 15:52:39,884 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:52:39,884 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:52:39,884 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:52:44,882 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:52:44,882 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:52:44,882 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:52:44,882 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:52:44,883 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'High_Scores'}
+2026-06-17 15:52:44,883 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:52:44,883 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:52:44,883 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:52:49,886 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:52:49,886 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:52:49,886 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:52:49,886 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:52:49,887 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'title'}
+2026-06-17 15:52:49,887 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:52:49,887 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:52:49,887 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:52:54,885 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:52:54,886 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:52:54,886 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:52:54,886 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:52:54,886 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'gameover'}
+2026-06-17 15:52:54,887 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:52:54,887 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:52:54,887 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:52:59,876 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:52:59,877 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:52:59,877 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:52:59,877 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:52:59,877 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'credits'}
+2026-06-17 15:52:59,877 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:52:59,878 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:52:59,878 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:53:04,879 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:53:04,879 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:53:04,879 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:53:04,879 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:53:04,880 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'flipdream_logo'}
+2026-06-17 15:53:04,880 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:53:04,880 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:53:04,880 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:53:07,025 : INFO : SwitchController : <<<<<<< 's_through_ball_6' active >>>>>>>
+2026-06-17 15:53:07,525 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_count_changed'====== Args={'balls': 1}
+2026-06-17 15:53:07,526 : INFO : ball_device.bd_through : Received unexpected ball
+2026-06-17 15:53:07,526 : INFO : EventManager : Event: ======'balldevice_captured_from_playfield'====== Args={'balls': 1}
+2026-06-17 15:53:07,527 : INFO : EventManager : Event: ======'sw_playfield_active'====== Args={'balls': 1}
+2026-06-17 15:53:07,527 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 2, 'change': -1}
+2026-06-17 15:53:07,527 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'new_available_balls': 1, 'device': <ball_device.bd_through>}
+2026-06-17 15:53:07,528 : INFO : EventManager : Event: ======'ball_drain'====== Args={'device': <ball_device.bd_through>, 'balls': 1}
+2026-06-17 15:53:07,528 : INFO : EventManager : Event: ======'balldevice_balls_available'====== Args={}
+2026-06-17 15:53:07,528 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_entered'====== Args={'new_balls': 1, 'device': <ball_device.bd_through>}
+2026-06-17 15:53:07,963 : INFO : SwitchController : <<<<<<< 's_through_ball_6' inactive >>>>>>>
+2026-06-17 15:53:08,136 : INFO : SwitchController : <<<<<<< 's_through_ball_5' active >>>>>>>
+2026-06-17 15:53:08,797 : INFO : SwitchController : <<<<<<< 's_through_ball_5' inactive >>>>>>>
+2026-06-17 15:53:09,279 : INFO : SwitchController : <<<<<<< 's_through_ball_4' active >>>>>>>
+2026-06-17 15:53:09,875 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:53:09,875 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:53:09,875 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:53:09,875 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:53:09,876 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'mpf_logo'}
+2026-06-17 15:53:09,876 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:53:09,876 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:53:09,876 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:53:09,970 : INFO : SwitchController : <<<<<<< 's_through_ball_4' inactive >>>>>>>
+2026-06-17 15:53:10,111 : INFO : SwitchController : <<<<<<< 's_through_ball_3' active >>>>>>>
+2026-06-17 15:53:10,833 : INFO : SwitchController : <<<<<<< 's_through_ball_3' inactive >>>>>>>
+2026-06-17 15:53:11,207 : INFO : SwitchController : <<<<<<< 's_through_ball_2' active >>>>>>>
+2026-06-17 15:53:11,976 : INFO : SwitchController : <<<<<<< 's_through_ball_2' inactive >>>>>>>
+2026-06-17 15:53:14,883 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:53:14,884 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:53:14,884 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:53:14,884 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:53:14,884 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'last_scores_1p'}
+2026-06-17 15:53:14,884 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:53:14,885 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:53:14,885 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:53:17,455 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_count_changed'====== Args={'balls': 0}
+2026-06-17 15:53:17,455 : WARNING : ball_device.bd_through : Ball disappeared while idle. This should not normally happen.
+2026-06-17 15:53:17,455 : INFO : EventManager : Event: ======'balldevice_playfield_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'device': <playfield.playfield>}
+2026-06-17 15:53:17,456 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 3, 'change': 1}
+2026-06-17 15:53:17,456 : INFO : ball_device.bd_through : 1 ball(s) missing from device. Mechanical eject? False
+2026-06-17 15:53:17,456 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_missing'====== Args={'balls': 1}
+2026-06-17 15:53:17,456 : INFO : EventManager : Event: ======'balldevice_ball_missing'====== Args={'balls': 1, 'name': 'bd_through'}
+2026-06-17 15:53:19,888 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:53:19,889 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:53:19,889 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:53:19,889 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:53:19,889 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'Grand_Champion'}
+2026-06-17 15:53:19,889 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:53:19,889 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:53:19,889 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:53:21,545 : INFO : SwitchController : <<<<<<< 's_through_eject' active >>>>>>>
+2026-06-17 15:53:22,050 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_count_changed'====== Args={'balls': 1}
+2026-06-17 15:53:22,053 : INFO : ball_device.bd_through : Received unexpected ball
+2026-06-17 15:53:22,053 : INFO : EventManager : Event: ======'balldevice_captured_from_playfield'====== Args={'balls': 1}
+2026-06-17 15:53:22,054 : INFO : EventManager : Event: ======'sw_playfield_active'====== Args={'balls': 1}
+2026-06-17 15:53:22,054 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 2, 'change': -1}
+2026-06-17 15:53:22,054 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'new_available_balls': 1, 'device': <ball_device.bd_through>}
+2026-06-17 15:53:22,055 : INFO : EventManager : Event: ======'ball_drain'====== Args={'device': <ball_device.bd_through>, 'balls': 1}
+2026-06-17 15:53:22,055 : INFO : EventManager : Event: ======'balldevice_balls_available'====== Args={}
+2026-06-17 15:53:22,055 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_entered'====== Args={'new_balls': 1, 'device': <ball_device.bd_through>}
+2026-06-17 15:53:23,202 : INFO : SwitchController : <<<<<<< 's_through_eject' inactive >>>>>>>
+2026-06-17 15:53:24,881 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:53:24,881 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:53:24,882 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:53:24,882 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:53:24,882 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'High_Scores'}
+2026-06-17 15:53:24,882 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:53:24,883 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:53:24,883 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:53:25,554 : INFO : SwitchController : <<<<<<< 's_shooter_lane' active >>>>>>>
+2026-06-17 15:53:25,696 : INFO : SwitchController : <<<<<<< 's_shooter_lane' inactive >>>>>>>
+2026-06-17 15:53:26,539 : INFO : SwitchController : <<<<<<< 's_shooter_lane' active >>>>>>>
+2026-06-17 15:53:26,725 : INFO : SwitchController : <<<<<<< 's_shooter_lane' inactive >>>>>>>
+2026-06-17 15:53:28,684 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_count_changed'====== Args={'balls': 0}
+2026-06-17 15:53:28,684 : WARNING : ball_device.bd_through : Ball disappeared while idle. This should not normally happen.
+2026-06-17 15:53:28,684 : INFO : EventManager : Event: ======'balldevice_playfield_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'device': <playfield.playfield>}
+2026-06-17 15:53:28,684 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 3, 'change': 1}
+2026-06-17 15:53:28,684 : INFO : ball_device.bd_through : 1 ball(s) missing from device. Mechanical eject? False
+2026-06-17 15:53:28,684 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_missing'====== Args={'balls': 1}
+2026-06-17 15:53:28,685 : INFO : EventManager : Event: ======'balldevice_ball_missing'====== Args={'balls': 1, 'name': 'bd_through'}
+2026-06-17 15:53:29,888 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 15:53:29,888 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 15:53:29,888 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:53:29,889 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 15:53:29,889 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'title'}
+2026-06-17 15:53:29,889 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 15:53:29,889 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:53:29,889 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 15:53:32,432 : INFO : Machine : Shutting down...
+2026-06-17 15:53:32,433 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2026-06-17 15:53:32,439 : INFO : root : MPF run loop ended.

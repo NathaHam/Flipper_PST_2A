@@ -16,43 +16,43 @@ lights:
   
   cabine_1:
     type: rgb
-    number:
+    number: 1-26-27-28
     platform_settings:
       polarity: true
   
   cabine_2:
     type: rgb
-    number:
+    number: 1-5-6-7
     platform_settings:
       polarity: true
   
   cabine_3:
     type: rgb
-    number:
+    number: 1-8-9-10
     platform_settings:
       polarity: true
   
-  cabine_4:
+  cabine_4: 
     type: rgb
-    number:
+    number: 1-11-15-16
     platform_settings:
       polarity: true
 
 
   cible_heal:
     type: rgb
-    number:
+    number: 1-17-18-19
     platform_settings:
       polarity: true 
 
-  cible_ennemi:
+  cible_ennemi: 
     type: rgb
-    number:
+    number: 1-20-21-22
     platform_settings:
       polarity: true 
 
   cible_jukebox:
     type: rgb
-    number:
+    number: 1-23-24-25
     platform_settings:
       polarity: true 
