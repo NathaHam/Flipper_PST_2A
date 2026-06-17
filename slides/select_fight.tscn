@@ -5,9 +5,11 @@
 
 [node name="MPFSlide" type="Control"]
 layout_mode = 3
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 script = ExtResource("1_ki2qa")
 metadata/_custom_type_script = "uid://dru3usokwlhd3"
 
@@ -19,24 +21,31 @@ color = Color(0.8156863, 0.41568628, 0.3647059, 1)
 
 [node name="Titre" type="Label" parent="ColorRect"]
 layout_mode = 1
-anchors_preset = 5
+anchors_preset = 8
 anchor_left = 0.5
+anchor_top = 0.5
 anchor_right = 0.5
-offset_left = -961.0
-offset_top = 490.0
-offset_right = 953.0
-offset_bottom = 736.0
+anchor_bottom = 0.5
+offset_left = -957.0
+offset_top = -123.0
+offset_right = 957.0
+offset_bottom = 123.0
 grow_horizontal = 2
+grow_vertical = 2
 theme_override_font_sizes/font_size = 180
 text = "FIGHT MODE"
 horizontal_alignment = 1
 
 [node name="MPFVariable" type="Label" parent="."]
-layout_mode = 0
-offset_left = 745.0
-offset_top = 767.0
-offset_right = 1024.0
-offset_bottom = 863.0
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -139.5
+offset_top = 100.0
+offset_right = 139.5
+offset_bottom = 196.0
+grow_horizontal = 2
 theme_override_font_sizes/font_size = 70
 text = "timer : 5"
 script = ExtResource("2_dslfn")
@@ -45,10 +54,17 @@ template_string = "timer : %s"
 metadata/_custom_type_script = "uid://bfvhmv2eirpua"
 
 [node name="Label" type="Label" parent="."]
-layout_mode = 0
-offset_left = 600.0
-offset_top = 978.0
-offset_right = 1918.0
-offset_bottom = 1074.0
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -659.0
+offset_top = -196.0
+offset_right = 659.0
+offset_bottom = -100.0
+grow_horizontal = 2
+grow_vertical = 0
 theme_override_font_sizes/font_size = 70
 text = "hit the right button to see next modes"

@@ -7,9 +7,15 @@ mode:
 
 
 event_player:
-  slingshot_left_hit: start_mode_hurryup
-  slingshot_right_hit: start_mode_hurryup
+  logicblock_slingshot_count_complete: start_mode_hurryup
   mode_hurryup_stopped: mode_base_started
+
+counters:
+  slingshot_count:
+    count_events: slingshots_hit
+    starting_count: 0
+    count_complete_value: 6
+    reset_on_complete: true
 
 
 shots:

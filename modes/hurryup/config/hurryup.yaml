@@ -7,8 +7,7 @@ mode:
 
 event_player:
   timer_hurryup_timer_complete: stop_mode_hurryup
-  hurryup_left_hit: stop_mode_hurryup
-  hurryup_right_hit: stop_mode_hurryup
+  hurryup_jukebox_hit: stop_mode_hurryup
   timer_hurryup_timer_tick:
     hurryup_value:
       current_hurryup:
@@ -16,10 +15,8 @@ event_player:
         value: 100_000 - ticks * 1_000
 
 shots:
-  hurryup_left:
-    switch: s_left_slingshot
-  hurryup_right:
-    switch: s_right_slingshot
+  hurryup_jukebox:
+    switch: s_jukebox
 
 slide_player:
   mode_hurryup_started: hurryup_slide
@@ -31,9 +28,7 @@ timers:
     tick_interval: 100ms
 
 variable_player:
-  hurryup_left_hit:
-    score: 100_000 - device.timers.hurryup_timer.ticks * 1_000
-  hurryup_right_hit:
+  hurryup_jukebox_hit:
     score: 100_000 - device.timers.hurryup_timer.ticks * 1_000
 
 sound_player:
