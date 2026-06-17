@@ -44,6 +44,10 @@ coils:
   c_bottom_jet_bumper:
     number: A2-B1-1
     default_pulse_ms: 20
+  
+  c_jukebox:
+    number: A2-B1-2
+    default_pulse_ms: 40
 
 
 #déclaration des bobines à déclenchement automatique (bumper, slingshot etc)

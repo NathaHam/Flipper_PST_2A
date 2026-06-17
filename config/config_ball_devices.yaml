@@ -17,3 +17,9 @@ ball_devices:
     eject_coil: c_auto_launch
     mechanical_eject: true
     eject_timeouts: 0.5s
+  
+  jukebox:
+    ball_switches: s_jukebox
+    eject_coil: c_jukebox
+    mechanical_eject: true
+    eject_timeouts: 0.5s

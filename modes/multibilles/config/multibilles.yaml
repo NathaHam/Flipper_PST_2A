@@ -7,6 +7,7 @@ mode:
 
 event_player:
   player_nb_hits_bumper{value >= 10}: multi_bumpers
+  s_through_ball_5_active: stop_mode_multibilles
 
 
 variable_player:

@@ -76,9 +76,20 @@ switches:
    
   
   
-
+ 
+  s_heal_fight:
+    number: A1-B1-1
+    tags: fight
+  
+  s_middle_stand_target:
+    number: A1-B1-2    
+  
   s_bottom_jet:
     number: A1-B1-3
+  
+  s_ennemi_fight:
+    number: A1-B1-4
+    tags: fight
   
   s_left_jet:
     number: A1-B1-6
@@ -87,18 +98,9 @@ switches:
     number: A1-B1-7
 
   s_jukebox:
-    number: A1-B0-0
+    number: A1-B1-0
 
-  s_ennemi_fight:
-    number: A1-B0-1
-    tags: fight
-  
-  s_heal_fight:
-    number: A1-B0-2
-    tags: fight
 
-  s_middle_stand_target:
-    number: A1-B0-3    
   
   s_cabine_1:
     number: A1-B0-4
