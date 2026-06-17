@@ -15,6 +15,17 @@ variable_player:
     nb_hits_bumper:
       int: 0
       action: set
+  
+  multiballs_bumpers_started:
+    multi_on:
+      int: 1
+      action: set
+  
+  multiballs_bumpers_stopped:
+    multi_on:
+      int: 0
+      action: set
+  
       
   bumpers_hit:
    nb_hits_bumper: 1

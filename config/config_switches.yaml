@@ -4,9 +4,11 @@
 switches:
   s_left_button:
     number: A0-B1-0
+    tags: left_button
     
   s_right_button:
     number: A0-B1-1
+    tags: right_button
    
   s_start_button:
     number: A0-B1-2
@@ -109,7 +111,7 @@ switches:
     number: A1-B0-5
   
   s_cabine_3:
-    number: A1-B0-6
+    number: A1-B0-0
     
   s_cabine_4:
-    number: A1-B0-7
+    number: A1-B1-5

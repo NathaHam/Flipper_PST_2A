@@ -5,13 +5,20 @@ mode:
   stop_events: stop_mode_caroussel,carousel_item_selected, ball_will_end
   code: mpf.modes.carousel.code.carousel.Carousel
   use_wait_queue: true
-  priority: 500
+  priority: 200
  
 mode_settings:
   selectable_items: fight, telephone
-  select_item_events: s_left_button_and_s_right_button_inactive
+  select_item_events: both_buttons_pressed
   next_item_events: next_slide
   previous_item_events: previous_slide
+
+combo_switches:
+  both_buttons:
+    tag_1: left_button
+    tag_2: right_button
+    events_when_both: both_buttons_pressed
+
 
 timers:
   fin_caroussel:
@@ -57,6 +64,11 @@ variable_player:
   carousel_item_highlighted{item=="telephone"}:
     current_caroussel_item: 
       string: "telephone"
+      action: set
+  
+  mode_caroussel_stopped:
+    caroussel_on:
+      int: 0
       action: set
 
 

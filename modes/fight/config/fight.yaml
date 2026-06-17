@@ -74,6 +74,16 @@ event_player:
     - stop_mode_fight
   
 variable_player:
+  mode_fight_started:
+    Fight_on:
+      int: 1
+      action: set
+  
+  mode_fight_stopped:
+    Fight_on:
+      int: 0
+      action: set
+  
   soin{current_player.HP_joueur<5}:
     HP_joueur: 1
   

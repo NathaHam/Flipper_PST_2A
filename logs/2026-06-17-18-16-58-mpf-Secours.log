@@ -405,3 +405,38 @@
 2026-06-17 18:17:41,139 : INFO : Timer.attract_carousel_timer : Starting Timer.
 2026-06-17 18:17:41,139 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
 2026-06-17 18:17:41,140 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 18:17:46,135 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 18:17:46,136 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 18:17:46,136 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 18:17:46,136 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 18:17:46,138 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'High_Scores'}
+2026-06-17 18:17:46,139 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 18:17:46,139 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 18:17:46,140 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 18:17:51,131 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 18:17:51,131 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 18:17:51,133 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 18:17:51,133 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 18:17:51,136 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'title'}
+2026-06-17 18:17:51,138 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 18:17:51,138 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 18:17:51,139 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 18:17:52,418 : INFO : SwitchController : <<<<<<< 's_middle_stand_target' active >>>>>>>
+2026-06-17 18:17:52,750 : INFO : SwitchController : <<<<<<< 's_middle_stand_target' inactive >>>>>>>
+2026-06-17 18:17:56,132 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-17 18:17:56,133 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-17 18:17:56,133 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 18:17:56,133 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-17 18:17:56,134 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'gameover'}
+2026-06-17 18:17:56,135 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-17 18:17:56,135 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 18:17:56,135 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-17 18:17:56,629 : INFO : Machine : Shutting down...
+2026-06-17 18:17:56,629 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2026-06-17 18:17:56,630 : INFO : EventManager : Event: ======'mode_service_will_stop'====== Args={}
+2026-06-17 18:17:56,631 : INFO : EventManager : Event: ======'mode_service_stopping'====== Args={}
+2026-06-17 18:17:56,634 : INFO : Mode.service : Stopped.
+2026-06-17 18:17:56,634 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-17 18:17:56,635 : INFO : EventManager : Event: ======'mode_service_stopped'====== Args={}
+2026-06-17 18:17:56,635 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'service'}
+2026-06-17 18:17:56,641 : INFO : root : MPF run loop ended.

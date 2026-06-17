@@ -7,6 +7,11 @@ mode:
 
 
 variable_player:
+  mode_cibles_started:
+    caroussel_on:
+      int: 0
+      action: set
+  
   cible1_hit:
     nb_hits_ennemi: 1
   
@@ -15,6 +20,7 @@ variable_player:
   
   cible_hit:
     score: 1000
+  
   wait_caroussel:
     caroussel_on:
       int: 1
@@ -25,7 +31,7 @@ variable_player:
 event_player:
   cible1_hit: cible1_touchee
   cible2_hit: cible2_touchee
-  jukebox_hit{current_player.caroussel_on==1}: start_mode_caroussel
+  jukebox_hit{current_player.caroussel_on==1 and current_player.Fight_on==0 and current_player.telephone_on==0}: start_mode_caroussel
     
 
 shots:
@@ -35,12 +41,15 @@ shots:
   cible2:
     switch: s_heal_fight
   
+  cible3:
+    switch: s_middle_stand_target
+  
   jukebox:
     switch: s_jukebox
   
 shot_groups:
  cible:
-  shots: cible1, cible2
+  shots: cible1, cible2, cible3
 
 
 light_player:
@@ -71,6 +80,13 @@ light_player:
   s_jukebox_active:
     cible_jukebox: off
 
+ball_holds:
+  jukebox:
+      balls_to_hold: 1
+      hold_devices: bd_jukebox
+      enable_events: wait_caroussel
+      release_one_events: mode_caroussel_stopped
+
 
 accruals:
   lancer_fight:
@@ -78,4 +94,4 @@ accruals:
       - cible1_touchee
       - cible2_touchee
     events_when_complete: wait_caroussel
-    reset_on_complete: false
+    reset_on_complete: true

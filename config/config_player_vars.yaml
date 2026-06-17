@@ -1,7 +1,6 @@
 #config_version=6
 
 player_vars:
-
   #Utilisé pour End of Ball Bonus
   bumpers_bonus:
     initial_value: 0
@@ -33,12 +32,24 @@ player_vars:
   nb_points_telephone:
     initial_value: 1000000
   
+  telephone_on:
+    initial_value: 0
+  
   
   #Utilisé pour le multibille
   nb_hits_bumper:
     initial_value: 0
   
+  #utilisées dans le mode cibles
+  caroussel_on:
+    initial_value: 0
+  
+  
   #Utilisé pour le mode caroussel
   current_caroussel_item:
     initial_value: fight
     value_type: str
+    
+  #Utilisé dans multibille
+  multi_on:
+    initial_value: 0

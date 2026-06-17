@@ -22,3 +22,7 @@ shots:
 shot_groups:
  cabine:
   shots: cabine1, cabine2, cabine3, cabine4
+  
+variable_player:
+  cabine_hit:
+    score: 1000
