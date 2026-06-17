@@ -32,3 +32,8 @@ player_vars:
   #Utilisé pour le multibille
   nb_hits_bumper:
     initial_value: 0
+  
+  #Utilisé pour le mode caroussel
+  current_caroussel_item:
+    initial_value: fight
+    value_type: str

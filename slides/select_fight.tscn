@@ -1,6 +1,7 @@
-[gd_scene load_steps=2 format=3 uid="uid://bfspejrrw1jb"]
+[gd_scene load_steps=3 format=3 uid="uid://bfspejrrw1jb"]
 
 [ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_ki2qa"]
+[ext_resource type="Script" uid="uid://bfvhmv2eirpua" path="res://addons/mpf-gmc/classes/mpf_variable.gd" id="2_dslfn"]
 
 [node name="MPFSlide" type="Control"]
 layout_mode = 3
@@ -29,3 +30,25 @@ grow_horizontal = 2
 theme_override_font_sizes/font_size = 180
 text = "FIGHT MODE"
 horizontal_alignment = 1
+
+[node name="MPFVariable" type="Label" parent="."]
+layout_mode = 0
+offset_left = 745.0
+offset_top = 767.0
+offset_right = 1024.0
+offset_bottom = 863.0
+theme_override_font_sizes/font_size = 70
+text = "timer : 5"
+script = ExtResource("2_dslfn")
+variable_name = "caroussel_fin_caroussel_tick"
+template_string = "timer : %s"
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 600.0
+offset_top = 978.0
+offset_right = 1918.0
+offset_bottom = 1074.0
+theme_override_font_sizes/font_size = 70
+text = "hit the right button to see next modes"
