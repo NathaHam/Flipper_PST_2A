@@ -20,6 +20,9 @@ variable_player:
     telephone_on:
       int: 0
       action: set
+    multi_on:
+      int: 0
+      action: set
   start_mode_hurryup:
     hurryup_on:
       int: 1
@@ -60,6 +63,14 @@ variable_player:
   cible_hit:
     score: 1000
   
+  multiball_multiballs_bumpers_started:
+    multi_on:
+      int: 1
+      action: set
+  multiball_multiballs_bumpers_ended:
+    multi_on:
+      int: 0
+      action: set
   wait_caroussel:
     caroussel_on:
       int: 1
@@ -68,9 +79,9 @@ variable_player:
     score: 5000
 
 event_player:
-  cible1_hit{current_player.Fight_on==0 and current_player.telephone_on==0}: cible1_touchee
-  cible2_hit{current_player.Fight_on==0 and current_player.telephone_on==0}: cible2_touchee
-  jukebox_hit{current_player.caroussel_on==1 and current_player.Fight_on==0 and current_player.telephone_on==0 and current_player.hurryup_on==0}: start_mode_caroussel
+  cible1_hit{current_player.Fight_on==0 and current_player.telephone_on==0 and current_player.multi_on==0}: cible1_touchee
+  cible2_hit{current_player.Fight_on==0 and current_player.telephone_on==0 and current_player.multi_on==0}: cible2_touchee
+  jukebox_hit{current_player.caroussel_on==1 and current_player.Fight_on==0 and current_player.telephone_on==0 and current_player.hurryup_on==0 and current_player.multi_on==0}: start_mode_caroussel
     
 
 shots:
@@ -124,8 +135,8 @@ ball_holds:
       balls_to_hold: 1
       hold_devices: bd_jukebox
       enable_events: wait_caroussel
-      disable_events: start_mode_fight, start_mode_telephone
-      release_one_events: mode_caroussel_stopped, start_mode_fight, start_mode_telephone
+      disable_events: start_mode_fight, start_mode_telephone, multiball_multiballs_bumpers_started
+      release_one_events: mode_caroussel_stopped, start_mode_fight, start_mode_telephone, multiball_multiballs_bumpers_started
 
 
 accruals:
@@ -135,4 +146,4 @@ accruals:
       - cible2_touchee
     events_when_complete: wait_caroussel
     reset_on_complete: true
-    enable_events: mode_cibles_started, mode_caroussel_stopped, mode_fight_stopped, mode_telephone_stopped
+    enable_events: mode_cibles_started, mode_caroussel_stopped, mode_fight_stopped, mode_telephone_stopped, multiball_multiballs_bumpers_ended

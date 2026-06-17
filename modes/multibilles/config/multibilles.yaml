@@ -2,12 +2,11 @@
 
 mode:
   start_events: start_mode_multibilles
-  stop_events: stop_mode_multibilles, ball_will_end
+  stop_events: stop_mode_multibilles, ball_will_end, multiball_multiballs_bumpers_ended
   priority: 200
 
 event_player:
-  player_nb_hits_bumper{value >= 10}: multi_bumpers
-  s_through_ball_5_active: stop_mode_multibilles
+  player_nb_hits_bumper{value == 10 and current_player.Fight_on==0 and current_player.telephone_on==0}: multi_bumpers
 
 
 variable_player:
@@ -15,29 +14,17 @@ variable_player:
     nb_hits_bumper:
       int: 0
       action: set
-  
-  multiballs_bumpers_started:
-    multi_on:
-      int: 1
-      action: set
-  
-  multiballs_bumpers_stopped:
-    multi_on:
-      int: 0
-      action: set
-  
-      
+
   bumpers_hit:
    nb_hits_bumper: 1
-   
+
 
 multiballs:
   multiballs_bumpers:
     ball_count: 6
     ball_count_type: total
     shoot_again: 5s
-    enable_events: multi_bumpers
-    disable_events: multiballs_bumpers_started
+    disable_events: multiball_multiballs_bumpers_started
     start_events: multi_bumpers
 
 slide_player:
