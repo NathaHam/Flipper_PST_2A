@@ -6,7 +6,7 @@ mode:
   priority: 200
 
 event_player:
-  player_nb_hits_bumper{value >= 20}: multi_bumpers
+  player_nb_hits_bumper{value >= 10}: multi_bumpers
 
 
 variable_player:
