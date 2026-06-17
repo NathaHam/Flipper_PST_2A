@@ -210,6 +210,10 @@ sound_player:
       action: play
       
 show_player:
+  mode_telephone_started:
+    general:
+      loops: -1
+
   appel_cabine_1: 
     cabine_1:
       loops: 0

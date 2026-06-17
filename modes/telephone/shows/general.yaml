@@ -1,0 +1,40 @@
+#show_version=6
+- duration: 0.5s
+  lights:
+    led0: red
+    flash: off
+
+- duration: 0.5s
+  lights:
+    led0: off
+    flash: green
+
+- duration: 0.5s
+  lights:
+    led0: blue
+    flash: off
+
+- duration: 0.5s
+  lights:
+    led0: off
+    flash: white
+
+- duration: 0.5s
+  lights:
+    led0: white
+    flash: off
+
+- duration: 0.5s
+  lights:
+    led0: off
+    flash: red
+
+- duration: 0.5s
+  lights:
+    led0: green
+    flash: off
+
+- duration: 0.5s
+  lights:
+    led0: off
+    flash: blue

@@ -1,11 +1,8 @@
 #show_version=6
 
-- duration: 2.5s
+- duration: 5s
   lights:
-    led0: red
-    flash: off
-
-- duration: 2.5s
-  lights:
-    led0: off
-    flash: red
+    cabine_1: off
+    cabine_2: red
+    cabine_3: off
+    cabine_4: off

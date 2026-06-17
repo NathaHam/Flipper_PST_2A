@@ -13,3 +13,27 @@ lights:
     number: 1-12-13-14
     platform_settings:
       polarity: true
+  
+  cabine_1:
+    type: rgb
+    number:
+    platform_settings:
+      polarity: true
+  
+  cabine_2:
+    type: rgb
+    number:
+    platform_settings:
+      polarity: true
+  
+  cabine_3:
+    type: rgb
+    number:
+    platform_settings:
+      polarity: true
+  
+  cabine_4:
+    type: rgb
+    number:
+    platform_settings:
+      polarity: true
