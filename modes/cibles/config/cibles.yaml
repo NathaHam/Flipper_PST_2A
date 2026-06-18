@@ -60,10 +60,10 @@ variable_player:
   cible2_hit:
     nb_hits_heal: 1
   
-  cible_hit:
+  cible_hit{current_player.Fight_on == 0 and current_player.telephone_on == 0}:
     score: 1000
   
-  cabine_hit:
+  cabine_hit{current_player.telephone_on == 0}:
     score: 1000
   
   multiball_multiballs_bumpers_started:
@@ -113,11 +113,11 @@ shots:
     switch: s_cabine_4
     
 shot_groups:
- cible:
-  shots: cible1, cible2, cible3
+  cible:
+    shots: cible1, cible2, cible3
  
- cabine: 
-   shots: cabine1, cabine2, cabine3, cabine4
+  cabine: 
+    shots: cabine1, cabine2, cabine3, cabine4
 
 
 light_player:
