@@ -63,6 +63,9 @@ variable_player:
   cible_hit:
     score: 1000
   
+  cabine_hit:
+    score: 1000
+  
   multiball_multiballs_bumpers_started:
     multi_on:
       int: 1
@@ -96,10 +99,25 @@ shots:
   
   jukebox:
     switch: s_jukebox
+
+  cabine1:
+    switch: s_cabine_1
   
+  cabine2:
+    switch: s_cabine_2
+  
+  cabine3: 
+    switch: s_cabine_3
+  
+  cabine4: 
+    switch: s_cabine_4
+    
 shot_groups:
  cible:
   shots: cible1, cible2, cible3
+ 
+ cabine: 
+   shots: cabine1, cabine2, cabine3, cabine4
 
 
 light_player:
@@ -147,3 +165,14 @@ accruals:
     events_when_complete: wait_caroussel
     reset_on_complete: true
     enable_events: mode_cibles_started, mode_caroussel_stopped, mode_fight_stopped, mode_telephone_stopped, multiball_multiballs_bumpers_ended
+
+sound_player:
+  cible_hit:
+    Player_punch_5_fight_mode:
+      bus: effects
+      action: play
+      
+  cabine_hit:
+    Player_punch_5_fight_mode:
+      bus: effects
+      action: play

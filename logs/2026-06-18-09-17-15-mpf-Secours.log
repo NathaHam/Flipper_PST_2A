@@ -1,0 +1,65 @@
+2026-06-18 09:17:15,737 : INFO : root : Loading config.
+2026-06-18 09:17:15,747 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2026-06-18 09:17:15,748 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\4f7338bc30cf2c233e3c9dded9ab9dcb.mpf_cache
+2026-06-18 09:17:15,957 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\24a639a11fa09fd97da7811b4dba77a8.mpf_cache
+2026-06-18 09:17:15,958 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\724b0e9d68b249d904bd47c677fcbcf2.mpf_cache
+2026-06-18 09:17:15,960 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\24a639a11fa09fd97da7811b4dba77a8.mpf_cache
+2026-06-18 09:17:15,962 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\83a83f87c71f8f0155be3e4274995f15.mpf_cache
+2026-06-18 09:17:15,963 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\e934997bb52f59800fe449c333f9b2d6.mpf_cache
+2026-06-18 09:17:15,964 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\00336ec2ce2397886fe2393b38d853cd.mpf_cache
+2026-06-18 09:17:15,966 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\d1be3bc0e5f935a433168553505f897b.mpf_cache
+2026-06-18 09:17:15,968 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\2bff24bc69d4721354f261b3dd379a8f.mpf_cache
+2026-06-18 09:17:15,970 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\6789ed3ce046b70c98ca4a9905417eff.mpf_cache
+2026-06-18 09:17:15,971 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\1d0ffec8a3d7df85940cea1013129cde.mpf_cache
+2026-06-18 09:17:15,973 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\e0e3ff7de4af6f93c4e0f8a3fdc7c57f.mpf_cache
+2026-06-18 09:17:15,975 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\afb51d8953a6345b622eabc137920242.mpf_cache
+2026-06-18 09:17:15,977 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\4b68c042a1e12ad8bae568af5787a40c.mpf_cache
+2026-06-18 09:17:15,979 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\804b76060d8d57cc09dd6bb3b504e87e.mpf_cache
+2026-06-18 09:17:15,981 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\f6badf5d2fb13df4072543cb9a0c2d70.mpf_cache
+2026-06-18 09:17:15,983 : WARNING : ConfigProcessor : Config file in cache changed: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\modes\caroussel\config\caroussel.yaml
+2026-06-18 09:17:15,983 : INFO : ConfigProcessor : Loading config from file C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\modes\caroussel\config\caroussel.yaml.
+2026-06-18 09:17:15,990 : INFO : ConfigProcessor : Loading config: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\modes\caroussel\config\caroussel.yaml
+2026-06-18 09:17:15,991 : INFO : ConfigProcessor : Config file cache created: C:\Users\Julie\AppData\Local\Temp\7c0b88be3b8ff0633eff5e390059e5cc.mpf_cache
+2026-06-18 09:17:15,994 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\5c2329b286dd9d85be55ea6086e9ff7f.mpf_cache
+2026-06-18 09:17:15,997 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\08dded849c06c97dea46a0a9fd62657d.mpf_cache
+2026-06-18 09:17:15,999 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\88a84c0d12d2d6e8ab1cade417c17ca2.mpf_cache
+2026-06-18 09:17:16,000 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\d0f54eb5f2e4403e22a21c57237cdc7f.mpf_cache
+2026-06-18 09:17:16,003 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\125ff1c697075a881e1d2907d25088ef.mpf_cache
+2026-06-18 09:17:16,004 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\2b66190ba044c90b1485b65ec30d77c5.mpf_cache
+2026-06-18 09:17:16,006 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\4ac16a3f2737a9f4fe05b91d9862f7d1.mpf_cache
+2026-06-18 09:17:16,008 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\27300a08f06e8ad341d0ad3e967532a8.mpf_cache
+2026-06-18 09:17:16,009 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\b4b5fde52503f28a0423dc94aafbe679.mpf_cache
+2026-06-18 09:17:16,010 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\65f46f420bb6d47507cf457ee93d3fad.mpf_cache
+2026-06-18 09:17:16,011 : INFO : Machine : Mission Pinball Framework Core Engine v0.80.0.dev13
+2026-06-18 09:17:16,011 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': False, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2026-06-18-09-17-15-mpf-Secours.log', 'pause': False, 'production': False, 'text_ui': True, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': None, 'syslog_address': None, 'full_logfile_path': 'C:\\Users\\Julie\\OneDrive\\Documents\\ESIEA\\2A_2025_2026\\PST\\machine\\Flipper_PST_2A\\logs\\2026-06-18-09-17-15-mpf-Secours.log'}
+2026-06-18 09:17:16,012 : INFO : Machine : MPF path: C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf
+2026-06-18 09:17:16,012 : INFO : Machine : Machine path: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A
+2026-06-18 09:17:16,012 : INFO : Machine : Platform: win32
+2026-06-18 09:17:16,012 : INFO : Machine : Python executable location: C:\Users\Julie\Desktop\mpf080_env\Scripts\python.exe
+2026-06-18 09:17:16,012 : INFO : Machine : Python version: 3.12.3 (64-bit)
+2026-06-18 09:17:16,014 : INFO : Machine : Initializing MPF...
+2026-06-18 09:17:16,605 : INFO : P-Roc : Connecting to P-ROC
+2026-06-18 09:17:16,612 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2026-06-18 09:17:16,614 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2026-06-18 09:17:17,615 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2026-06-18 09:17:17,616 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2026-06-18 09:17:18,617 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2026-06-18 09:17:18,617 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2026-06-18 09:17:19,619 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2026-06-18 09:17:19,620 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2026-06-18 09:17:20,623 : WARNING : P-Roc : Failed to instantiate pinproc.PinPROC(7): FT_ListDevices(2)
+. Is your P/P3-Roc connected and powered up?
+2026-06-18 09:17:20,623 : INFO : P-Roc : Will retry creating PinPROC in 1s.
+2026-06-18 09:17:21,327 : INFO : Machine : Starting the main run loop with active modes: []
+2026-06-18 09:17:21,329 : ERROR : root : 'attract'
+Traceback (most recent call last):
+  File "C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\commands\game.py", line 229, in __init__
+    self.machine.run()
+  File "C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf\core\machine.py", line 703, in run
+    if not self.modes['attract'] in self.mode_controller.active_modes:
+           ~~~~~~~~~~^^^^^^^^^^^
+KeyError: 'attract'

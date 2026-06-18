@@ -82,12 +82,25 @@ min_digits = 2
 template_string = "reussi : %s"
 metadata/_custom_type_script = "uid://bfvhmv2eirpua"
 
+[node name="time2" type="Label" parent="."]
+layout_mode = 0
+offset_left = 622.0
+offset_top = 823.0
+offset_right = 1257.0
+offset_bottom = 933.0
+theme_override_font_sizes/font_size = 80
+text = "cabine active : 3"
+script = ExtResource("1_088fb")
+variable_name = "cabine_active"
+template_string = "cabine active : %s"
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
 [node name="time" type="Label" parent="."]
 layout_mode = 0
 offset_left = 248.0
-offset_top = 816.0
+offset_top = 910.0
 offset_right = 1764.0
-offset_bottom = 926.0
+offset_bottom = 1020.0
 theme_override_font_sizes/font_size = 80
 text = "remaining time to pick up the phone : 5"
 script = ExtResource("1_088fb")

@@ -55,4 +55,8 @@ lights:
     type: rgb
     number: 1-23-24-25
     platform_settings:
-      polarity: true 
+      polarity: true
+  
+  cible_milieu:
+    type: rgb
+    number: 1-29-30-31

@@ -17,6 +17,15 @@ shots:
 
   cabine_4:
     switch: s_cabine_4
+  
+  jukebox_droit:
+    switch: s_ennemi_fight
+  
+  jukebox_gauche:
+    switch: s_heal_fight
+  
+  milieu: 
+    switch: s_middle_stand_target
 
 shot_groups:
  cabines:
@@ -25,7 +34,7 @@ shot_groups:
 
 timers:
   fin_telephone:
-    start_value: 120
+    start_value: 60
     end_value: 0
     direction: down
     start_running: true
@@ -54,7 +63,7 @@ timers:
         event: stop_mode_telephone
   
   decroche:
-    start_value: 5
+    start_value: 10
     end_value: 0
     direction: down
     start_running: true
@@ -71,17 +80,23 @@ timers:
 random_event_player:
   timer_appel_suivant_complete:
     events:
-      - appel_cabine_1
-      - appel_cabine_2
+      # - appel_cabine_1
+      # - appel_cabine_2
       - appel_cabine_3
       - appel_cabine_4
+      - appel_jukebox_droit
+      - appel_jukebox_gauche
+      - appel_milieu
    
   demarrage:
     events:
-      - appel_cabine_1
-      - appel_cabine_2
+      # - appel_cabine_1
+      # - appel_cabine_2
       - appel_cabine_3
       - appel_cabine_4
+      - appel_jukebox_droit
+      - appel_jukebox_gauche
+      - appel_milieu
 
 event_player:
   mode_telephone_started:
@@ -102,6 +117,26 @@ event_player:
   appel_cabine_4:
     - restart_timer_decroche
     - start_timer_appel_suivant
+  
+  appel_jukebox_droit:
+    - restart_timer_decroche
+    - start_timer_appel_suivant
+  
+  appel_jukebox_gauche:
+    - restart_timer_decroche
+    - start_timer_appel_suivant
+  
+  appel_milieu:
+    - restart_timer_decroche
+    - start_timer_appel_suivant
+  
+  cabine_1_hit{current_player.cabine_active == 1}: reussi
+  cabine_2_hit{current_player.cabine_active == 2}: reussi
+  cabine_3_hit{current_player.cabine_active == 3}: reussi
+  cabine_4_hit{current_player.cabine_active == 4}: reussi
+  jukebox_droit_hit{current_player.cabine_active == 5}: reussi
+  jukebox_gauche_hit{current_player.cabine_active == 6}: reussi
+  milieu_hit{current_player.cabine_active == 7}: reussi
   
   player_nb_decroche{value>=3}: 
     - victoire_tel
@@ -149,6 +184,21 @@ variable_player:
       int: 4
       action: set
 
+  appel_jukebox_droit:
+    cabine_active:
+      int: 5
+      action: set
+  
+  appel_jukebox_gauche:
+    cabine_active:
+      int: 6
+      action: set
+
+  appel_milieu:
+    cabine_active:
+      int: 7
+      action: set
+
   timer_decroche_complete:
     cabine_active:
       int: 0
@@ -165,6 +215,16 @@ variable_player:
   
   cabine_4_hit{current_player.cabine_active == 0}:
     score: 50000
+  
+  jukebox_droit_hit{current_player.cabine_active == 0}:
+    socre: 50000
+  
+  jukebox_gauche_hit{current_player.cabine_active == 0}:
+    score: 50000
+  
+  milieu_hit{current_player.cabine_active == 0}:
+    score: 50000  
+  
  
  
  
@@ -185,6 +245,14 @@ variable_player:
   cabine_4_hit{current_player.cabine_active == 1}:
     score: 50000
 
+  jukebox_droit_hit{current_player.cabine_active == 1}:
+    socre: 50000
+  
+  jukebox_gauche_hit{current_player.cabine_active == 1}:
+    score: 50000
+  
+  milieu_hit{current_player.cabine_active == 1}:
+    score: 50000  
   
   cabine_1_hit{current_player.cabine_active == 2}:
     score: 50000
@@ -201,7 +269,16 @@ variable_player:
   
   cabine_4_hit{current_player.cabine_active == 2}:
     score: 50000
-    
+
+  jukebox_droit_hit{current_player.cabine_active == 2}:
+    socre: 50000
+  
+  jukebox_gauche_hit{current_player.cabine_active == 2}:
+    score: 50000
+  
+  milieu_hit{current_player.cabine_active == 2}:
+    score: 50000    
+
 
   cabine_1_hit{current_player.cabine_active == 3}:
     score: 50000
@@ -218,7 +295,16 @@ variable_player:
       
   cabine_4_hit{current_player.cabine_active == 3}:
     score: 50000
+
+  jukebox_droit_hit{current_player.cabine_active == 3}:
+    socre: 50000
   
+  jukebox_gauche_hit{current_player.cabine_active == 3}:
+    score: 50000
+  
+  milieu_hit{current_player.cabine_active == 3}:
+    score: 50000  
+
 
   cabine_1_hit{current_player.cabine_active == 4}:
     score: 50000
@@ -236,8 +322,180 @@ variable_player:
       int: 0
       action: set
   
+  jukebox_droit_hit{current_player.cabine_active == 4}:
+    socre: 50000
+  
+  jukebox_gauche_hit{current_player.cabine_active == 4}:
+    score: 50000
+  
+  milieu_hit{current_player.cabine_active == 4}:
+    score: 50000  
+
+
+
+  cabine_1_hit{current_player.cabine_active == 5}:
+    score: 50000
+  
+  cabine_2_hit{current_player.cabine_active == 5}:
+    score: 50000
+  
+  cabine_3_hit{current_player.cabine_active == 5}:
+    score: 50000
+  
+  cabine_4_hit{current_player.cabine_active == 5}:
+    score: 50000
+  
+  jukebox_droit_hit{current_player.cabine_active == 5}:
+    score: 1000000
+    nb_decroche: 1
+    cabine_active:
+      int: 0
+      action: set
+  
+  jukebox_gauche_hit{current_player.cabine_active == 5}:
+    score: 50000
+  
+  milieu_hit{current_player.cabine_active == 5}:
+    score: 50000 
+
+
+
+
+
+  cabine_1_hit{current_player.cabine_active == 6}:
+    score: 50000
+  
+  cabine_2_hit{current_player.cabine_active == 6}:
+    score: 50000
+  
+  cabine_3_hit{current_player.cabine_active == 6}:
+    score: 50000
+  
+  cabine_4_hit{current_player.cabine_active == 6}:
+    score: 50000
+  
+  jukebox_droit_hit{current_player.cabine_active == 6}:
+    socre: 50000
+  
+  jukebox_gauche_hit{current_player.cabine_active == 6}:
+    score: 1000000
+    nb_decroche: 1
+    cabine_active:
+      int: 0
+      action: set
+
+
+
+  cabine_1_hit{current_player.cabine_active == 7}:
+    score: 50000
+  
+  cabine_2_hit{current_player.cabine_active == 7}:
+    score: 50000
+  
+  cabine_3_hit{current_player.cabine_active == 7}:
+    score: 50000
+  
+  cabine_4_hit{current_player.cabine_active == 7}:
+    score: 50000
+  
+  jukebox_droit_hit{current_player.cabine_active == 7}:
+    socre: 50000
+  
+  jukebox_gauche_hit{current_player.cabine_active == 7}:
+    score: 50000
+  
+  milieu_hit{current_player.cabine_active == 7}:
+    score: 1000000
+    nb_decroche: 1
+    cabine_active:
+      int: 0
+      action: set 
+ 
   victoire_tel:
     score: 5000000
+
+
+light_player:
+  reussi:
+    cabine_1: off
+    cabine_2: off
+    cabine_3: off
+    cabine_4: off
+    cible_ennemi: off
+    cible_heal: off
+    cible_milieu: off
+    
+  timer_decroche_complete:
+    cabine_1: off
+    cabine_2: off
+    cabine_3: off
+    cabine_4: off
+    cible_ennemi: off
+    cible_heal: off
+    cible_milieu: off
+
+  appel_cabine_1:
+    cabine_1: blue
+    cabine_2: off
+    cabine_3: off
+    cabine_4: off
+    cible_ennemi: off
+    cible_heal: off
+    cible_milieu: off
+  
+  appel_cabine_2:
+    cabine_1: off
+    cabine_2: red
+    cabine_3: off
+    cabine_4: off
+    cible_ennemi: off
+    cible_heal: off
+    cible_milieu: off
+    
+  appel_cabine_3:
+    cabine_1: off
+    cabine_2: off
+    cabine_3: green
+    cabine_4: off
+    cible_ennemi: off
+    cible_heal: off
+    cible_milieu: off
+  
+  appel_cabine_4:
+    cabine_1: off
+    cabine_2: off
+    cabine_3: off
+    cabine_4: white
+    cible_ennemi: off
+    cible_heal: off
+    cible_milieu: off
+    
+  appel_jukebox_droit:
+    cabine_1: off
+    cabine_2: off
+    cabine_3: off
+    cabine_4: off
+    cible_ennemi: white
+    cible_heal: off
+    cible_milieu: off
+    
+  appel_jukebox_gauche:
+    cabine_1: off
+    cabine_2: off
+    cabine_3: off
+    cabine_4: off
+    cible_ennemi: off
+    cible_heal: white
+    cible_milieu: off
+
+  appel_milieu:
+    cabine_1: off
+    cabine_2: off
+    cabine_3: off
+    cabine_4: off
+    cible_ennemi: off
+    cible_heal: off
+    cible_milieu: white
 
 slide_player:
   mode_telephone_started: telephone
@@ -247,24 +505,3 @@ sound_player:
     telephone:
       bus: music
       action: play
-      
-show_player:
-  mode_telephone_started:
-    general:
-      loops: -1
-      
-  appel_cabine_1: 
-    cabine_1:
-      loops: 0
-  
-  appel_cabine_2: 
-    cabine_2:
-      loops: 0
-  
-  appel_cabine_3:
-    cabine_3:
-      loops: 0
-   
-  appel_cabine_4: 
-    cabine_4:
-      loops: 0

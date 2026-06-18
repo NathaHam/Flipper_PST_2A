@@ -1,0 +1,5 @@
+2026-06-18 10:25:36,601 : INFO : root : Loading MPF Monitor Version 0.57.2
+2026-06-18 10:25:36,725 : INFO : Core : Looking for MPF at localhost:5051
+2026-06-18 10:25:40,466 : INFO : BCP Client : Connected to MPF.
+2026-06-18 10:29:33,699 : INFO : BCP Client : Connected to MPF.
+2026-06-18 10:31:49,731 : INFO : BCP Client : Connected to MPF.

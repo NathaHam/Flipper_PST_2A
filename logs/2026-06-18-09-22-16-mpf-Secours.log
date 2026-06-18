@@ -1,0 +1,1359 @@
+2026-06-18 09:22:16,556 : INFO : root : Loading config.
+2026-06-18 09:22:16,566 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2026-06-18 09:22:16,567 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\4f7338bc30cf2c233e3c9dded9ab9dcb.mpf_cache
+2026-06-18 09:22:16,789 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\24a639a11fa09fd97da7811b4dba77a8.mpf_cache
+2026-06-18 09:22:16,791 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\724b0e9d68b249d904bd47c677fcbcf2.mpf_cache
+2026-06-18 09:22:16,792 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\24a639a11fa09fd97da7811b4dba77a8.mpf_cache
+2026-06-18 09:22:16,795 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\83a83f87c71f8f0155be3e4274995f15.mpf_cache
+2026-06-18 09:22:16,797 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\e934997bb52f59800fe449c333f9b2d6.mpf_cache
+2026-06-18 09:22:16,798 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\00336ec2ce2397886fe2393b38d853cd.mpf_cache
+2026-06-18 09:22:16,800 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\d1be3bc0e5f935a433168553505f897b.mpf_cache
+2026-06-18 09:22:16,802 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\2bff24bc69d4721354f261b3dd379a8f.mpf_cache
+2026-06-18 09:22:16,805 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\6789ed3ce046b70c98ca4a9905417eff.mpf_cache
+2026-06-18 09:22:16,807 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\1d0ffec8a3d7df85940cea1013129cde.mpf_cache
+2026-06-18 09:22:16,809 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\e0e3ff7de4af6f93c4e0f8a3fdc7c57f.mpf_cache
+2026-06-18 09:22:16,811 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\afb51d8953a6345b622eabc137920242.mpf_cache
+2026-06-18 09:22:16,813 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\4b68c042a1e12ad8bae568af5787a40c.mpf_cache
+2026-06-18 09:22:16,814 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\804b76060d8d57cc09dd6bb3b504e87e.mpf_cache
+2026-06-18 09:22:16,851 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\f6badf5d2fb13df4072543cb9a0c2d70.mpf_cache
+2026-06-18 09:22:16,853 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\7c0b88be3b8ff0633eff5e390059e5cc.mpf_cache
+2026-06-18 09:22:16,856 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\5c2329b286dd9d85be55ea6086e9ff7f.mpf_cache
+2026-06-18 09:22:16,859 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\08dded849c06c97dea46a0a9fd62657d.mpf_cache
+2026-06-18 09:22:16,861 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\88a84c0d12d2d6e8ab1cade417c17ca2.mpf_cache
+2026-06-18 09:22:16,862 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\d0f54eb5f2e4403e22a21c57237cdc7f.mpf_cache
+2026-06-18 09:22:16,865 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\125ff1c697075a881e1d2907d25088ef.mpf_cache
+2026-06-18 09:22:16,867 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\2b66190ba044c90b1485b65ec30d77c5.mpf_cache
+2026-06-18 09:22:16,869 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\4ac16a3f2737a9f4fe05b91d9862f7d1.mpf_cache
+2026-06-18 09:22:16,870 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\27300a08f06e8ad341d0ad3e967532a8.mpf_cache
+2026-06-18 09:22:16,872 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\b4b5fde52503f28a0423dc94aafbe679.mpf_cache
+2026-06-18 09:22:16,873 : INFO : ConfigProcessor : Loading config from cache: C:\Users\Julie\AppData\Local\Temp\65f46f420bb6d47507cf457ee93d3fad.mpf_cache
+2026-06-18 09:22:16,875 : INFO : Machine : Mission Pinball Framework Core Engine v0.80.0.dev13
+2026-06-18 09:22:16,875 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': True, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2026-06-18-09-22-16-mpf-Secours.log', 'pause': False, 'production': False, 'text_ui': True, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': None, 'syslog_address': None, 'full_logfile_path': 'C:\\Users\\Julie\\OneDrive\\Documents\\ESIEA\\2A_2025_2026\\PST\\machine\\Flipper_PST_2A\\logs\\2026-06-18-09-22-16-mpf-Secours.log'}
+2026-06-18 09:22:16,875 : INFO : Machine : MPF path: C:\Users\Julie\Desktop\mpf080_env\Lib\site-packages\mpf
+2026-06-18 09:22:16,875 : INFO : Machine : Machine path: C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A
+2026-06-18 09:22:16,875 : INFO : Machine : Platform: win32
+2026-06-18 09:22:16,875 : INFO : Machine : Python executable location: C:\Users\Julie\Desktop\mpf080_env\Scripts\python.exe
+2026-06-18 09:22:16,876 : INFO : Machine : Python version: 3.12.3 (64-bit)
+2026-06-18 09:22:16,878 : INFO : Machine : Initializing MPF...
+2026-06-18 09:22:17,416 : INFO : P-Roc : Connecting to P-ROC
+2026-06-18 09:22:17,524 : INFO : P-Roc : Successfully connected to P-ROC/P3-ROC. Firmware Version: 2. Firmware Revision: 18. Hardware Board ID: 3
+2026-06-18 09:22:17,603 : INFO : EventManager : Event: ======'machine_var_p_roc_version'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2026-06-18 09:22:17,603 : INFO : EventManager : Event: ======'machine_var_p_roc_revision'====== Args={'value': 18, 'prev_value': None, 'change': True}
+2026-06-18 09:22:17,603 : INFO : EventManager : Event: ======'machine_var_p_roc_hardware_version'====== Args={'value': 3, 'prev_value': None, 'change': True}
+2026-06-18 09:22:17,603 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2026-06-18 09:22:17,660 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.2, 'prev_value': None, 'change': True}
+2026-06-18 09:22:17,660 : INFO : EventManager : Event: ======'machine_var_music_volume'====== Args={'value': 1.0, 'prev_value': None, 'change': True}
+2026-06-18 09:22:17,660 : INFO : EventManager : Event: ======'machine_var_player1_score'====== Args={'value': 12000, 'prev_value': None, 'change': True}
+2026-06-18 09:22:17,660 : INFO : EventManager : Event: ======'machine_var_voice_volume'====== Args={'value': 1.0, 'prev_value': None, 'change': True}
+2026-06-18 09:22:17,661 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.80.0.dev13', 'prev_value': None, 'change': True}
+2026-06-18 09:22:17,661 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.80.0.dev13, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2026-06-18 09:22:17,661 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.12.3', 'prev_value': None, 'change': True}
+2026-06-18 09:22:17,744 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-11-10.0.26200-SP0', 'prev_value': None, 'change': True}
+2026-06-18 09:22:17,745 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2026-06-18 09:22:17,745 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '11', 'prev_value': None, 'change': True}
+2026-06-18 09:22:17,745 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26200', 'prev_value': None, 'change': True}
+2026-06-18 09:22:17,745 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2026-06-18 09:22:17,745 : INFO : EventManager : Event: ======'machine_var_log_file_path'====== Args={'value': 'C:\\Users\\Julie\\OneDrive\\Documents\\ESIEA\\2A_2025_2026\\PST\\machine\\Flipper_PST_2A\\logs\\2026-06-18-09-22-16-mpf-Secours.log', 'prev_value': None, 'change': True}
+2026-06-18 09:22:17,745 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2026-06-18 09:22:17,869 : INFO : EventManager : Event: ======'init_phase_2'====== Args={}
+2026-06-18 09:22:17,900 : INFO : SwitchController : Found active switch: (32, <Platform.P3-ROC>) <switch.s_through_ball_1>
+2026-06-18 09:22:17,900 : INFO : SwitchController : Found active switch: (33, <Platform.P3-ROC>) <switch.s_through_ball_2>
+2026-06-18 09:22:17,900 : INFO : SwitchController : Found active switch: (34, <Platform.P3-ROC>) <switch.s_through_ball_3>
+2026-06-18 09:22:17,900 : INFO : SwitchController : Found active switch: (35, <Platform.P3-ROC>) <switch.s_through_ball_4>
+2026-06-18 09:22:17,900 : INFO : SwitchController : Found active switch: (36, <Platform.P3-ROC>) <switch.s_through_ball_5>
+2026-06-18 09:22:17,900 : INFO : SwitchController : Found active switch: (37, <Platform.P3-ROC>) <switch.s_through_ball_6>
+2026-06-18 09:22:17,915 : INFO : EventManager : Event: ======'machine_var_score1_label'====== Args={'value': 'GRAND CHAMPION', 'prev_value': None, 'change': True}
+2026-06-18 09:22:17,915 : INFO : EventManager : Event: ======'machine_var_score1_name'====== Args={'value': 'TST', 'prev_value': None, 'change': True}
+2026-06-18 09:22:17,916 : INFO : EventManager : Event: ======'machine_var_score1_value'====== Args={'value': 2998000, 'prev_value': None, 'change': True}
+2026-06-18 09:22:17,916 : INFO : EventManager : Event: ======'machine_var_score2_label'====== Args={'value': 'HIGH SCORE 1', 'prev_value': None, 'change': True}
+2026-06-18 09:22:17,916 : INFO : EventManager : Event: ======'machine_var_score2_name'====== Args={'value': 'TST', 'prev_value': None, 'change': True}
+2026-06-18 09:22:17,916 : INFO : EventManager : Event: ======'machine_var_score2_value'====== Args={'value': 2087000, 'prev_value': None, 'change': True}
+2026-06-18 09:22:17,916 : INFO : EventManager : Event: ======'machine_var_score3_label'====== Args={'value': 'HIGH SCORE 2', 'prev_value': None, 'change': True}
+2026-06-18 09:22:17,916 : INFO : EventManager : Event: ======'machine_var_score3_name'====== Args={'value': 'KEAJO', 'prev_value': None, 'change': True}
+2026-06-18 09:22:17,916 : INFO : EventManager : Event: ======'machine_var_score3_value'====== Args={'value': 1740000, 'prev_value': None, 'change': True}
+2026-06-18 09:22:17,916 : INFO : EventManager : Event: ======'machine_var_score4_label'====== Args={'value': 'HIGH SCORE 3', 'prev_value': None, 'change': True}
+2026-06-18 09:22:17,917 : INFO : EventManager : Event: ======'machine_var_score4_name'====== Args={'value': 'TST', 'prev_value': None, 'change': True}
+2026-06-18 09:22:17,917 : INFO : EventManager : Event: ======'machine_var_score4_value'====== Args={'value': 1435000, 'prev_value': None, 'change': True}
+2026-06-18 09:22:17,917 : INFO : EventManager : Event: ======'machine_var_score5_label'====== Args={'value': 'HIGH SCORE 4', 'prev_value': None, 'change': True}
+2026-06-18 09:22:17,917 : INFO : EventManager : Event: ======'machine_var_score5_name'====== Args={'value': 'JULIEN', 'prev_value': None, 'change': True}
+2026-06-18 09:22:17,917 : INFO : EventManager : Event: ======'machine_var_score5_value'====== Args={'value': 1414000, 'prev_value': None, 'change': True}
+2026-06-18 09:22:17,918 : INFO : EventManager : Event: ======'bcp_connection_attempt'====== Args={'name': 'local_display', 'host': 'localhost', 'port': 5050}
+2026-06-18 09:22:17,922 : INFO : BCPClientSocket : Connecting BCP to 'local_display' at localhost:5050...
+2026-06-18 09:22:18,679 : INFO : DataManager : ERROR writing file C:\Users\Julie\OneDrive\Documents\ESIEA\2A_2025_2026\PST\machine\Flipper_PST_2A\data/machine_vars.yaml: [WinError 32] Le processus ne peut pas accéder au fichier car ce fichier est utilisé par un autre processus: 'C:\\Users\\Julie\\OneDrive\\Documents\\ESIEA\\2A_2025_2026\\PST\\machine\\Flipper_PST_2A\\data\\_machine_vars.yaml' -> 'C:\\Users\\Julie\\OneDrive\\Documents\\ESIEA\\2A_2025_2026\\PST\\machine\\Flipper_PST_2A\\data/machine_vars.yaml'
+2026-06-18 09:22:26,182 : INFO : BCPClientSocket : Connected BCP to 'local_display' localhost:5050
+2026-06-18 09:22:26,183 : INFO : EventManager : Event: ======'bcp_clients_connected'====== Args={}
+2026-06-18 09:22:26,488 : INFO : ball_device.bd_through : BCH: Initial count: 6
+2026-06-18 09:22:26,489 : INFO : ball_device.bd_through : State: idle
+2026-06-18 09:22:26,490 : INFO : ball_device.bd_plunger : BCH: Initial count: 0
+2026-06-18 09:22:26,490 : INFO : ball_device.bd_plunger : State: idle
+2026-06-18 09:22:26,491 : INFO : ball_device.bd_jukebox : BCH: Initial count: 0
+2026-06-18 09:22:26,491 : INFO : ball_device.bd_jukebox : State: idle
+2026-06-18 09:22:26,521 : INFO : EventManager : Event: ======'init_phase_3'====== Args={}
+2026-06-18 09:22:26,531 : INFO : EventManager : Event: ======'init_phase_4'====== Args={}
+2026-06-18 09:22:26,532 : INFO : BallController : Initial balls found: 6
+2026-06-18 09:22:26,533 : INFO : EventManager : Event: ======'machine_var_audits_events_game_ended'====== Args={'value': 138, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,534 : INFO : EventManager : Event: ======'machine_var_audits_events_game_started'====== Args={'value': 702, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,534 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_bottom_jet'====== Args={'value': 3, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,534 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_door_open'====== Args={'value': 283, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,534 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_down_service'====== Args={'value': 270, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,534 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_enter_service'====== Args={'value': 270, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,535 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_escape_service'====== Args={'value': 270, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,535 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_inlane'====== Args={'value': 23, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,535 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_jet'====== Args={'value': 7, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,535 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_slingshot'====== Args={'value': 11, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,536 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_middle_stand_target'====== Args={'value': 23, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,536 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_inlane'====== Args={'value': 23, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,536 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_jet'====== Args={'value': 7, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,536 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_slingshot'====== Args={'value': 6, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,537 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_shooter_lane'====== Args={'value': 23, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,537 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_start_button'====== Args={'value': 63, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,537 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_1'====== Args={'value': 5, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,537 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_2'====== Args={'value': 5, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,538 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_3'====== Args={'value': 5, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,538 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_4'====== Args={'value': 5, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,538 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_5'====== Args={'value': 5, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,538 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_ball_6'====== Args={'value': 3, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,538 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_through_eject'====== Args={'value': 55, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,538 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_up_service'====== Args={'value': 270, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,539 : INFO : EventManager : Event: ======'machine_var_audits_player_score'====== Args={'value': {'average': 1661322, 'top': [26019000, 21707000, 16620000, 16601500, 16405000, 14272000, 11159500, 10367000, 10169000, 5354000], 'total': 136}, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,539 : INFO : EventManager : Event: ======'machine_var_audits_shots_bierre_1'====== Args={'value': 136, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,539 : INFO : EventManager : Event: ======'machine_var_audits_shots_bumper_bottom'====== Args={'value': 3924, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,539 : INFO : EventManager : Event: ======'machine_var_audits_shots_bumper_left'====== Args={'value': 463, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,539 : INFO : EventManager : Event: ======'machine_var_audits_shots_bumper_right'====== Args={'value': 221, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,541 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine1'====== Args={'value': 140, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,541 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine2'====== Args={'value': 201, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,541 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine3'====== Args={'value': 116, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,541 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine4'====== Args={'value': 97, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,541 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine_1'====== Args={'value': 81, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,541 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine_2'====== Args={'value': 217526, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,541 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine_3'====== Args={'value': 25079, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,541 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine_4'====== Args={'value': 7986, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,541 : INFO : EventManager : Event: ======'machine_var_audits_shots_cible1'====== Args={'value': 993, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,542 : INFO : EventManager : Event: ======'machine_var_audits_shots_cible2'====== Args={'value': 265, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,542 : INFO : EventManager : Event: ======'machine_var_audits_shots_cible3'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,542 : INFO : EventManager : Event: ======'machine_var_audits_shots_cible_1'====== Args={'value': 249, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,542 : INFO : EventManager : Event: ======'machine_var_audits_shots_enemi'====== Args={'value': 82, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,542 : INFO : EventManager : Event: ======'machine_var_audits_shots_ennemi'====== Args={'value': 269, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,542 : INFO : EventManager : Event: ======'machine_var_audits_shots_heal_1'====== Args={'value': 132, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,543 : INFO : EventManager : Event: ======'machine_var_audits_shots_hurryup'====== Args={'value': 60, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,543 : INFO : EventManager : Event: ======'machine_var_audits_shots_hurryup_jukebox'====== Args={'value': 21, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,544 : INFO : EventManager : Event: ======'machine_var_audits_shots_hurryup_left'====== Args={'value': 1618, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,544 : INFO : EventManager : Event: ======'machine_var_audits_shots_hurryup_right'====== Args={'value': 1577, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,544 : INFO : EventManager : Event: ======'machine_var_audits_shots_jukebox'====== Args={'value': 329, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,544 : INFO : EventManager : Event: ======'machine_var_audits_shots_left_slingshot'====== Args={'value': 127, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,544 : INFO : EventManager : Event: ======'machine_var_audits_shots_slingshot_left'====== Args={'value': 3698, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,544 : INFO : EventManager : Event: ======'machine_var_audits_shots_slingshot_right'====== Args={'value': 3328, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,544 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 3989, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,545 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cabine_1'====== Args={'value': 143, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,545 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cabine_2'====== Args={'value': 201, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,545 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cabine_3'====== Args={'value': 116, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,545 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cabine_4'====== Args={'value': 97, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,545 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cible_bagarre_1'====== Args={'value': 306, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,545 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cible_fight_1'====== Args={'value': 128, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,546 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_door_open'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,546 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_down_service'====== Args={'value': 20, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,546 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 746, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,546 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_enter_service'====== Args={'value': 155, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,546 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_escape_service'====== Args={'value': 27, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,547 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_heal_bagarre'====== Args={'value': 130, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,547 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_heal_fight'====== Args={'value': 362, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,547 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_jukebox'====== Args={'value': 336, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,547 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_button'====== Args={'value': 2620, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,547 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_inlane'====== Args={'value': 6, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,547 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_jet'====== Args={'value': 463, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,547 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_slingshot'====== Args={'value': 3863, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,548 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_middle_stand_target'====== Args={'value': 30, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,548 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_button'====== Args={'value': 2594, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,548 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_inlane'====== Args={'value': 7, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,548 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_jet'====== Args={'value': 225, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,548 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_slingshot'====== Args={'value': 3394, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,548 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_shooter_lane'====== Args={'value': 588, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,548 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_start_button'====== Args={'value': 540, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,549 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_1'====== Args={'value': 459, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,549 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_2'====== Args={'value': 359, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,549 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_3'====== Args={'value': 355, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,549 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_4'====== Args={'value': 358, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,549 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_5'====== Args={'value': 366, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,549 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_6'====== Args={'value': 725, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,550 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_eject'====== Args={'value': 370, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,550 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_up_service'====== Args={'value': 48, 'prev_value': None, 'change': True}
+2026-06-18 09:22:26,550 : INFO : EventManager : Event: ======'init_phase_5'====== Args={}
+2026-06-18 09:22:26,656 : INFO : EventManager : Event: ======'init_done'====== Args={}
+2026-06-18 09:22:26,657 : INFO : EventManager : Event: ======'machine_reset_phase_1'====== Args={}
+2026-06-18 09:22:26,673 : INFO : EventManager : Event: ======'machine_reset_phase_2'====== Args={}
+2026-06-18 09:22:26,674 : INFO : EventManager : Event: ======'machine_reset_phase_3'====== Args={}
+2026-06-18 09:22:26,675 : INFO : EventManager : Event: ======'reset_complete'====== Args={}
+2026-06-18 09:22:26,675 : INFO : EventManager : Event: ======'mode_service_will_start'====== Args={}
+2026-06-18 09:22:26,678 : INFO : EventManager : Event: ======'mode_service_starting'====== Args={}
+2026-06-18 09:22:26,678 : INFO : EventManager : Event: ======'mode_attract_will_start'====== Args={}
+2026-06-18 09:22:26,679 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-18 09:22:26,679 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-18 09:22:26,679 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-18 09:22:26,680 : INFO : EventManager : Event: ======'mode_attract_starting'====== Args={}
+2026-06-18 09:22:26,680 : INFO : Mode.attract : Started. Priority: 10
+2026-06-18 09:22:26,680 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:22:26,681 : INFO : EventManager : Event: ======'mode_attract_started'====== Args={}
+2026-06-18 09:22:26,682 : INFO : EventManager : Event: ======'collecting_balls_complete'====== Args={}
+2026-06-18 09:22:26,684 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': None, 'item': 'last_scores_1p'}
+2026-06-18 09:22:26,685 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-18 09:22:26,685 : INFO : Mode.service : Started. Priority: 100000
+2026-06-18 09:22:26,685 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:22:26,685 : INFO : EventManager : Event: ======'mode_service_started'====== Args={}
+2026-06-18 09:22:26,780 : INFO : Machine : Starting the main run loop with active modes: [<Mode.service>, <Mode.attract>]
+2026-06-18 09:22:26,832 : INFO : EventManager : Event: ======'slide_attract_created'====== Args={'_from_bcp': True}
+2026-06-18 09:22:26,833 : INFO : EventManager : Event: ======'slide__removed'====== Args={'_from_bcp': True}
+2026-06-18 09:22:26,834 : INFO : EventManager : Event: ======'slide_attract_active'====== Args={'original_context': 'attract', 'original_calling_context': 'mode_attract_started', 'priority': 10.0, 'cmd': 'slides_play', '_from_bcp': True}
+2026-06-18 09:22:31,675 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-18 09:22:31,675 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-18 09:22:31,675 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-18 09:22:31,675 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-18 09:22:31,675 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'title'}
+2026-06-18 09:22:31,677 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-18 09:22:31,677 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-18 09:22:31,677 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-18 09:22:36,699 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-18 09:22:36,700 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-18 09:22:36,700 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-18 09:22:36,700 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-18 09:22:36,701 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'gameover'}
+2026-06-18 09:22:36,702 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-18 09:22:36,705 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-18 09:22:36,705 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-18 09:22:38,241 : INFO : SwitchController : <<<<<<< 's_middle_stand_target' active >>>>>>>
+2026-06-18 09:22:38,241 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'cible3'}
+2026-06-18 09:22:38,241 : INFO : EventManager : Event: ======'unexpected_ball_on_playfield'====== Args={}
+2026-06-18 09:22:38,271 : INFO : SwitchController : <<<<<<< 's_middle_stand_target' inactive >>>>>>>
+2026-06-18 09:22:41,710 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-18 09:22:41,711 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-18 09:22:41,711 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-18 09:22:41,711 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-18 09:22:41,712 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'credits'}
+2026-06-18 09:22:41,713 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-18 09:22:41,713 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-18 09:22:41,713 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-18 09:22:46,709 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-18 09:22:46,711 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-18 09:22:46,711 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-18 09:22:46,711 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-18 09:22:46,712 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'flipdream_logo'}
+2026-06-18 09:22:46,712 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-18 09:22:46,712 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-18 09:22:46,712 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-18 09:22:51,716 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-18 09:22:51,716 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-18 09:22:51,716 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-18 09:22:51,716 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-18 09:22:51,717 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'mpf_logo'}
+2026-06-18 09:22:51,718 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-18 09:22:51,718 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-18 09:22:51,718 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-18 09:22:53,165 : INFO : SwitchController : <<<<<<< 's_start_button' active >>>>>>>
+2026-06-18 09:22:53,260 : INFO : SwitchController : <<<<<<< 's_start_button' inactive >>>>>>>
+2026-06-18 09:22:53,260 : INFO : EventManager : Event: ======'sw_start_inactive'====== Args={}
+2026-06-18 09:22:53,260 : INFO : EventManager : Event: ======'request_to_start_game'====== Args={}
+2026-06-18 09:22:53,261 : INFO : EventManager : Event: ======'game_start'====== Args={'buttons': [], 'hold_time': 0.09399999999732245}
+2026-06-18 09:22:53,261 : INFO : EventManager : Event: ======'mode_game_will_start'====== Args={'buttons': [], 'hold_time': 0.09399999999732245}
+2026-06-18 09:22:53,262 : INFO : EventManager : Event: ======'mode_game_starting'====== Args={'buttons': [], 'hold_time': 0.09399999999732245}
+2026-06-18 09:22:53,262 : INFO : EventManager : Event: ======'mode_attract_will_stop'====== Args={}
+2026-06-18 09:22:53,262 : INFO : EventManager : Event: ======'mode_attract_stopping'====== Args={}
+2026-06-18 09:22:53,262 : INFO : Mode.attract : Stopped.
+2026-06-18 09:22:53,262 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:22:53,263 : INFO : EventManager : Event: ======'mode_attract_stopped'====== Args={}
+2026-06-18 09:22:53,263 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'attract'}
+2026-06-18 09:22:53,263 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-18 09:22:53,264 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-18 09:22:53,264 : INFO : Mode.game : Started. Priority: 20
+2026-06-18 09:22:53,264 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:22:53,264 : INFO : EventManager : Event: ======'mode_game_started'====== Args={'buttons': [], 'hold_time': 0.09399999999732245}
+2026-06-18 09:22:53,272 : INFO : EventManager : Event: ======'game_will_start'====== Args={}
+2026-06-18 09:22:53,275 : INFO : EventManager : Event: ======'game_starting'====== Args={'game': <Mode.game>}
+2026-06-18 09:22:53,277 : INFO : EventManager : Unordered handler for class <Auditor> on event game_ended with priority 1. Handlers: [RegisteredHandler(callback=<bound method Auditor.disable of <Auditor>>, priority=1, kwargs={}, key=UUID('2b5a3419-f13b-4af7-82fa-d9158b98e149'), condition=None, blocking_facility=None), RegisteredHandler(callback=<bound method Auditor._save_audits of <Auditor>>, priority=1, kwargs={}, key=UUID('b41a3683-e8f9-4791-aed9-8a51ec7e3a37'), condition=None, blocking_facility=None)]. The order of those handlers is not defined and they will be executed in random order. This might lead to race conditions and potential bugs.
+2026-06-18 09:22:53,277 : INFO : EventManager : Event: ======'player_add_request'====== Args={}
+2026-06-18 09:22:53,278 : INFO : EventManager : Event: ======'player_will_add'====== Args={'number': 1}
+2026-06-18 09:22:53,279 : INFO : EventManager : Event: ======'player_adding'====== Args={'player': <Player 1>, 'number': 1}
+2026-06-18 09:22:53,279 : INFO : EventManager : Event: ======'player_added'====== Args={'player': <Player 1>, 'num': 1}
+2026-06-18 09:22:53,279 : INFO : Mode.game : Player added successfully. Total players: 1
+2026-06-18 09:22:53,280 : INFO : EventManager : Event: ======'player_index'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-06-18 09:22:53,281 : INFO : EventManager : Event: ======'player_number'====== Args={'value': 1, 'prev_value': 1, 'change': 0, 'player_num': 1}
+2026-06-18 09:22:53,281 : INFO : EventManager : Event: ======'player_bumpers_bonus'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-06-18 09:22:53,281 : INFO : EventManager : Event: ======'player_nb_hits_heal'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-06-18 09:22:53,281 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-06-18 09:22:53,281 : INFO : EventManager : Event: ======'player_HP_ennemi'====== Args={'value': 5, 'prev_value': 5, 'change': 0, 'player_num': 1}
+2026-06-18 09:22:53,281 : INFO : EventManager : Event: ======'player_HP_joueur'====== Args={'value': 5, 'prev_value': 5, 'change': 0, 'player_num': 1}
+2026-06-18 09:22:53,281 : INFO : EventManager : Event: ======'player_Fight_on'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-06-18 09:22:53,282 : INFO : EventManager : Event: ======'player_cabine_active'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-06-18 09:22:53,282 : INFO : EventManager : Event: ======'player_nb_decroche'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-06-18 09:22:53,282 : INFO : EventManager : Event: ======'player_nb_points_telephone'====== Args={'value': 1000000, 'prev_value': 1000000, 'change': 0, 'player_num': 1}
+2026-06-18 09:22:53,282 : INFO : EventManager : Event: ======'player_telephone_on'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-06-18 09:22:53,282 : INFO : EventManager : Event: ======'player_nb_hits_bumper'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-06-18 09:22:53,282 : INFO : EventManager : Event: ======'player_caroussel_on'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-06-18 09:22:53,282 : INFO : EventManager : Event: ======'player_current_caroussel_item'====== Args={'value': 'fight', 'prev_value': 'fight', 'change': False, 'player_num': 1}
+2026-06-18 09:22:53,282 : INFO : EventManager : Event: ======'player_multi_on'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-06-18 09:22:53,283 : INFO : EventManager : Event: ======'player_score'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-06-18 09:22:53,285 : INFO : EventManager : Event: ======'game_started'====== Args={}
+2026-06-18 09:22:53,317 : INFO : EventManager : Event: ======'player_turn_will_start'====== Args={'player': <Player 1>, 'number': 1}
+2026-06-18 09:22:53,318 : INFO : EventManager : Event: ======'player_turn_starting'====== Args={'player': <Player 1>, 'number': 1}
+2026-06-18 09:22:53,318 : INFO : EventManager : Event: ======'player_ball'====== Args={'value': 1, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-18 09:22:53,320 : INFO : EventManager : Event: ======'player_turn_started'====== Args={'player': <Player 1>, 'number': 1}
+2026-06-18 09:22:53,322 : INFO : EventManager : Event: ======'ball_will_start'====== Args={'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-06-18 09:22:53,328 : INFO : EventManager : Event: ======'ball_starting'====== Args={'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-06-18 09:22:53,329 : INFO : EventManager : Event: ======'mode_base_will_start'====== Args={'queue': <QueuedEvent>, 'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-06-18 09:22:53,333 : INFO : EventManager : Event: ======'mode_base_starting'====== Args={'queue': <QueuedEvent>, 'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-06-18 09:22:53,334 : INFO : Mode.base : Started. Priority: 100
+2026-06-18 09:22:53,334 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:22:53,334 : INFO : EventManager : Event: ======'mode_base_started'====== Args={'queue': <QueuedEvent>, 'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-06-18 09:22:53,335 : INFO : EventManager : Event: ======'start_mode_bumpers'====== Args={'priority': 0}
+2026-06-18 09:22:53,335 : INFO : EventManager : Event: ======'start_mode_slingshots'====== Args={'priority': 0}
+2026-06-18 09:22:53,336 : INFO : EventManager : Event: ======'start_mode_cibles'====== Args={'priority': 0}
+2026-06-18 09:22:53,336 : INFO : EventManager : Event: ======'start_mode_cabines'====== Args={'priority': 0}
+2026-06-18 09:22:53,336 : INFO : EventManager : Event: ======'start_mode_multibilles'====== Args={'priority': 0}
+2026-06-18 09:22:53,337 : INFO : EventManager : Event: ======'mode_bumpers_will_start'====== Args={'priority': 0}
+2026-06-18 09:22:53,337 : INFO : EventManager : Event: ======'player_shot_bumper_left_enabled'====== Args={'value': True, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-18 09:22:53,338 : INFO : EventManager : Event: ======'player_shot_bumper_right_enabled'====== Args={'value': True, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-18 09:22:53,339 : INFO : EventManager : Event: ======'player_shot_bumper_bottom_enabled'====== Args={'value': True, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-18 09:22:53,340 : INFO : EventManager : Event: ======'bumpers_complete'====== Args={'state': 'unlit'}
+2026-06-18 09:22:53,340 : INFO : EventManager : Event: ======'bumpers_unlit_complete'====== Args={}
+2026-06-18 09:22:53,342 : INFO : EventManager : Event: ======'mode_bumpers_starting'====== Args={'priority': 0}
+2026-06-18 09:22:53,343 : INFO : EventManager : Event: ======'mode_slingshots_will_start'====== Args={'priority': 0}
+2026-06-18 09:22:53,343 : INFO : EventManager : Event: ======'player_shot_slingshot_left_enabled'====== Args={'value': True, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-18 09:22:53,344 : INFO : EventManager : Event: ======'player_shot_slingshot_right_enabled'====== Args={'value': True, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-18 09:22:53,344 : INFO : EventManager : Event: ======'slingshots_complete'====== Args={'state': 'unlit'}
+2026-06-18 09:22:53,344 : INFO : EventManager : Event: ======'slingshots_unlit_complete'====== Args={}
+2026-06-18 09:22:53,348 : INFO : EventManager : Event: ======'mode_slingshots_starting'====== Args={'priority': 0}
+2026-06-18 09:22:53,348 : INFO : EventManager : Event: ======'mode_cibles_will_start'====== Args={'priority': 0}
+2026-06-18 09:22:53,349 : INFO : EventManager : Event: ======'player_shot_cible1_enabled'====== Args={'value': True, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-18 09:22:53,349 : INFO : EventManager : Event: ======'player_shot_cible2_enabled'====== Args={'value': True, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-18 09:22:53,349 : INFO : EventManager : Event: ======'player_shot_cible3_enabled'====== Args={'value': True, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-18 09:22:53,350 : INFO : EventManager : Event: ======'player_shot_jukebox_enabled'====== Args={'value': True, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-18 09:22:53,350 : INFO : EventManager : Event: ======'cible_complete'====== Args={'state': 'unlit'}
+2026-06-18 09:22:53,350 : INFO : EventManager : Event: ======'cible_unlit_complete'====== Args={}
+2026-06-18 09:22:53,360 : INFO : EventManager : Event: ======'mode_cibles_starting'====== Args={'priority': 0}
+2026-06-18 09:22:53,360 : INFO : EventManager : Event: ======'mode_cabines_will_start'====== Args={'priority': 0}
+2026-06-18 09:22:53,361 : INFO : EventManager : Event: ======'player_shot_cabine1_enabled'====== Args={'value': True, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-18 09:22:53,362 : INFO : EventManager : Event: ======'player_shot_cabine2_enabled'====== Args={'value': True, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-18 09:22:53,362 : INFO : EventManager : Event: ======'player_shot_cabine3_enabled'====== Args={'value': True, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-18 09:22:53,363 : INFO : EventManager : Event: ======'player_shot_cabine4_enabled'====== Args={'value': True, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-18 09:22:53,364 : INFO : EventManager : Event: ======'cabine_complete'====== Args={'state': 'unlit'}
+2026-06-18 09:22:53,364 : INFO : EventManager : Event: ======'cabine_unlit_complete'====== Args={}
+2026-06-18 09:22:53,365 : INFO : EventManager : Event: ======'mode_cabines_starting'====== Args={'priority': 0}
+2026-06-18 09:22:53,366 : INFO : EventManager : Event: ======'mode_multibilles_will_start'====== Args={'priority': 0}
+2026-06-18 09:22:53,367 : INFO : EventManager : Unordered handler for class ConfigPlayer.variable_player/variables on event bumpers_hit with priority 200. Handlers: [RegisteredHandler(callback=<bound method ConfigPlayer.config_play_callback of ConfigPlayer.variable_player/variables>, priority=200, kwargs={'calling_context': 'bumpers_hit', 'mode': <Mode.bumpers>, 'settings': {'score': {'int': <NativeTemplate 1000>, 'block': False, 'priority': 0, 'float': None, 'string': None, 'action': 'add', 'player': None, 'condition': None}}}, key=UUID('3fb3cab1-9f04-4da5-9826-a884c743f08e'), condition=None, blocking_facility=None), RegisteredHandler(callback=<bound method ConfigPlayer.config_play_callback of ConfigPlayer.variable_player/variables>, priority=200, kwargs={'calling_context': 'bumpers_hit', 'mode': <Mode.multibilles>, 'settings': {'nb_hits_bumper': {'int': <NativeTemplate 1>, 'block': False, 'priority': 0, 'float': None, 'string': None, 'action': 'add', 'player': None, 'condition': None}}}, key=UUID('a1fe06a0-426b-4eb4-95c3-6ce95c488d6e'), condition=None, blocking_facility=None)]. The order of those handlers is not defined and they will be executed in random order. This might lead to race conditions and potential bugs.
+2026-06-18 09:22:53,368 : INFO : EventManager : Event: ======'mode_multibilles_starting'====== Args={'priority': 0}
+2026-06-18 09:22:53,368 : INFO : Mode.multibilles : Started. Priority: 200
+2026-06-18 09:22:53,368 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:22:53,368 : INFO : EventManager : Event: ======'mode_multibilles_started'====== Args={'priority': 0}
+2026-06-18 09:22:53,369 : INFO : Mode.cabines : Started. Priority: 200
+2026-06-18 09:22:53,369 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:22:53,369 : INFO : EventManager : Event: ======'mode_cabines_started'====== Args={'priority': 0}
+2026-06-18 09:22:53,370 : INFO : EventManager : Event: ======'balls_in_play'====== Args={'balls': 1}
+2026-06-18 09:22:53,370 : INFO : EventManager : Event: ======'ball_started'====== Args={'player': 1, 'ball': 1, 'balls_remaining': 2, 'is_extra_ball': False}
+2026-06-18 09:22:53,383 : INFO : EventManager : Event: ======'logicblock_bumpers_counter_updated'====== Args={'value': 0, 'enabled': True}
+2026-06-18 09:22:53,383 : INFO : EventManager : Event: ======'logicblock_bumpers_counter_updated'====== Args={'value': 0, 'enabled': True}
+2026-06-18 09:22:53,383 : INFO : Mode.bumpers : Started. Priority: 200
+2026-06-18 09:22:53,383 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:22:53,384 : INFO : EventManager : Event: ======'mode_bumpers_started'====== Args={'priority': 0}
+2026-06-18 09:22:53,384 : INFO : EventManager : Event: ======'logicblock_slingshot_count_updated'====== Args={'value': 0, 'enabled': True}
+2026-06-18 09:22:53,384 : INFO : EventManager : Event: ======'logicblock_slingshot_count_updated'====== Args={'value': 0, 'enabled': True}
+2026-06-18 09:22:53,384 : INFO : Mode.slingshots : Started. Priority: 200
+2026-06-18 09:22:53,384 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:22:53,385 : INFO : EventManager : Event: ======'mode_slingshots_started'====== Args={'priority': 0}
+2026-06-18 09:22:53,385 : INFO : EventManager : Event: ======'logicblock_lancer_fight_updated'====== Args={'value': [False, False], 'enabled': False}
+2026-06-18 09:22:53,385 : INFO : Mode.cibles : Started. Priority: 200
+2026-06-18 09:22:53,385 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:22:53,385 : INFO : EventManager : Event: ======'mode_cibles_started'====== Args={'priority': 0}
+2026-06-18 09:22:53,386 : INFO : EventManager : Event: ======'logicblock_lancer_fight_updated'====== Args={'value': [False, False], 'enabled': True}
+2026-06-18 09:22:53,386 : INFO : EventManager : Event: ======'player_hurryup_on'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1, 'source': 'cibles'}
+2026-06-18 09:22:53,431 : INFO : EventManager : Event: ======'single_player_ball_started'====== Args={}
+2026-06-18 09:22:53,432 : INFO : EventManager : Event: ======'ball_start_target'====== Args={'target': 'playfield'}
+2026-06-18 09:22:53,433 : INFO : ball_device.bd_plunger : Setting up player-controlled eject. Balls: 1, Target: <playfield.playfield>, player_controlled_eject_event: None
+2026-06-18 09:22:53,434 : INFO : EventManager : Event: ======'balldevice_balls_available'====== Args={}
+2026-06-18 09:22:53,434 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-06-18 09:22:53,435 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 0}
+2026-06-18 09:22:53,435 : INFO : ball_device.bd_plunger : State: waiting_for_ball
+2026-06-18 09:22:53,436 : INFO : ball_device.bd_through : State: ejecting
+2026-06-18 09:22:53,436 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-06-18 09:22:53,436 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 0}
+2026-06-18 09:22:53,438 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-06-18 09:22:53,439 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-18 09:22:53,457 : INFO : EventManager : Event: ======'slide_base_slide_created'====== Args={'_from_bcp': True}
+2026-06-18 09:22:53,458 : INFO : EventManager : Event: ======'slide_attract_inactive'====== Args={'is_removing': True, '_from_bcp': True}
+2026-06-18 09:22:53,458 : INFO : EventManager : Event: ======'slide_base_slide_active'====== Args={'original_context': 'base', 'original_calling_context': 'mode_base_started', 'priority': 100.0, 'queue': '<QueuedEvent>', 'player': 1.0, 'ball': 1.0, 'balls_remaining': 2.0, 'is_extra_ball': False, 'cmd': 'slides_play', '_from_bcp': True}
+2026-06-18 09:22:53,460 : INFO : EventManager : Event: ======'slide_attract_removed'====== Args={'_from_bcp': True}
+2026-06-18 09:22:53,493 : INFO : SwitchController : <<<<<<< 's_through_ball_1' inactive >>>>>>>
+2026-06-18 09:22:53,494 : INFO : SwitchController : <<<<<<< 's_through_eject' active >>>>>>>
+2026-06-18 09:22:53,494 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_eject'====== Args={'value': 371, 'prev_value': 370, 'change': 1}
+2026-06-18 09:22:53,494 : INFO : SwitchController : <<<<<<< 's_through_ball_1' active >>>>>>>
+2026-06-18 09:22:53,495 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_1'====== Args={'value': 460, 'prev_value': 459, 'change': 1}
+2026-06-18 09:22:53,502 : INFO : ball_device.bd_through : State: ball_left
+2026-06-18 09:22:53,502 : INFO : ball_device.bd_through : Ball left
+2026-06-18 09:22:53,502 : INFO : ball_device.bd_through : Wait for confirm with timeout 0.5
+2026-06-18 09:22:53,504 : INFO : SwitchController : <<<<<<< 's_through_eject' inactive >>>>>>>
+2026-06-18 09:22:53,504 : INFO : SwitchController : <<<<<<< 's_through_ball_1' inactive >>>>>>>
+2026-06-18 09:22:53,616 : INFO : SwitchController : <<<<<<< 's_through_ball_6' inactive >>>>>>>
+2026-06-18 09:22:53,639 : INFO : SwitchController : <<<<<<< 's_through_ball_2' inactive >>>>>>>
+2026-06-18 09:22:53,639 : INFO : SwitchController : <<<<<<< 's_through_ball_3' inactive >>>>>>>
+2026-06-18 09:22:53,640 : INFO : SwitchController : <<<<<<< 's_through_ball_4' inactive >>>>>>>
+2026-06-18 09:22:53,640 : INFO : SwitchController : <<<<<<< 's_through_ball_5' inactive >>>>>>>
+2026-06-18 09:22:53,694 : INFO : SwitchController : <<<<<<< 's_through_ball_1' active >>>>>>>
+2026-06-18 09:22:53,695 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_1'====== Args={'value': 461, 'prev_value': 460, 'change': 1}
+2026-06-18 09:22:53,741 : INFO : SwitchController : <<<<<<< 's_through_ball_2' active >>>>>>>
+2026-06-18 09:22:53,742 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_2'====== Args={'value': 360, 'prev_value': 359, 'change': 1}
+2026-06-18 09:22:53,743 : INFO : SwitchController : <<<<<<< 's_through_ball_5' active >>>>>>>
+2026-06-18 09:22:53,744 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_5'====== Args={'value': 367, 'prev_value': 366, 'change': 1}
+2026-06-18 09:22:53,745 : INFO : SwitchController : <<<<<<< 's_through_ball_4' active >>>>>>>
+2026-06-18 09:22:53,746 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_4'====== Args={'value': 359, 'prev_value': 358, 'change': 1}
+2026-06-18 09:22:53,746 : INFO : SwitchController : <<<<<<< 's_through_ball_3' active >>>>>>>
+2026-06-18 09:22:53,747 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_3'====== Args={'value': 356, 'prev_value': 355, 'change': 1}
+2026-06-18 09:22:54,005 : INFO : ball_device.bd_through : State: failed_confirm
+2026-06-18 09:22:54,005 : INFO : ball_device.bd_through : Got timeout (0.5s) before confirm from <ball_device.bd_plunger>
+2026-06-18 09:22:54,006 : INFO : ball_device.bd_plunger : Expecting incoming ball which may skip the device.
+2026-06-18 09:22:54,006 : INFO : EventManager : Event: ======'balldevice_bd_plunger_ejecting_ball'====== Args={'balls': 1, 'target': <playfield.playfield>, 'source': <ball_device.bd_plunger>, 'mechanical_eject': False, 'num_attempts': 1}
+2026-06-18 09:22:54,008 : INFO : SwitchController : <<<<<<< 's_shooter_lane' active >>>>>>>
+2026-06-18 09:22:54,008 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_shooter_lane'====== Args={'value': 589, 'prev_value': 588, 'change': 1}
+2026-06-18 09:22:54,317 : INFO : SwitchController : <<<<<<< 's_shooter_lane' inactive >>>>>>>
+2026-06-18 09:22:54,503 : INFO : ball_device.bd_plunger : Got confirm for skipping ball.
+2026-06-18 09:22:54,505 : INFO : ball_device.bd_plunger : Eject successful
+2026-06-18 09:22:54,505 : INFO : EventManager : Event: ======'balldevice_bd_plunger_ball_eject_success'====== Args={'balls': 1, 'target': <playfield.playfield>}
+2026-06-18 09:22:54,506 : INFO : EventManager : Event: ======'balldevice_playfield_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'device': <playfield.playfield>}
+2026-06-18 09:22:54,506 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 1, 'change': 1}
+2026-06-18 09:22:54,507 : INFO : ball_device.bd_plunger : State: idle
+2026-06-18 09:22:54,507 : INFO : ball_device.bd_through : Eject successful
+2026-06-18 09:22:54,507 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_success'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>}
+2026-06-18 09:22:54,509 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_count_changed'====== Args={'balls': 5}
+2026-06-18 09:22:54,509 : INFO : ball_device.bd_through : State: idle
+2026-06-18 09:22:57,850 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' active >>>>>>>
+2026-06-18 09:22:57,850 : INFO : EventManager : Event: ======'s_ennemi_fight_active'====== Args={}
+2026-06-18 09:22:57,850 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_ennemi_fight'====== Args={'value': 747, 'prev_value': 746, 'change': 1}
+2026-06-18 09:22:57,852 : INFO : EventManager : Event: ======'player_shot_cible1'====== Args={'value': 1, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-18 09:22:57,852 : INFO : EventManager : Event: ======'machine_var_audits_shots_cible1'====== Args={'value': 994, 'prev_value': 993, 'change': 1}
+2026-06-18 09:22:57,853 : INFO : EventManager : Event: ======'cible1_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:22:57,853 : INFO : EventManager : Event: ======'cible1_default_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:22:57,853 : INFO : EventManager : Event: ======'cible1_default_unlit_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:22:57,854 : INFO : EventManager : Event: ======'cible1_unlit_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:22:57,854 : INFO : EventManager : Event: ======'cible1_touchee'====== Args={'priority': 0}
+2026-06-18 09:22:57,854 : INFO : EventManager : Event: ======'player_nb_hits_ennemi'====== Args={'value': 1, 'prev_value': 0, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-18 09:22:57,855 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'cible1'}
+2026-06-18 09:22:57,855 : INFO : EventManager : Event: ======'cible_unlit_hit'====== Args={'shot': 'cible1'}
+2026-06-18 09:22:57,855 : INFO : EventManager : Event: ======'logicblock_lancer_fight_updated'====== Args={'value': [True, False], 'enabled': True}
+2026-06-18 09:22:57,855 : INFO : EventManager : Event: ======'logicblock_lancer_fight_hit'====== Args={'step': 0}
+2026-06-18 09:22:57,858 : INFO : EventManager : Event: ======'player_score'====== Args={'value': 1000, 'prev_value': 0, 'change': 1000, 'player_num': 1, 'source': 'cibles'}
+2026-06-18 09:22:57,928 : INFO : SwitchController : <<<<<<< 's_ennemi_fight' inactive >>>>>>>
+2026-06-18 09:22:58,272 : INFO : SwitchController : <<<<<<< 's_heal_fight' active >>>>>>>
+2026-06-18 09:22:58,273 : INFO : EventManager : Event: ======'s_heal_fight_active'====== Args={}
+2026-06-18 09:22:58,273 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_heal_fight'====== Args={'value': 363, 'prev_value': 362, 'change': 1}
+2026-06-18 09:22:58,274 : INFO : EventManager : Event: ======'player_shot_cible2'====== Args={'value': 1, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-18 09:22:58,274 : INFO : EventManager : Event: ======'machine_var_audits_shots_cible2'====== Args={'value': 266, 'prev_value': 265, 'change': 1}
+2026-06-18 09:22:58,275 : INFO : EventManager : Event: ======'cible2_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:22:58,275 : INFO : EventManager : Event: ======'cible2_default_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:22:58,275 : INFO : EventManager : Event: ======'cible2_default_unlit_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:22:58,275 : INFO : EventManager : Event: ======'cible2_unlit_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:22:58,276 : INFO : EventManager : Event: ======'cible2_touchee'====== Args={'priority': 0}
+2026-06-18 09:22:58,276 : INFO : EventManager : Event: ======'player_nb_hits_heal'====== Args={'value': 1, 'prev_value': 0, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-18 09:22:58,276 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'cible2'}
+2026-06-18 09:22:58,277 : INFO : EventManager : Event: ======'cible_unlit_hit'====== Args={'shot': 'cible2'}
+2026-06-18 09:22:58,277 : INFO : EventManager : Event: ======'logicblock_lancer_fight_updated'====== Args={'value': [True, True], 'enabled': True}
+2026-06-18 09:22:58,277 : INFO : EventManager : Event: ======'logicblock_lancer_fight_hit'====== Args={'step': 1}
+2026-06-18 09:22:58,277 : INFO : EventManager : Event: ======'wait_caroussel'====== Args={}
+2026-06-18 09:22:58,277 : INFO : EventManager : Event: ======'logicblock_lancer_fight_updated'====== Args={'value': [False, False], 'enabled': True}
+2026-06-18 09:22:58,277 : INFO : EventManager : Event: ======'logicblock_lancer_fight_updated'====== Args={'value': [False, False], 'enabled': False}
+2026-06-18 09:22:58,278 : INFO : EventManager : Event: ======'player_caroussel_on'====== Args={'value': 1, 'prev_value': 0, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-18 09:22:58,284 : INFO : EventManager : Event: ======'player_score'====== Args={'value': 2000, 'prev_value': 1000, 'change': 1000, 'player_num': 1, 'source': 'cibles'}
+2026-06-18 09:22:58,350 : INFO : SwitchController : <<<<<<< 's_heal_fight' inactive >>>>>>>
+2026-06-18 09:22:59,006 : INFO : SwitchController : <<<<<<< 's_heal_fight' active >>>>>>>
+2026-06-18 09:22:59,006 : INFO : EventManager : Event: ======'s_heal_fight_active'====== Args={}
+2026-06-18 09:22:59,006 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_heal_fight'====== Args={'value': 364, 'prev_value': 363, 'change': 1}
+2026-06-18 09:22:59,008 : INFO : EventManager : Event: ======'machine_var_audits_shots_cible2'====== Args={'value': 267, 'prev_value': 266, 'change': 1}
+2026-06-18 09:22:59,009 : INFO : EventManager : Event: ======'cible2_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:22:59,009 : INFO : EventManager : Event: ======'cible2_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:22:59,009 : INFO : EventManager : Event: ======'cible2_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:22:59,009 : INFO : EventManager : Event: ======'cible2_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:22:59,009 : INFO : EventManager : Event: ======'cible2_touchee'====== Args={'priority': 0}
+2026-06-18 09:22:59,009 : INFO : EventManager : Event: ======'player_nb_hits_heal'====== Args={'value': 2, 'prev_value': 1, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-18 09:22:59,009 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'cible2'}
+2026-06-18 09:22:59,011 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'cible2'}
+2026-06-18 09:22:59,012 : INFO : EventManager : Event: ======'player_score'====== Args={'value': 3000, 'prev_value': 2000, 'change': 1000, 'player_num': 1, 'source': 'cibles'}
+2026-06-18 09:22:59,036 : INFO : SwitchController : <<<<<<< 's_heal_fight' inactive >>>>>>>
+2026-06-18 09:23:00,594 : INFO : SwitchController : <<<<<<< 's_jukebox' active >>>>>>>
+2026-06-18 09:23:00,594 : INFO : EventManager : Event: ======'s_jukebox_active'====== Args={}
+2026-06-18 09:23:00,594 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_jukebox'====== Args={'value': 337, 'prev_value': 336, 'change': 1}
+2026-06-18 09:23:00,595 : INFO : EventManager : Event: ======'player_shot_jukebox'====== Args={'value': 1, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-18 09:23:00,596 : INFO : EventManager : Event: ======'machine_var_audits_shots_jukebox'====== Args={'value': 330, 'prev_value': 329, 'change': 1}
+2026-06-18 09:23:00,596 : INFO : EventManager : Event: ======'jukebox_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:23:00,596 : INFO : EventManager : Event: ======'jukebox_default_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:23:00,596 : INFO : EventManager : Event: ======'jukebox_default_unlit_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:23:00,596 : INFO : EventManager : Event: ======'jukebox_unlit_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:23:00,597 : INFO : EventManager : Event: ======'start_mode_caroussel'====== Args={'priority': 0}
+2026-06-18 09:23:00,597 : INFO : EventManager : Event: ======'player_score'====== Args={'value': 8000, 'prev_value': 3000, 'change': 5000, 'player_num': 1, 'source': 'cibles'}
+2026-06-18 09:23:00,597 : INFO : EventManager : Event: ======'mode_caroussel_will_start'====== Args={'priority': 0}
+2026-06-18 09:23:00,597 : INFO : EventManager : Event: ======'player_caroussel_fin_caroussel_tick'====== Args={'value': 5, 'prev_value': 0, 'change': 5, 'player_num': 1}
+2026-06-18 09:23:00,598 : INFO : Timer.fin_caroussel : Starting Timer.
+2026-06-18 09:23:00,598 : INFO : EventManager : Event: ======'timer_fin_caroussel_started'====== Args={'ticks': 5, 'ticks_remaining': 5}
+2026-06-18 09:23:00,598 : INFO : EventManager : Event: ======'timer_fin_caroussel_tick'====== Args={'ticks': 5, 'ticks_remaining': 5}
+2026-06-18 09:23:00,598 : INFO : EventManager : Event: ======'player_caroussel_buffer_l_tick'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-06-18 09:23:00,598 : INFO : EventManager : Event: ======'player_caroussel_buffer_r_tick'====== Args={'value': 0, 'prev_value': 0, 'change': 0, 'player_num': 1}
+2026-06-18 09:23:00,600 : INFO : EventManager : Event: ======'mode_caroussel_starting'====== Args={'priority': 0}
+2026-06-18 09:23:00,604 : INFO : Mode.caroussel : Started. Priority: 200
+2026-06-18 09:23:00,604 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:23:00,605 : INFO : EventManager : Event: ======'mode_caroussel_started'====== Args={'priority': 0}
+2026-06-18 09:23:00,606 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'caroussel', 'direction': None, 'item': 'fight'}
+2026-06-18 09:23:00,645 : INFO : EventManager : Event: ======'slide_select_fight_created'====== Args={'_from_bcp': True}
+2026-06-18 09:23:00,645 : INFO : EventManager : Event: ======'slide_base_slide_inactive'====== Args={'is_removing': False, '_from_bcp': True}
+2026-06-18 09:23:00,646 : INFO : EventManager : Event: ======'slide_select_fight_active'====== Args={'original_context': 'caroussel', 'original_calling_context': 'carousel_item_highlighted{carousel=="caroussel" and item=="fight"}', 'priority': 200.0, 'carousel': 'caroussel', 'direction': '<null>', 'item': 'fight', 'cmd': 'slides_play', '_from_bcp': True}
+2026-06-18 09:23:01,106 : INFO : EventManager : Event: ======'balldevice_bd_jukebox_ball_count_changed'====== Args={'balls': 1}
+2026-06-18 09:23:01,106 : INFO : ball_device.bd_jukebox : Received unexpected ball
+2026-06-18 09:23:01,106 : INFO : EventManager : Event: ======'balldevice_captured_from_playfield'====== Args={'balls': 1}
+2026-06-18 09:23:01,106 : INFO : EventManager : Event: ======'sw_playfield_active'====== Args={'balls': 1}
+2026-06-18 09:23:01,107 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 0, 'change': -1}
+2026-06-18 09:23:01,107 : INFO : EventManager : Event: ======'balldevice_bd_jukebox_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'new_available_balls': 1, 'device': <ball_device.bd_jukebox>}
+2026-06-18 09:23:01,108 : INFO : EventManager : Event: ======'ball_hold_jukebox_held_ball'====== Args={'balls_held': 1, 'total_balls_held': 1}
+2026-06-18 09:23:01,108 : INFO : EventManager : Event: ======'ball_hold_jukebox_full'====== Args={'balls': 1}
+2026-06-18 09:23:01,109 : INFO : EventManager : Event: ======'balldevice_balls_available'====== Args={}
+2026-06-18 09:23:01,109 : INFO : EventManager : Event: ======'balldevice_bd_jukebox_ball_entered'====== Args={'new_balls': 1, 'device': <ball_device.bd_jukebox>}
+2026-06-18 09:23:01,588 : INFO : EventManager : Event: ======'player_caroussel_fin_caroussel_tick'====== Args={'value': 4, 'prev_value': 5, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:01,589 : INFO : EventManager : Event: ======'timer_fin_caroussel_tick'====== Args={'ticks': 4, 'ticks_remaining': 4}
+2026-06-18 09:23:02,587 : INFO : EventManager : Event: ======'player_caroussel_fin_caroussel_tick'====== Args={'value': 3, 'prev_value': 4, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:02,589 : INFO : EventManager : Event: ======'timer_fin_caroussel_tick'====== Args={'ticks': 3, 'ticks_remaining': 3}
+2026-06-18 09:23:03,088 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2026-06-18 09:23:03,088 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_button'====== Args={'value': 2621, 'prev_value': 2620, 'change': 1}
+2026-06-18 09:23:03,260 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2026-06-18 09:23:03,260 : INFO : EventManager : Event: ======'s_left_button_inactive'====== Args={}
+2026-06-18 09:23:03,261 : INFO : EventManager : Event: ======'player_caroussel_fin_caroussel_tick'====== Args={'value': 5, 'prev_value': 3, 'change': 2, 'player_num': 1}
+2026-06-18 09:23:03,262 : INFO : EventManager : Event: ======'timer_fin_caroussel_tick'====== Args={'ticks': 5, 'ticks_remaining': 5}
+2026-06-18 09:23:03,262 : INFO : Timer.buffer_l : Starting Timer.
+2026-06-18 09:23:03,262 : INFO : EventManager : Event: ======'timer_buffer_l_started'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-18 09:23:03,262 : INFO : EventManager : Event: ======'timer_buffer_l_tick'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-18 09:23:03,353 : INFO : EventManager : Event: ======'player_caroussel_buffer_l_tick'====== Args={'value': 1, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-18 09:23:03,356 : INFO : Timer.buffer_l : Timer Complete
+2026-06-18 09:23:03,356 : INFO : Timer.buffer_l : Stopping Timer
+2026-06-18 09:23:03,356 : INFO : EventManager : Event: ======'timer_buffer_l_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-18 09:23:03,356 : INFO : EventManager : Event: ======'timer_buffer_l_complete'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-18 09:23:03,359 : INFO : EventManager : Event: ======'previous_slide'====== Args={'priority': 0}
+2026-06-18 09:23:03,360 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'caroussel', 'direction': 'backwards', 'item': 'telephone'}
+2026-06-18 09:23:03,360 : INFO : EventManager : Event: ======'player_current_caroussel_item'====== Args={'value': 'telephone', 'prev_value': 'fight', 'change': True, 'player_num': 1, 'source': 'caroussel'}
+2026-06-18 09:23:03,384 : INFO : EventManager : Event: ======'slide_select_telephone_created'====== Args={'_from_bcp': True}
+2026-06-18 09:23:03,384 : INFO : EventManager : Event: ======'slide_select_fight_inactive'====== Args={'is_removing': True, '_from_bcp': True}
+2026-06-18 09:23:03,384 : INFO : EventManager : Event: ======'slide_select_telephone_active'====== Args={'_from_bcp': True}
+2026-06-18 09:23:03,384 : INFO : EventManager : Event: ======'slide_select_fight_removed'====== Args={'_from_bcp': True}
+2026-06-18 09:23:04,257 : INFO : EventManager : Event: ======'player_caroussel_fin_caroussel_tick'====== Args={'value': 4, 'prev_value': 5, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:04,257 : INFO : EventManager : Event: ======'timer_fin_caroussel_tick'====== Args={'ticks': 4, 'ticks_remaining': 4}
+2026-06-18 09:23:04,877 : INFO : SwitchController : <<<<<<< 's_right_button' active >>>>>>>
+2026-06-18 09:23:04,879 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_button'====== Args={'value': 2595, 'prev_value': 2594, 'change': 1}
+2026-06-18 09:23:04,879 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2026-06-18 09:23:04,879 : INFO : EventManager : Event: ======'both_buttons_pressed'====== Args={'triggering_group': 1, 'triggering_switch': 's_left_button'}
+2026-06-18 09:23:04,880 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_button'====== Args={'value': 2622, 'prev_value': 2621, 'change': 1}
+2026-06-18 09:23:04,880 : INFO : EventManager : Event: ======'carousel_item_selected'====== Args={'carousel': 'caroussel', 'item': 'telephone'}
+2026-06-18 09:23:04,882 : INFO : EventManager : Event: ======'mode_caroussel_will_stop'====== Args={}
+2026-06-18 09:23:04,882 : INFO : EventManager : Event: ======'mode_caroussel_stopping'====== Args={}
+2026-06-18 09:23:04,882 : INFO : EventManager : Event: ======'start_mode_telephone'====== Args={'priority': 0}
+2026-06-18 09:23:04,883 : INFO : EventManager : Event: ======'mode_telephone_will_start'====== Args={'priority': 0}
+2026-06-18 09:23:04,883 : INFO : EventManager : Event: ======'player_shot_cabine_1_enabled'====== Args={'value': True, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-18 09:23:04,883 : INFO : EventManager : Event: ======'player_shot_cabine_2_enabled'====== Args={'value': True, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-18 09:23:04,884 : INFO : EventManager : Event: ======'player_shot_cabine_3_enabled'====== Args={'value': True, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-18 09:23:04,885 : INFO : EventManager : Event: ======'player_shot_cabine_4_enabled'====== Args={'value': True, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-18 09:23:04,885 : INFO : EventManager : Event: ======'cabines_complete'====== Args={'state': 'unlit'}
+2026-06-18 09:23:04,885 : INFO : EventManager : Event: ======'cabines_unlit_complete'====== Args={}
+2026-06-18 09:23:04,886 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 120, 'prev_value': 0, 'change': 120, 'player_num': 1}
+2026-06-18 09:23:04,887 : INFO : EventManager : Unordered handler for class <timer.fin_telephone> on event stop_mode_telephone with priority 1. Handlers: [RegisteredHandler(callback=<bound method Timer.stop of <timer.fin_telephone>>, priority=1, kwargs={}, key=UUID('bb633829-9045-444c-abbc-fb57dad57a2b'), condition=None, blocking_facility=None), RegisteredHandler(callback=<bound method Timer.reset of <timer.fin_telephone>>, priority=1, kwargs={}, key=UUID('b274979c-fd1f-4d5d-ab65-a40ecac60f68'), condition=None, blocking_facility=None)]. The order of those handlers is not defined and they will be executed in random order. This might lead to race conditions and potential bugs.
+2026-06-18 09:23:04,887 : INFO : Timer.fin_telephone : Starting Timer.
+2026-06-18 09:23:04,887 : INFO : EventManager : Event: ======'timer_fin_telephone_started'====== Args={'ticks': 120, 'ticks_remaining': 120}
+2026-06-18 09:23:04,887 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 120, 'ticks_remaining': 120}
+2026-06-18 09:23:04,889 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 15, 'prev_value': 0, 'change': 15, 'player_num': 1}
+2026-06-18 09:23:04,889 : INFO : EventManager : Unordered handler for class <timer.fin_telephone> on event stop_mode_telephone with priority 1. Handlers: [RegisteredHandler(callback=<bound method Timer.stop of <timer.fin_telephone>>, priority=1, kwargs={}, key=UUID('bb633829-9045-444c-abbc-fb57dad57a2b'), condition=None, blocking_facility=None), RegisteredHandler(callback=<bound method Timer.reset of <timer.fin_telephone>>, priority=1, kwargs={}, key=UUID('b274979c-fd1f-4d5d-ab65-a40ecac60f68'), condition=None, blocking_facility=None)]. The order of those handlers is not defined and they will be executed in random order. This might lead to race conditions and potential bugs.
+2026-06-18 09:23:04,889 : INFO : EventManager : Unordered handler for class <timer.fin_telephone> on event stop_mode_telephone with priority 1. Handlers: [RegisteredHandler(callback=<bound method Timer.stop of <timer.fin_telephone>>, priority=1, kwargs={}, key=UUID('bb633829-9045-444c-abbc-fb57dad57a2b'), condition=None, blocking_facility=None), RegisteredHandler(callback=<bound method Timer.reset of <timer.fin_telephone>>, priority=1, kwargs={}, key=UUID('b274979c-fd1f-4d5d-ab65-a40ecac60f68'), condition=None, blocking_facility=None)]. The order of those handlers is not defined and they will be executed in random order. This might lead to race conditions and potential bugs.
+2026-06-18 09:23:04,889 : INFO : EventManager : Unordered handler for class <timer.appel_suivant> on event stop_mode_telephone with priority 1. Handlers: [RegisteredHandler(callback=<bound method Timer.stop of <timer.appel_suivant>>, priority=1, kwargs={}, key=UUID('aa6999aa-9c2c-4290-bd12-a795e7287619'), condition=None, blocking_facility=None), RegisteredHandler(callback=<bound method Timer.reset of <timer.appel_suivant>>, priority=1, kwargs={}, key=UUID('83b2192e-643e-43e7-bf7e-514d610474dc'), condition=None, blocking_facility=None)]. The order of those handlers is not defined and they will be executed in random order. This might lead to race conditions and potential bugs.
+2026-06-18 09:23:04,889 : INFO : EventManager : Event: ======'player_telephone_decroche_tick'====== Args={'value': 5, 'prev_value': 0, 'change': 5, 'player_num': 1}
+2026-06-18 09:23:04,890 : INFO : EventManager : Unordered handler for class <timer.fin_telephone> on event stop_mode_telephone with priority 1. Handlers: [RegisteredHandler(callback=<bound method Timer.stop of <timer.fin_telephone>>, priority=1, kwargs={}, key=UUID('bb633829-9045-444c-abbc-fb57dad57a2b'), condition=None, blocking_facility=None), RegisteredHandler(callback=<bound method Timer.reset of <timer.fin_telephone>>, priority=1, kwargs={}, key=UUID('b274979c-fd1f-4d5d-ab65-a40ecac60f68'), condition=None, blocking_facility=None)]. The order of those handlers is not defined and they will be executed in random order. This might lead to race conditions and potential bugs.
+2026-06-18 09:23:04,890 : INFO : EventManager : Unordered handler for class <timer.appel_suivant> on event stop_mode_telephone with priority 1. Handlers: [RegisteredHandler(callback=<bound method Timer.stop of <timer.appel_suivant>>, priority=1, kwargs={}, key=UUID('aa6999aa-9c2c-4290-bd12-a795e7287619'), condition=None, blocking_facility=None), RegisteredHandler(callback=<bound method Timer.reset of <timer.appel_suivant>>, priority=1, kwargs={}, key=UUID('83b2192e-643e-43e7-bf7e-514d610474dc'), condition=None, blocking_facility=None)]. The order of those handlers is not defined and they will be executed in random order. This might lead to race conditions and potential bugs.
+2026-06-18 09:23:04,890 : INFO : EventManager : Unordered handler for class <timer.fin_telephone> on event stop_mode_telephone with priority 1. Handlers: [RegisteredHandler(callback=<bound method Timer.stop of <timer.fin_telephone>>, priority=1, kwargs={}, key=UUID('bb633829-9045-444c-abbc-fb57dad57a2b'), condition=None, blocking_facility=None), RegisteredHandler(callback=<bound method Timer.reset of <timer.fin_telephone>>, priority=1, kwargs={}, key=UUID('b274979c-fd1f-4d5d-ab65-a40ecac60f68'), condition=None, blocking_facility=None)]. The order of those handlers is not defined and they will be executed in random order. This might lead to race conditions and potential bugs.
+2026-06-18 09:23:04,891 : INFO : EventManager : Unordered handler for class <timer.appel_suivant> on event stop_mode_telephone with priority 1. Handlers: [RegisteredHandler(callback=<bound method Timer.stop of <timer.appel_suivant>>, priority=1, kwargs={}, key=UUID('aa6999aa-9c2c-4290-bd12-a795e7287619'), condition=None, blocking_facility=None), RegisteredHandler(callback=<bound method Timer.reset of <timer.appel_suivant>>, priority=1, kwargs={}, key=UUID('83b2192e-643e-43e7-bf7e-514d610474dc'), condition=None, blocking_facility=None)]. The order of those handlers is not defined and they will be executed in random order. This might lead to race conditions and potential bugs.
+2026-06-18 09:23:04,891 : INFO : EventManager : Unordered handler for class <timer.decroche> on event stop_mode_telephone with priority 1. Handlers: [RegisteredHandler(callback=<bound method Timer.stop of <timer.decroche>>, priority=1, kwargs={}, key=UUID('042e6359-4da3-4d4e-b5ff-68708a8f3884'), condition=None, blocking_facility=None), RegisteredHandler(callback=<bound method Timer.reset of <timer.decroche>>, priority=1, kwargs={}, key=UUID('1b299398-6f36-40e1-818e-5645e1abaf79'), condition=None, blocking_facility=None)]. The order of those handlers is not defined and they will be executed in random order. This might lead to race conditions and potential bugs.
+2026-06-18 09:23:04,891 : INFO : Timer.decroche : Starting Timer.
+2026-06-18 09:23:04,891 : INFO : EventManager : Event: ======'timer_decroche_started'====== Args={'ticks': 5, 'ticks_remaining': 5}
+2026-06-18 09:23:04,891 : INFO : EventManager : Event: ======'timer_decroche_tick'====== Args={'ticks': 5, 'ticks_remaining': 5}
+2026-06-18 09:23:04,892 : INFO : EventManager : Unordered handler for class <timer.fin_telephone> on event stop_mode_telephone with priority 1. Handlers: [RegisteredHandler(callback=<bound method Timer.stop of <timer.fin_telephone>>, priority=1, kwargs={}, key=UUID('bb633829-9045-444c-abbc-fb57dad57a2b'), condition=None, blocking_facility=None), RegisteredHandler(callback=<bound method Timer.reset of <timer.fin_telephone>>, priority=1, kwargs={}, key=UUID('b274979c-fd1f-4d5d-ab65-a40ecac60f68'), condition=None, blocking_facility=None)]. The order of those handlers is not defined and they will be executed in random order. This might lead to race conditions and potential bugs.
+2026-06-18 09:23:04,892 : INFO : EventManager : Unordered handler for class <timer.appel_suivant> on event stop_mode_telephone with priority 1. Handlers: [RegisteredHandler(callback=<bound method Timer.stop of <timer.appel_suivant>>, priority=1, kwargs={}, key=UUID('aa6999aa-9c2c-4290-bd12-a795e7287619'), condition=None, blocking_facility=None), RegisteredHandler(callback=<bound method Timer.reset of <timer.appel_suivant>>, priority=1, kwargs={}, key=UUID('83b2192e-643e-43e7-bf7e-514d610474dc'), condition=None, blocking_facility=None)]. The order of those handlers is not defined and they will be executed in random order. This might lead to race conditions and potential bugs.
+2026-06-18 09:23:04,892 : INFO : EventManager : Unordered handler for class <timer.decroche> on event stop_mode_telephone with priority 1. Handlers: [RegisteredHandler(callback=<bound method Timer.stop of <timer.decroche>>, priority=1, kwargs={}, key=UUID('042e6359-4da3-4d4e-b5ff-68708a8f3884'), condition=None, blocking_facility=None), RegisteredHandler(callback=<bound method Timer.reset of <timer.decroche>>, priority=1, kwargs={}, key=UUID('1b299398-6f36-40e1-818e-5645e1abaf79'), condition=None, blocking_facility=None)]. The order of those handlers is not defined and they will be executed in random order. This might lead to race conditions and potential bugs.
+2026-06-18 09:23:04,900 : INFO : EventManager : Event: ======'mode_telephone_starting'====== Args={'priority': 0}
+2026-06-18 09:23:04,900 : INFO : ball_device.bd_jukebox : Adding 1 ball(s) to the eject_queue with target <playfield.playfield>.
+2026-06-18 09:23:04,900 : INFO : EventManager : Event: ======'balldevice_balls_available'====== Args={}
+2026-06-18 09:23:04,900 : INFO : EventManager : Event: ======'ball_hold_jukebox_balls_released'====== Args={'balls_released': 1}
+2026-06-18 09:23:04,902 : INFO : EventManager : Event: ======'player_caroussel_on'====== Args={'value': 0, 'prev_value': 1, 'change': -1, 'player_num': 1, 'source': 'cibles'}
+2026-06-18 09:23:04,902 : INFO : EventManager : Event: ======'player_telephone_on'====== Args={'value': 1, 'prev_value': 0, 'change': 1, 'player_num': 1, 'source': 'cibles'}
+2026-06-18 09:23:04,911 : INFO : Mode.telephone : Started. Priority: 300
+2026-06-18 09:23:04,911 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:23:04,911 : INFO : EventManager : Event: ======'mode_telephone_started'====== Args={'priority': 0}
+2026-06-18 09:23:04,912 : INFO : EventManager : Event: ======'demarrage'====== Args={'priority': 0}
+2026-06-18 09:23:04,912 : INFO : EventManager : Event: ======'appel_cabine_3'====== Args={}
+2026-06-18 09:23:04,913 : INFO : EventManager : Event: ======'restart_timer_decroche'====== Args={'priority': 0}
+2026-06-18 09:23:04,913 : INFO : EventManager : Event: ======'start_timer_appel_suivant'====== Args={'priority': 0}
+2026-06-18 09:23:04,914 : INFO : EventManager : Event: ======'player_cabine_active'====== Args={'value': 3, 'prev_value': 0, 'change': 3, 'player_num': 1, 'source': 'telephone'}
+2026-06-18 09:23:04,914 : INFO : EventManager : Event: ======'timer_decroche_tick'====== Args={'ticks': 5, 'ticks_remaining': 5}
+2026-06-18 09:23:04,915 : INFO : Timer.appel_suivant : Starting Timer.
+2026-06-18 09:23:04,915 : INFO : EventManager : Event: ======'timer_appel_suivant_started'====== Args={'ticks': 15, 'ticks_remaining': 15}
+2026-06-18 09:23:04,915 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 15, 'ticks_remaining': 15}
+2026-06-18 09:23:04,917 : INFO : Mode.caroussel : Stopped.
+2026-06-18 09:23:04,918 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:23:04,918 : INFO : EventManager : Event: ======'mode_caroussel_stopped'====== Args={}
+2026-06-18 09:23:04,918 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'caroussel'}
+2026-06-18 09:23:04,918 : INFO : EventManager : Event: ======'logicblock_lancer_fight_updated'====== Args={'value': [False, False], 'enabled': True}
+2026-06-18 09:23:04,918 : INFO : Timer.buffer_r : Stopping Timer
+2026-06-18 09:23:04,918 : INFO : EventManager : Event: ======'timer_buffer_r_stopped'====== Args={'ticks': 0, 'ticks_remaining': 0}
+2026-06-18 09:23:04,919 : INFO : Timer.fin_caroussel : Stopping Timer
+2026-06-18 09:23:04,919 : INFO : EventManager : Event: ======'timer_fin_caroussel_stopped'====== Args={'ticks': 4, 'ticks_remaining': 4}
+2026-06-18 09:23:04,919 : INFO : Timer.buffer_l : Stopping Timer
+2026-06-18 09:23:04,919 : INFO : EventManager : Event: ======'timer_buffer_l_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-18 09:23:04,940 : INFO : ball_device.bd_jukebox : State: waiting_for_target_ready
+2026-06-18 09:23:04,941 : INFO : EventManager : Event: ======'balldevice_bd_jukebox_ball_eject_attempt'====== Args={'balls': 1, 'target': <playfield.playfield>, 'source': <ball_device.bd_jukebox>, 'mechanical_eject': False, 'num_attempts': 0}
+2026-06-18 09:23:04,941 : INFO : ball_device.bd_jukebox : State: ejecting
+2026-06-18 09:23:04,941 : INFO : ball_device.bd_jukebox : Ejecting ball to <playfield.playfield>
+2026-06-18 09:23:04,941 : INFO : EventManager : Event: ======'balldevice_bd_jukebox_ejecting_ball'====== Args={'balls': 1, 'target': <playfield.playfield>, 'source': <ball_device.bd_jukebox>, 'mechanical_eject': False, 'num_attempts': 0}
+2026-06-18 09:23:04,942 : INFO : ball_device.bd_jukebox : Wait for ball to leave device
+2026-06-18 09:23:04,942 : INFO : coil.c_jukebox : Pulsing Driver for 40ms (1.0 pulse_power)
+2026-06-18 09:23:04,955 : INFO : EventManager : Event: ======'slide_telephone_created'====== Args={'_from_bcp': True}
+2026-06-18 09:23:04,956 : INFO : EventManager : Event: ======'slide_select_telephone_inactive'====== Args={'is_removing': False, '_from_bcp': True}
+2026-06-18 09:23:04,956 : INFO : EventManager : Event: ======'slide_telephone_active'====== Args={'original_context': 'telephone', 'original_calling_context': 'mode_telephone_started', 'priority': 300.0, 'cmd': 'slides_play', '_from_bcp': True}
+2026-06-18 09:23:04,975 : INFO : EventManager : Event: ======'slide_select_telephone_removed'====== Args={'_from_bcp': True}
+2026-06-18 09:23:04,988 : INFO : SwitchController : <<<<<<< 's_jukebox' inactive >>>>>>>
+2026-06-18 09:23:04,994 : INFO : ball_device.bd_jukebox : State: ball_left
+2026-06-18 09:23:04,995 : INFO : ball_device.bd_jukebox : Ball left
+2026-06-18 09:23:04,995 : INFO : ball_device.bd_jukebox : Wait for confirm with timeout 1.0
+2026-06-18 09:23:05,020 : INFO : SwitchController : <<<<<<< 's_right_button' inactive >>>>>>>
+2026-06-18 09:23:05,021 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2026-06-18 09:23:05,121 : INFO : SwitchController : <<<<<<< 's_jukebox' active >>>>>>>
+2026-06-18 09:23:05,122 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'jukebox'}
+2026-06-18 09:23:05,122 : INFO : EventManager : Event: ======'playfield_active'====== Args={'source': 'hurryup_jukebox'}
+2026-06-18 09:23:05,122 : INFO : EventManager : Event: ======'s_jukebox_active'====== Args={}
+2026-06-18 09:23:05,122 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_jukebox'====== Args={'value': 338, 'prev_value': 337, 'change': 1}
+2026-06-18 09:23:05,124 : INFO : EventManager : Event: ======'machine_var_audits_shots_jukebox'====== Args={'value': 331, 'prev_value': 330, 'change': 1}
+2026-06-18 09:23:05,124 : INFO : EventManager : Event: ======'jukebox_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:05,125 : INFO : EventManager : Event: ======'jukebox_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:05,125 : INFO : EventManager : Event: ======'jukebox_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:05,125 : INFO : EventManager : Event: ======'jukebox_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:05,125 : INFO : EventManager : Event: ======'player_score'====== Args={'value': 13000, 'prev_value': 8000, 'change': 5000, 'player_num': 1, 'source': 'cibles'}
+2026-06-18 09:23:05,134 : INFO : ball_device.bd_jukebox : Got eject confirm
+2026-06-18 09:23:05,134 : INFO : ball_device.bd_jukebox : Eject successful
+2026-06-18 09:23:05,134 : INFO : EventManager : Event: ======'balldevice_bd_jukebox_ball_eject_success'====== Args={'balls': 1, 'target': <playfield.playfield>}
+2026-06-18 09:23:05,136 : INFO : EventManager : Event: ======'balldevice_playfield_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'device': <playfield.playfield>}
+2026-06-18 09:23:05,136 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 1, 'change': 1}
+2026-06-18 09:23:05,136 : INFO : EventManager : Event: ======'balldevice_bd_jukebox_ball_count_changed'====== Args={'balls': 0}
+2026-06-18 09:23:05,137 : INFO : SwitchController : <<<<<<< 's_jukebox' inactive >>>>>>>
+2026-06-18 09:23:05,627 : INFO : ball_device.bd_jukebox : State: idle
+2026-06-18 09:23:05,876 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 119, 'prev_value': 120, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:05,877 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 119, 'ticks_remaining': 119}
+2026-06-18 09:23:05,909 : INFO : EventManager : Event: ======'player_telephone_decroche_tick'====== Args={'value': 4, 'prev_value': 5, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:05,910 : INFO : EventManager : Event: ======'timer_decroche_tick'====== Args={'ticks': 4, 'ticks_remaining': 4}
+2026-06-18 09:23:05,910 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 14, 'prev_value': 15, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:05,910 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 14, 'ticks_remaining': 14}
+2026-06-18 09:23:06,875 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 118, 'prev_value': 119, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:06,876 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 118, 'ticks_remaining': 118}
+2026-06-18 09:23:06,908 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 13, 'prev_value': 14, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:06,908 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 13, 'ticks_remaining': 13}
+2026-06-18 09:23:06,908 : INFO : EventManager : Event: ======'player_telephone_decroche_tick'====== Args={'value': 3, 'prev_value': 4, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:06,909 : INFO : EventManager : Event: ======'timer_decroche_tick'====== Args={'ticks': 3, 'ticks_remaining': 3}
+2026-06-18 09:23:07,875 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 117, 'prev_value': 118, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:07,876 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 117, 'ticks_remaining': 117}
+2026-06-18 09:23:07,906 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 12, 'prev_value': 13, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:07,908 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 12, 'ticks_remaining': 12}
+2026-06-18 09:23:07,908 : INFO : EventManager : Event: ======'player_telephone_decroche_tick'====== Args={'value': 2, 'prev_value': 3, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:07,908 : INFO : EventManager : Event: ======'timer_decroche_tick'====== Args={'ticks': 2, 'ticks_remaining': 2}
+2026-06-18 09:23:08,887 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 116, 'prev_value': 117, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:08,888 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 116, 'ticks_remaining': 116}
+2026-06-18 09:23:08,919 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 11, 'prev_value': 12, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:08,920 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 11, 'ticks_remaining': 11}
+2026-06-18 09:23:08,920 : INFO : EventManager : Event: ======'player_telephone_decroche_tick'====== Args={'value': 1, 'prev_value': 2, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:08,920 : INFO : EventManager : Event: ======'timer_decroche_tick'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-18 09:23:08,935 : INFO : SwitchController : <<<<<<< 's_cabine_3' active >>>>>>>
+2026-06-18 09:23:08,935 : INFO : EventManager : Event: ======'s_cabine_3_active'====== Args={}
+2026-06-18 09:23:08,935 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cabine_3'====== Args={'value': 117, 'prev_value': 116, 'change': 1}
+2026-06-18 09:23:08,936 : INFO : EventManager : Event: ======'player_shot_cabine_3'====== Args={'value': 1, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-18 09:23:08,936 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine_3'====== Args={'value': 25080, 'prev_value': 25079, 'change': 1}
+2026-06-18 09:23:08,937 : INFO : EventManager : Event: ======'cabine_3_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:23:08,937 : INFO : EventManager : Event: ======'cabine_3_default_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:23:08,937 : INFO : EventManager : Event: ======'cabine_3_default_unlit_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:23:08,937 : INFO : EventManager : Event: ======'cabine_3_unlit_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:23:08,937 : INFO : EventManager : Event: ======'player_shot_cabine3'====== Args={'value': 1, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-18 09:23:08,938 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine3'====== Args={'value': 117, 'prev_value': 116, 'change': 1}
+2026-06-18 09:23:08,939 : INFO : EventManager : Event: ======'cabine3_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:23:08,939 : INFO : EventManager : Event: ======'cabine3_default_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:23:08,939 : INFO : EventManager : Event: ======'cabine3_default_unlit_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:23:08,939 : INFO : EventManager : Event: ======'cabine3_unlit_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:23:08,939 : INFO : EventManager : Event: ======'player_score'====== Args={'value': 1013000, 'prev_value': 13000, 'change': 1000000, 'player_num': 1, 'source': 'telephone'}
+2026-06-18 09:23:08,940 : INFO : EventManager : Event: ======'player_nb_decroche'====== Args={'value': 1, 'prev_value': 0, 'change': 1, 'player_num': 1, 'source': 'telephone'}
+2026-06-18 09:23:08,940 : INFO : EventManager : Event: ======'player_cabine_active'====== Args={'value': 0, 'prev_value': 3, 'change': -3, 'player_num': 1, 'source': 'telephone'}
+2026-06-18 09:23:08,940 : INFO : EventManager : Event: ======'cabines_hit'====== Args={'shot': 'cabine_3'}
+2026-06-18 09:23:08,940 : INFO : EventManager : Event: ======'cabines_unlit_hit'====== Args={'shot': 'cabine_3'}
+2026-06-18 09:23:08,951 : INFO : EventManager : Event: ======'cabine_hit'====== Args={'shot': 'cabine3'}
+2026-06-18 09:23:08,951 : INFO : EventManager : Event: ======'cabine_unlit_hit'====== Args={'shot': 'cabine3'}
+2026-06-18 09:23:08,951 : INFO : EventManager : Event: ======'player_score'====== Args={'value': 1014000, 'prev_value': 1013000, 'change': 1000, 'player_num': 1, 'source': 'cabines'}
+2026-06-18 09:23:08,966 : INFO : SwitchController : <<<<<<< 's_cabine_3' inactive >>>>>>>
+2026-06-18 09:23:09,888 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 115, 'prev_value': 116, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:09,889 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 115, 'ticks_remaining': 115}
+2026-06-18 09:23:09,919 : INFO : EventManager : Event: ======'player_telephone_decroche_tick'====== Args={'value': 0, 'prev_value': 1, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:09,921 : INFO : Timer.decroche : Timer Complete
+2026-06-18 09:23:09,921 : INFO : Timer.decroche : Stopping Timer
+2026-06-18 09:23:09,921 : INFO : EventManager : Event: ======'timer_decroche_stopped'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-18 09:23:09,921 : INFO : EventManager : Event: ======'timer_decroche_complete'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-18 09:23:09,921 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 10, 'prev_value': 11, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:09,922 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 10, 'ticks_remaining': 10}
+2026-06-18 09:23:10,882 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 114, 'prev_value': 115, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:10,883 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 114, 'ticks_remaining': 114}
+2026-06-18 09:23:10,919 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 9, 'prev_value': 10, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:10,920 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 9, 'ticks_remaining': 9}
+2026-06-18 09:23:10,930 : INFO : SwitchController : <<<<<<< 's_cabine_4' active >>>>>>>
+2026-06-18 09:23:10,931 : INFO : EventManager : Event: ======'s_cabine_4_active'====== Args={}
+2026-06-18 09:23:10,931 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cabine_4'====== Args={'value': 98, 'prev_value': 97, 'change': 1}
+2026-06-18 09:23:10,932 : INFO : EventManager : Event: ======'player_shot_cabine_4'====== Args={'value': 1, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-18 09:23:10,932 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine_4'====== Args={'value': 7987, 'prev_value': 7986, 'change': 1}
+2026-06-18 09:23:10,932 : INFO : EventManager : Event: ======'cabine_4_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:23:10,933 : INFO : EventManager : Event: ======'cabine_4_default_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:23:10,933 : INFO : EventManager : Event: ======'cabine_4_default_unlit_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:23:10,933 : INFO : EventManager : Event: ======'cabine_4_unlit_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:23:10,933 : INFO : EventManager : Event: ======'player_shot_cabine4'====== Args={'value': 1, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-18 09:23:10,933 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine4'====== Args={'value': 98, 'prev_value': 97, 'change': 1}
+2026-06-18 09:23:10,934 : INFO : EventManager : Event: ======'cabine4_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:23:10,934 : INFO : EventManager : Event: ======'cabine4_default_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:23:10,934 : INFO : EventManager : Event: ======'cabine4_default_unlit_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:23:10,934 : INFO : EventManager : Event: ======'cabine4_unlit_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:23:10,935 : INFO : EventManager : Event: ======'player_score'====== Args={'value': 1064000, 'prev_value': 1014000, 'change': 50000, 'player_num': 1, 'source': 'telephone'}
+2026-06-18 09:23:10,935 : INFO : EventManager : Event: ======'cabines_hit'====== Args={'shot': 'cabine_4'}
+2026-06-18 09:23:10,935 : INFO : EventManager : Event: ======'cabines_unlit_hit'====== Args={'shot': 'cabine_4'}
+2026-06-18 09:23:10,942 : INFO : EventManager : Event: ======'cabine_hit'====== Args={'shot': 'cabine4'}
+2026-06-18 09:23:10,942 : INFO : EventManager : Event: ======'cabine_unlit_hit'====== Args={'shot': 'cabine4'}
+2026-06-18 09:23:10,942 : INFO : EventManager : Event: ======'player_score'====== Args={'value': 1065000, 'prev_value': 1064000, 'change': 1000, 'player_num': 1, 'source': 'cabines'}
+2026-06-18 09:23:10,955 : INFO : SwitchController : <<<<<<< 's_cabine_4' inactive >>>>>>>
+2026-06-18 09:23:11,884 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 113, 'prev_value': 114, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:11,885 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 113, 'ticks_remaining': 113}
+2026-06-18 09:23:11,930 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 8, 'prev_value': 9, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:11,931 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 8, 'ticks_remaining': 8}
+2026-06-18 09:23:12,878 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 112, 'prev_value': 113, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:12,879 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 112, 'ticks_remaining': 112}
+2026-06-18 09:23:12,910 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 7, 'prev_value': 8, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:12,916 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 7, 'ticks_remaining': 7}
+2026-06-18 09:23:13,050 : INFO : SwitchController : <<<<<<< 's_cabine_4' active >>>>>>>
+2026-06-18 09:23:13,051 : INFO : EventManager : Event: ======'s_cabine_4_active'====== Args={}
+2026-06-18 09:23:13,051 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cabine_4'====== Args={'value': 99, 'prev_value': 98, 'change': 1}
+2026-06-18 09:23:13,052 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine_4'====== Args={'value': 7988, 'prev_value': 7987, 'change': 1}
+2026-06-18 09:23:13,053 : INFO : EventManager : Event: ======'cabine_4_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:13,053 : INFO : EventManager : Event: ======'cabine_4_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:13,054 : INFO : EventManager : Event: ======'cabine_4_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:13,054 : INFO : EventManager : Event: ======'cabine_4_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:13,054 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine4'====== Args={'value': 99, 'prev_value': 98, 'change': 1}
+2026-06-18 09:23:13,054 : INFO : EventManager : Event: ======'cabine4_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:13,055 : INFO : EventManager : Event: ======'cabine4_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:13,055 : INFO : EventManager : Event: ======'cabine4_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:13,055 : INFO : EventManager : Event: ======'cabine4_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:13,055 : INFO : EventManager : Event: ======'player_score'====== Args={'value': 1115000, 'prev_value': 1065000, 'change': 50000, 'player_num': 1, 'source': 'telephone'}
+2026-06-18 09:23:13,056 : INFO : EventManager : Event: ======'cabines_hit'====== Args={'shot': 'cabine_4'}
+2026-06-18 09:23:13,056 : INFO : EventManager : Event: ======'cabines_lit_hit'====== Args={'shot': 'cabine_4'}
+2026-06-18 09:23:13,059 : INFO : EventManager : Event: ======'cabine_hit'====== Args={'shot': 'cabine4'}
+2026-06-18 09:23:13,059 : INFO : EventManager : Event: ======'cabine_lit_hit'====== Args={'shot': 'cabine4'}
+2026-06-18 09:23:13,059 : INFO : EventManager : Event: ======'player_score'====== Args={'value': 1116000, 'prev_value': 1115000, 'change': 1000, 'player_num': 1, 'source': 'cabines'}
+2026-06-18 09:23:13,070 : INFO : SwitchController : <<<<<<< 's_cabine_4' inactive >>>>>>>
+2026-06-18 09:23:13,875 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 111, 'prev_value': 112, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:13,876 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 111, 'ticks_remaining': 111}
+2026-06-18 09:23:13,906 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 6, 'prev_value': 7, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:13,907 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 6, 'ticks_remaining': 6}
+2026-06-18 09:23:14,886 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 110, 'prev_value': 111, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:14,887 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 110, 'ticks_remaining': 110}
+2026-06-18 09:23:14,934 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 5, 'prev_value': 6, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:14,935 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 5, 'ticks_remaining': 5}
+2026-06-18 09:23:15,729 : INFO : SwitchController : <<<<<<< 's_cabine_4' active >>>>>>>
+2026-06-18 09:23:15,729 : INFO : EventManager : Event: ======'s_cabine_4_active'====== Args={}
+2026-06-18 09:23:15,730 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cabine_4'====== Args={'value': 100, 'prev_value': 99, 'change': 1}
+2026-06-18 09:23:15,731 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine_4'====== Args={'value': 7989, 'prev_value': 7988, 'change': 1}
+2026-06-18 09:23:15,731 : INFO : EventManager : Event: ======'cabine_4_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:15,731 : INFO : EventManager : Event: ======'cabine_4_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:15,731 : INFO : EventManager : Event: ======'cabine_4_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:15,731 : INFO : EventManager : Event: ======'cabine_4_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:15,732 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine4'====== Args={'value': 100, 'prev_value': 99, 'change': 1}
+2026-06-18 09:23:15,732 : INFO : EventManager : Event: ======'cabine4_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:15,732 : INFO : EventManager : Event: ======'cabine4_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:15,732 : INFO : EventManager : Event: ======'cabine4_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:15,732 : INFO : EventManager : Event: ======'cabine4_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:15,732 : INFO : EventManager : Event: ======'player_score'====== Args={'value': 1166000, 'prev_value': 1116000, 'change': 50000, 'player_num': 1, 'source': 'telephone'}
+2026-06-18 09:23:15,733 : INFO : EventManager : Event: ======'cabines_hit'====== Args={'shot': 'cabine_4'}
+2026-06-18 09:23:15,733 : INFO : EventManager : Event: ======'cabines_lit_hit'====== Args={'shot': 'cabine_4'}
+2026-06-18 09:23:15,738 : INFO : EventManager : Event: ======'cabine_hit'====== Args={'shot': 'cabine4'}
+2026-06-18 09:23:15,738 : INFO : EventManager : Event: ======'cabine_lit_hit'====== Args={'shot': 'cabine4'}
+2026-06-18 09:23:15,738 : INFO : EventManager : Event: ======'player_score'====== Args={'value': 1167000, 'prev_value': 1166000, 'change': 1000, 'player_num': 1, 'source': 'cabines'}
+2026-06-18 09:23:15,751 : INFO : SwitchController : <<<<<<< 's_cabine_4' inactive >>>>>>>
+2026-06-18 09:23:15,885 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 109, 'prev_value': 110, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:15,886 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 109, 'ticks_remaining': 109}
+2026-06-18 09:23:15,915 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 4, 'prev_value': 5, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:15,916 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 4, 'ticks_remaining': 4}
+2026-06-18 09:23:16,881 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 108, 'prev_value': 109, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:16,882 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 108, 'ticks_remaining': 108}
+2026-06-18 09:23:16,912 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 3, 'prev_value': 4, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:16,912 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 3, 'ticks_remaining': 3}
+2026-06-18 09:23:17,876 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 107, 'prev_value': 108, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:17,876 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 107, 'ticks_remaining': 107}
+2026-06-18 09:23:17,907 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 2, 'prev_value': 3, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:17,908 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 2, 'ticks_remaining': 2}
+2026-06-18 09:23:18,875 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 106, 'prev_value': 107, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:18,876 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 106, 'ticks_remaining': 106}
+2026-06-18 09:23:18,906 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 1, 'prev_value': 2, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:18,906 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-18 09:23:19,885 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 105, 'prev_value': 106, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:19,886 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 105, 'ticks_remaining': 105}
+2026-06-18 09:23:19,933 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 0, 'prev_value': 1, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:19,935 : INFO : Timer.appel_suivant : Timer Complete
+2026-06-18 09:23:19,935 : INFO : Timer.appel_suivant : Stopping Timer
+2026-06-18 09:23:19,935 : INFO : EventManager : Event: ======'timer_appel_suivant_stopped'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-18 09:23:19,935 : INFO : EventManager : Event: ======'timer_appel_suivant_complete'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-18 09:23:19,936 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 15, 'prev_value': 0, 'change': 15, 'player_num': 1}
+2026-06-18 09:23:19,936 : INFO : Timer.appel_suivant : Starting Timer.
+2026-06-18 09:23:19,936 : INFO : EventManager : Event: ======'timer_appel_suivant_started'====== Args={'ticks': 15, 'ticks_remaining': 15}
+2026-06-18 09:23:19,936 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 15, 'ticks_remaining': 15}
+2026-06-18 09:23:19,941 : INFO : EventManager : Event: ======'appel_cabine_4'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-18 09:23:19,942 : INFO : EventManager : Event: ======'restart_timer_decroche'====== Args={'priority': 0}
+2026-06-18 09:23:19,942 : INFO : EventManager : Event: ======'start_timer_appel_suivant'====== Args={'priority': 0}
+2026-06-18 09:23:19,942 : INFO : EventManager : Event: ======'player_cabine_active'====== Args={'value': 4, 'prev_value': 0, 'change': 4, 'player_num': 1, 'source': 'telephone'}
+2026-06-18 09:23:19,943 : INFO : EventManager : Event: ======'player_telephone_decroche_tick'====== Args={'value': 5, 'prev_value': 0, 'change': 5, 'player_num': 1}
+2026-06-18 09:23:19,944 : INFO : Timer.decroche : Starting Timer.
+2026-06-18 09:23:19,944 : INFO : EventManager : Event: ======'timer_decroche_started'====== Args={'ticks': 5, 'ticks_remaining': 5}
+2026-06-18 09:23:19,944 : INFO : EventManager : Event: ======'timer_decroche_tick'====== Args={'ticks': 5, 'ticks_remaining': 5}
+2026-06-18 09:23:20,885 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 104, 'prev_value': 105, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:20,886 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 104, 'ticks_remaining': 104}
+2026-06-18 09:23:20,932 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 14, 'prev_value': 15, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:20,933 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 14, 'ticks_remaining': 14}
+2026-06-18 09:23:20,934 : INFO : EventManager : Event: ======'player_telephone_decroche_tick'====== Args={'value': 4, 'prev_value': 5, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:20,934 : INFO : EventManager : Event: ======'timer_decroche_tick'====== Args={'ticks': 4, 'ticks_remaining': 4}
+2026-06-18 09:23:21,103 : INFO : SwitchController : <<<<<<< 's_cabine_3' active >>>>>>>
+2026-06-18 09:23:21,103 : INFO : EventManager : Event: ======'s_cabine_3_active'====== Args={}
+2026-06-18 09:23:21,104 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cabine_3'====== Args={'value': 118, 'prev_value': 117, 'change': 1}
+2026-06-18 09:23:21,104 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine_3'====== Args={'value': 25081, 'prev_value': 25080, 'change': 1}
+2026-06-18 09:23:21,105 : INFO : EventManager : Event: ======'cabine_3_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:21,105 : INFO : EventManager : Event: ======'cabine_3_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:21,105 : INFO : EventManager : Event: ======'cabine_3_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:21,105 : INFO : EventManager : Event: ======'cabine_3_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:21,106 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine3'====== Args={'value': 118, 'prev_value': 117, 'change': 1}
+2026-06-18 09:23:21,107 : INFO : EventManager : Event: ======'cabine3_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:21,107 : INFO : EventManager : Event: ======'cabine3_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:21,107 : INFO : EventManager : Event: ======'cabine3_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:21,107 : INFO : EventManager : Event: ======'cabine3_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:21,109 : INFO : EventManager : Event: ======'player_score'====== Args={'value': 1217000, 'prev_value': 1167000, 'change': 50000, 'player_num': 1, 'source': 'telephone'}
+2026-06-18 09:23:21,109 : INFO : EventManager : Event: ======'cabines_hit'====== Args={'shot': 'cabine_3'}
+2026-06-18 09:23:21,109 : INFO : EventManager : Event: ======'cabines_lit_hit'====== Args={'shot': 'cabine_3'}
+2026-06-18 09:23:21,113 : INFO : EventManager : Event: ======'cabine_hit'====== Args={'shot': 'cabine3'}
+2026-06-18 09:23:21,113 : INFO : EventManager : Event: ======'cabine_lit_hit'====== Args={'shot': 'cabine3'}
+2026-06-18 09:23:21,113 : INFO : EventManager : Event: ======'player_score'====== Args={'value': 1218000, 'prev_value': 1217000, 'change': 1000, 'player_num': 1, 'source': 'cabines'}
+2026-06-18 09:23:21,132 : INFO : SwitchController : <<<<<<< 's_cabine_3' inactive >>>>>>>
+2026-06-18 09:23:21,881 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 103, 'prev_value': 104, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:21,881 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 103, 'ticks_remaining': 103}
+2026-06-18 09:23:21,927 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 13, 'prev_value': 14, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:21,929 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 13, 'ticks_remaining': 13}
+2026-06-18 09:23:21,929 : INFO : EventManager : Event: ======'player_telephone_decroche_tick'====== Args={'value': 3, 'prev_value': 4, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:21,929 : INFO : EventManager : Event: ======'timer_decroche_tick'====== Args={'ticks': 3, 'ticks_remaining': 3}
+2026-06-18 09:23:22,879 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 102, 'prev_value': 103, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:22,880 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 102, 'ticks_remaining': 102}
+2026-06-18 09:23:22,925 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 12, 'prev_value': 13, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:22,926 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 12, 'ticks_remaining': 12}
+2026-06-18 09:23:22,927 : INFO : EventManager : Event: ======'player_telephone_decroche_tick'====== Args={'value': 2, 'prev_value': 3, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:22,927 : INFO : EventManager : Event: ======'timer_decroche_tick'====== Args={'ticks': 2, 'ticks_remaining': 2}
+2026-06-18 09:23:23,176 : INFO : SwitchController : <<<<<<< 's_cabine_4' active >>>>>>>
+2026-06-18 09:23:23,177 : INFO : EventManager : Event: ======'s_cabine_4_active'====== Args={}
+2026-06-18 09:23:23,177 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cabine_4'====== Args={'value': 101, 'prev_value': 100, 'change': 1}
+2026-06-18 09:23:23,178 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine_4'====== Args={'value': 7990, 'prev_value': 7989, 'change': 1}
+2026-06-18 09:23:23,178 : INFO : EventManager : Event: ======'cabine_4_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:23,178 : INFO : EventManager : Event: ======'cabine_4_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:23,179 : INFO : EventManager : Event: ======'cabine_4_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:23,179 : INFO : EventManager : Event: ======'cabine_4_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:23,179 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine4'====== Args={'value': 101, 'prev_value': 100, 'change': 1}
+2026-06-18 09:23:23,179 : INFO : EventManager : Event: ======'cabine4_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:23,179 : INFO : EventManager : Event: ======'cabine4_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:23,179 : INFO : EventManager : Event: ======'cabine4_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:23,179 : INFO : EventManager : Event: ======'cabine4_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:23,179 : INFO : EventManager : Event: ======'player_score'====== Args={'value': 2218000, 'prev_value': 1218000, 'change': 1000000, 'player_num': 1, 'source': 'telephone'}
+2026-06-18 09:23:23,180 : INFO : EventManager : Event: ======'player_nb_decroche'====== Args={'value': 2, 'prev_value': 1, 'change': 1, 'player_num': 1, 'source': 'telephone'}
+2026-06-18 09:23:23,180 : INFO : EventManager : Event: ======'player_cabine_active'====== Args={'value': 0, 'prev_value': 4, 'change': -4, 'player_num': 1, 'source': 'telephone'}
+2026-06-18 09:23:23,180 : INFO : EventManager : Event: ======'cabines_hit'====== Args={'shot': 'cabine_4'}
+2026-06-18 09:23:23,180 : INFO : EventManager : Event: ======'cabines_lit_hit'====== Args={'shot': 'cabine_4'}
+2026-06-18 09:23:23,191 : INFO : EventManager : Event: ======'cabine_hit'====== Args={'shot': 'cabine4'}
+2026-06-18 09:23:23,191 : INFO : EventManager : Event: ======'cabine_lit_hit'====== Args={'shot': 'cabine4'}
+2026-06-18 09:23:23,191 : INFO : EventManager : Event: ======'player_score'====== Args={'value': 2219000, 'prev_value': 2218000, 'change': 1000, 'player_num': 1, 'source': 'cabines'}
+2026-06-18 09:23:23,223 : INFO : SwitchController : <<<<<<< 's_cabine_4' inactive >>>>>>>
+2026-06-18 09:23:23,880 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 101, 'prev_value': 102, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:23,881 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 101, 'ticks_remaining': 101}
+2026-06-18 09:23:23,926 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 11, 'prev_value': 12, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:23,927 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 11, 'ticks_remaining': 11}
+2026-06-18 09:23:23,927 : INFO : EventManager : Event: ======'player_telephone_decroche_tick'====== Args={'value': 1, 'prev_value': 2, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:23,927 : INFO : EventManager : Event: ======'timer_decroche_tick'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-18 09:23:24,879 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 100, 'prev_value': 101, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:24,880 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 100, 'ticks_remaining': 100}
+2026-06-18 09:23:24,925 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 10, 'prev_value': 11, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:24,927 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 10, 'ticks_remaining': 10}
+2026-06-18 09:23:24,927 : INFO : EventManager : Event: ======'player_telephone_decroche_tick'====== Args={'value': 0, 'prev_value': 1, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:24,927 : INFO : Timer.decroche : Timer Complete
+2026-06-18 09:23:24,928 : INFO : Timer.decroche : Stopping Timer
+2026-06-18 09:23:24,928 : INFO : EventManager : Event: ======'timer_decroche_stopped'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-18 09:23:24,928 : INFO : EventManager : Event: ======'timer_decroche_complete'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-18 09:23:25,877 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 99, 'prev_value': 100, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:25,878 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 99, 'ticks_remaining': 99}
+2026-06-18 09:23:25,923 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 9, 'prev_value': 10, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:25,925 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 9, 'ticks_remaining': 9}
+2026-06-18 09:23:26,889 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 98, 'prev_value': 99, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:26,891 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 98, 'ticks_remaining': 98}
+2026-06-18 09:23:26,921 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 8, 'prev_value': 9, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:26,922 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 8, 'ticks_remaining': 8}
+2026-06-18 09:23:27,889 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 97, 'prev_value': 98, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:27,890 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 97, 'ticks_remaining': 97}
+2026-06-18 09:23:27,939 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 7, 'prev_value': 8, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:27,940 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 7, 'ticks_remaining': 7}
+2026-06-18 09:23:28,875 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 96, 'prev_value': 97, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:28,876 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 96, 'ticks_remaining': 96}
+2026-06-18 09:23:28,922 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 6, 'prev_value': 7, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:28,922 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 6, 'ticks_remaining': 6}
+2026-06-18 09:23:29,887 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 95, 'prev_value': 96, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:29,890 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 95, 'ticks_remaining': 95}
+2026-06-18 09:23:29,921 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 5, 'prev_value': 6, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:29,922 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 5, 'ticks_remaining': 5}
+2026-06-18 09:23:30,886 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 94, 'prev_value': 95, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:30,888 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 94, 'ticks_remaining': 94}
+2026-06-18 09:23:30,902 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2026-06-18 09:23:30,903 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_button'====== Args={'value': 2623, 'prev_value': 2622, 'change': 1}
+2026-06-18 09:23:30,949 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 4, 'prev_value': 5, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:30,950 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 4, 'ticks_remaining': 4}
+2026-06-18 09:23:31,152 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2026-06-18 09:23:31,179 : INFO : SwitchController : <<<<<<< 's_cabine_4' active >>>>>>>
+2026-06-18 09:23:31,179 : INFO : EventManager : Event: ======'s_cabine_4_active'====== Args={}
+2026-06-18 09:23:31,179 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cabine_4'====== Args={'value': 102, 'prev_value': 101, 'change': 1}
+2026-06-18 09:23:31,181 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine_4'====== Args={'value': 7991, 'prev_value': 7990, 'change': 1}
+2026-06-18 09:23:31,182 : INFO : EventManager : Event: ======'cabine_4_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:31,182 : INFO : EventManager : Event: ======'cabine_4_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:31,182 : INFO : EventManager : Event: ======'cabine_4_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:31,182 : INFO : EventManager : Event: ======'cabine_4_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:31,182 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine4'====== Args={'value': 102, 'prev_value': 101, 'change': 1}
+2026-06-18 09:23:31,183 : INFO : EventManager : Event: ======'cabine4_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:31,183 : INFO : EventManager : Event: ======'cabine4_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:31,183 : INFO : EventManager : Event: ======'cabine4_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:31,184 : INFO : EventManager : Event: ======'cabine4_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:31,184 : INFO : EventManager : Event: ======'player_score'====== Args={'value': 2269000, 'prev_value': 2219000, 'change': 50000, 'player_num': 1, 'source': 'telephone'}
+2026-06-18 09:23:31,184 : INFO : EventManager : Event: ======'cabines_hit'====== Args={'shot': 'cabine_4'}
+2026-06-18 09:23:31,184 : INFO : EventManager : Event: ======'cabines_lit_hit'====== Args={'shot': 'cabine_4'}
+2026-06-18 09:23:31,187 : INFO : EventManager : Event: ======'cabine_hit'====== Args={'shot': 'cabine4'}
+2026-06-18 09:23:31,189 : INFO : EventManager : Event: ======'cabine_lit_hit'====== Args={'shot': 'cabine4'}
+2026-06-18 09:23:31,189 : INFO : EventManager : Event: ======'player_score'====== Args={'value': 2270000, 'prev_value': 2269000, 'change': 1000, 'player_num': 1, 'source': 'cabines'}
+2026-06-18 09:23:31,208 : INFO : SwitchController : <<<<<<< 's_cabine_4' inactive >>>>>>>
+2026-06-18 09:23:31,889 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 93, 'prev_value': 94, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:31,890 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 93, 'ticks_remaining': 93}
+2026-06-18 09:23:31,936 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 3, 'prev_value': 4, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:31,937 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 3, 'ticks_remaining': 3}
+2026-06-18 09:23:32,887 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 92, 'prev_value': 93, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:32,888 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 92, 'ticks_remaining': 92}
+2026-06-18 09:23:32,935 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 2, 'prev_value': 3, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:32,936 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 2, 'ticks_remaining': 2}
+2026-06-18 09:23:33,884 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 91, 'prev_value': 92, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:33,885 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 91, 'ticks_remaining': 91}
+2026-06-18 09:23:33,930 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 1, 'prev_value': 2, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:33,933 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-18 09:23:34,322 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2026-06-18 09:23:34,322 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_button'====== Args={'value': 2624, 'prev_value': 2623, 'change': 1}
+2026-06-18 09:23:34,587 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2026-06-18 09:23:34,884 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 90, 'prev_value': 91, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:34,885 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 90, 'ticks_remaining': 90}
+2026-06-18 09:23:34,930 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 0, 'prev_value': 1, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:34,930 : INFO : Timer.appel_suivant : Timer Complete
+2026-06-18 09:23:34,930 : INFO : Timer.appel_suivant : Stopping Timer
+2026-06-18 09:23:34,931 : INFO : EventManager : Event: ======'timer_appel_suivant_stopped'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-18 09:23:34,931 : INFO : EventManager : Event: ======'timer_appel_suivant_complete'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-18 09:23:34,931 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 15, 'prev_value': 0, 'change': 15, 'player_num': 1}
+2026-06-18 09:23:34,931 : INFO : Timer.appel_suivant : Starting Timer.
+2026-06-18 09:23:34,931 : INFO : EventManager : Event: ======'timer_appel_suivant_started'====== Args={'ticks': 15, 'ticks_remaining': 15}
+2026-06-18 09:23:34,931 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 15, 'ticks_remaining': 15}
+2026-06-18 09:23:34,935 : INFO : EventManager : Event: ======'appel_cabine_3'====== Args={'ticks': 0, 'ticks_remaining': 1}
+2026-06-18 09:23:34,935 : INFO : EventManager : Event: ======'restart_timer_decroche'====== Args={'priority': 0}
+2026-06-18 09:23:34,935 : INFO : EventManager : Event: ======'start_timer_appel_suivant'====== Args={'priority': 0}
+2026-06-18 09:23:34,935 : INFO : EventManager : Event: ======'player_cabine_active'====== Args={'value': 3, 'prev_value': 0, 'change': 3, 'player_num': 1, 'source': 'telephone'}
+2026-06-18 09:23:34,936 : INFO : EventManager : Event: ======'player_telephone_decroche_tick'====== Args={'value': 5, 'prev_value': 0, 'change': 5, 'player_num': 1}
+2026-06-18 09:23:34,936 : INFO : Timer.decroche : Starting Timer.
+2026-06-18 09:23:34,936 : INFO : EventManager : Event: ======'timer_decroche_started'====== Args={'ticks': 5, 'ticks_remaining': 5}
+2026-06-18 09:23:34,936 : INFO : EventManager : Event: ======'timer_decroche_tick'====== Args={'ticks': 5, 'ticks_remaining': 5}
+2026-06-18 09:23:35,880 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 89, 'prev_value': 90, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:35,882 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 89, 'ticks_remaining': 89}
+2026-06-18 09:23:35,943 : INFO : EventManager : Event: ======'player_telephone_decroche_tick'====== Args={'value': 4, 'prev_value': 5, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:35,945 : INFO : EventManager : Event: ======'timer_decroche_tick'====== Args={'ticks': 4, 'ticks_remaining': 4}
+2026-06-18 09:23:35,945 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 14, 'prev_value': 15, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:35,945 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 14, 'ticks_remaining': 14}
+2026-06-18 09:23:36,880 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 88, 'prev_value': 89, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:36,882 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 88, 'ticks_remaining': 88}
+2026-06-18 09:23:36,942 : INFO : EventManager : Event: ======'player_telephone_decroche_tick'====== Args={'value': 3, 'prev_value': 4, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:36,943 : INFO : EventManager : Event: ======'timer_decroche_tick'====== Args={'ticks': 3, 'ticks_remaining': 3}
+2026-06-18 09:23:36,943 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 13, 'prev_value': 14, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:36,943 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 13, 'ticks_remaining': 13}
+2026-06-18 09:23:37,348 : INFO : SwitchController : <<<<<<< 's_left_button' active >>>>>>>
+2026-06-18 09:23:37,349 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_button'====== Args={'value': 2625, 'prev_value': 2624, 'change': 1}
+2026-06-18 09:23:37,581 : INFO : SwitchController : <<<<<<< 's_left_button' inactive >>>>>>>
+2026-06-18 09:23:37,607 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_left_button from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-18 09:23:37,660 : INFO : SwitchController : <<<<<<< 's_middle_stand_target' active >>>>>>>
+2026-06-18 09:23:37,660 : INFO : EventManager : Event: ======'s_middle_stand_target_active'====== Args={}
+2026-06-18 09:23:37,660 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_middle_stand_target'====== Args={'value': 31, 'prev_value': 30, 'change': 1}
+2026-06-18 09:23:37,661 : INFO : EventManager : Event: ======'player_shot_cible3'====== Args={'value': 1, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-18 09:23:37,661 : INFO : EventManager : Event: ======'machine_var_audits_shots_cible3'====== Args={'value': 3, 'prev_value': 2, 'change': 1}
+2026-06-18 09:23:37,662 : INFO : EventManager : Event: ======'cible3_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:23:37,662 : INFO : EventManager : Event: ======'cible3_default_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:23:37,662 : INFO : EventManager : Event: ======'cible3_default_unlit_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:23:37,662 : INFO : EventManager : Event: ======'cible3_unlit_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:23:37,662 : INFO : EventManager : Event: ======'cible_complete'====== Args={'state': 'lit'}
+2026-06-18 09:23:37,662 : INFO : EventManager : Event: ======'cible_lit_complete'====== Args={}
+2026-06-18 09:23:37,662 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'cible3'}
+2026-06-18 09:23:37,662 : INFO : EventManager : Event: ======'cible_unlit_hit'====== Args={'shot': 'cible3'}
+2026-06-18 09:23:37,663 : INFO : EventManager : Event: ======'player_score'====== Args={'value': 2271000, 'prev_value': 2270000, 'change': 1000, 'player_num': 1, 'source': 'cibles'}
+2026-06-18 09:23:37,685 : INFO : SwitchController : <<<<<<< 's_middle_stand_target' inactive >>>>>>>
+2026-06-18 09:23:37,685 : INFO : SwitchController : <<<<<<< 's_middle_stand_target' active >>>>>>>
+2026-06-18 09:23:37,685 : INFO : EventManager : Event: ======'s_middle_stand_target_active'====== Args={}
+2026-06-18 09:23:37,686 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_middle_stand_target'====== Args={'value': 32, 'prev_value': 31, 'change': 1}
+2026-06-18 09:23:37,687 : INFO : SwitchController : <<<<<<< 's_middle_stand_target' inactive >>>>>>>
+2026-06-18 09:23:37,687 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_middle_stand_target from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-18 09:23:37,689 : INFO : EventManager : Event: ======'machine_var_audits_shots_cible3'====== Args={'value': 4, 'prev_value': 3, 'change': 1}
+2026-06-18 09:23:37,689 : INFO : EventManager : Event: ======'cible3_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:37,689 : INFO : EventManager : Event: ======'cible3_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:37,689 : INFO : EventManager : Event: ======'cible3_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:37,691 : INFO : EventManager : Event: ======'cible3_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:37,691 : INFO : EventManager : Event: ======'cible_hit'====== Args={'shot': 'cible3'}
+2026-06-18 09:23:37,691 : INFO : EventManager : Event: ======'cible_lit_hit'====== Args={'shot': 'cible3'}
+2026-06-18 09:23:37,691 : INFO : EventManager : Event: ======'player_score'====== Args={'value': 2272000, 'prev_value': 2271000, 'change': 1000, 'player_num': 1, 'source': 'cibles'}
+2026-06-18 09:23:37,878 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 87, 'prev_value': 88, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:37,879 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 87, 'ticks_remaining': 87}
+2026-06-18 09:23:37,925 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 12, 'prev_value': 13, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:37,926 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 12, 'ticks_remaining': 12}
+2026-06-18 09:23:37,926 : INFO : EventManager : Event: ======'player_telephone_decroche_tick'====== Args={'value': 2, 'prev_value': 3, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:37,926 : INFO : EventManager : Event: ======'timer_decroche_tick'====== Args={'ticks': 2, 'ticks_remaining': 2}
+2026-06-18 09:23:38,888 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 86, 'prev_value': 87, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:38,889 : INFO : EventManager : Event: ======'timer_fin_telephone_tick'====== Args={'ticks': 86, 'ticks_remaining': 86}
+2026-06-18 09:23:38,934 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 11, 'prev_value': 12, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:38,935 : INFO : EventManager : Event: ======'timer_appel_suivant_tick'====== Args={'ticks': 11, 'ticks_remaining': 11}
+2026-06-18 09:23:38,935 : INFO : EventManager : Event: ======'player_telephone_decroche_tick'====== Args={'value': 1, 'prev_value': 2, 'change': -1, 'player_num': 1}
+2026-06-18 09:23:38,938 : INFO : EventManager : Event: ======'timer_decroche_tick'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-18 09:23:38,999 : INFO : SwitchController : <<<<<<< 's_cabine_3' active >>>>>>>
+2026-06-18 09:23:38,999 : INFO : EventManager : Event: ======'s_cabine_3_active'====== Args={}
+2026-06-18 09:23:38,999 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_cabine_3'====== Args={'value': 119, 'prev_value': 118, 'change': 1}
+2026-06-18 09:23:39,001 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine_3'====== Args={'value': 25082, 'prev_value': 25081, 'change': 1}
+2026-06-18 09:23:39,002 : INFO : EventManager : Event: ======'cabine_3_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:39,002 : INFO : EventManager : Event: ======'cabine_3_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:39,002 : INFO : EventManager : Event: ======'cabine_3_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:39,002 : INFO : EventManager : Event: ======'cabine_3_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:39,002 : INFO : EventManager : Event: ======'machine_var_audits_shots_cabine3'====== Args={'value': 119, 'prev_value': 118, 'change': 1}
+2026-06-18 09:23:39,002 : INFO : EventManager : Event: ======'cabine3_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:39,002 : INFO : EventManager : Event: ======'cabine3_default_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:39,002 : INFO : EventManager : Event: ======'cabine3_default_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:39,002 : INFO : EventManager : Event: ======'cabine3_lit_hit'====== Args={'profile': 'default', 'state': 'lit', 'advancing': False}
+2026-06-18 09:23:39,002 : INFO : EventManager : Event: ======'player_score'====== Args={'value': 3272000, 'prev_value': 2272000, 'change': 1000000, 'player_num': 1, 'source': 'telephone'}
+2026-06-18 09:23:39,003 : INFO : EventManager : Event: ======'player_nb_decroche'====== Args={'value': 3, 'prev_value': 2, 'change': 1, 'player_num': 1, 'source': 'telephone'}
+2026-06-18 09:23:39,003 : INFO : EventManager : Event: ======'player_cabine_active'====== Args={'value': 0, 'prev_value': 3, 'change': -3, 'player_num': 1, 'source': 'telephone'}
+2026-06-18 09:23:39,004 : INFO : EventManager : Event: ======'cabines_hit'====== Args={'shot': 'cabine_3'}
+2026-06-18 09:23:39,004 : INFO : EventManager : Event: ======'cabines_lit_hit'====== Args={'shot': 'cabine_3'}
+2026-06-18 09:23:39,009 : INFO : EventManager : Event: ======'victoire_tel'====== Args={'priority': 0}
+2026-06-18 09:23:39,009 : INFO : EventManager : Event: ======'stop_mode_telephone'====== Args={'priority': 0}
+2026-06-18 09:23:39,011 : INFO : EventManager : Event: ======'player_score'====== Args={'value': 8272000, 'prev_value': 3272000, 'change': 5000000, 'player_num': 1, 'source': 'telephone'}
+2026-06-18 09:23:39,015 : INFO : EventManager : Event: ======'mode_telephone_will_stop'====== Args={}
+2026-06-18 09:23:39,015 : INFO : EventManager : Event: ======'mode_telephone_stopping'====== Args={}
+2026-06-18 09:23:39,015 : INFO : Timer.fin_telephone : Stopping Timer
+2026-06-18 09:23:39,015 : INFO : EventManager : Event: ======'timer_fin_telephone_stopped'====== Args={'ticks': 86, 'ticks_remaining': 86}
+2026-06-18 09:23:39,016 : INFO : EventManager : Event: ======'player_telephone_fin_telephone_tick'====== Args={'value': 120, 'prev_value': 86, 'change': 34, 'player_num': 1}
+2026-06-18 09:23:39,016 : INFO : Timer.appel_suivant : Stopping Timer
+2026-06-18 09:23:39,016 : INFO : EventManager : Event: ======'timer_appel_suivant_stopped'====== Args={'ticks': 11, 'ticks_remaining': 11}
+2026-06-18 09:23:39,016 : INFO : EventManager : Event: ======'player_telephone_appel_suivant_tick'====== Args={'value': 15, 'prev_value': 11, 'change': 4, 'player_num': 1}
+2026-06-18 09:23:39,016 : INFO : Timer.decroche : Stopping Timer
+2026-06-18 09:23:39,016 : INFO : EventManager : Event: ======'timer_decroche_stopped'====== Args={'ticks': 1, 'ticks_remaining': 1}
+2026-06-18 09:23:39,016 : INFO : EventManager : Event: ======'player_telephone_decroche_tick'====== Args={'value': 5, 'prev_value': 1, 'change': 4, 'player_num': 1}
+2026-06-18 09:23:39,028 : INFO : EventManager : Event: ======'cabine_hit'====== Args={'shot': 'cabine3'}
+2026-06-18 09:23:39,029 : INFO : EventManager : Event: ======'cabine_lit_hit'====== Args={'shot': 'cabine3'}
+2026-06-18 09:23:39,029 : INFO : EventManager : Event: ======'player_score'====== Args={'value': 8273000, 'prev_value': 8272000, 'change': 1000, 'player_num': 1, 'source': 'cabines'}
+2026-06-18 09:23:39,031 : INFO : Mode.telephone : Stopped.
+2026-06-18 09:23:39,031 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:23:39,031 : INFO : EventManager : Event: ======'mode_telephone_stopped'====== Args={}
+2026-06-18 09:23:39,033 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'telephone'}
+2026-06-18 09:23:39,033 : INFO : EventManager : Event: ======'logicblock_lancer_fight_updated'====== Args={'value': [False, False], 'enabled': True}
+2026-06-18 09:23:39,033 : INFO : EventManager : Event: ======'player_telephone_on'====== Args={'value': 0, 'prev_value': 1, 'change': -1, 'player_num': 1, 'source': 'cibles'}
+2026-06-18 09:23:39,038 : INFO : Timer.fin_telephone : Stopping Timer
+2026-06-18 09:23:39,038 : INFO : EventManager : Event: ======'timer_fin_telephone_stopped'====== Args={'ticks': 120, 'ticks_remaining': 120}
+2026-06-18 09:23:39,038 : INFO : Timer.decroche : Stopping Timer
+2026-06-18 09:23:39,039 : INFO : EventManager : Event: ======'timer_decroche_stopped'====== Args={'ticks': 5, 'ticks_remaining': 5}
+2026-06-18 09:23:39,039 : INFO : Timer.appel_suivant : Stopping Timer
+2026-06-18 09:23:39,039 : INFO : EventManager : Event: ======'timer_appel_suivant_stopped'====== Args={'ticks': 15, 'ticks_remaining': 15}
+2026-06-18 09:23:39,090 : INFO : EventManager : Event: ======'slide_telephone_inactive'====== Args={'is_removing': True, '_from_bcp': True}
+2026-06-18 09:23:39,091 : INFO : EventManager : Event: ======'slide_base_slide_active'====== Args={'_from_bcp': True}
+2026-06-18 09:23:39,091 : INFO : EventManager : Event: ======'slide_telephone_removed'====== Args={'_from_bcp': True}
+2026-06-18 09:23:39,091 : INFO : SwitchController : <<<<<<< 's_cabine_3' inactive >>>>>>>
+2026-06-18 09:23:43,664 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_through_ball_2 from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-18 09:23:43,664 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_through_ball_4 from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-18 09:23:43,664 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_through_ball_5 from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-18 09:23:43,680 : INFO : SwitchController : <<<<<<< 's_through_ball_6' active >>>>>>>
+2026-06-18 09:23:43,680 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_6'====== Args={'value': 726, 'prev_value': 725, 'change': 1}
+2026-06-18 09:23:44,182 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_count_changed'====== Args={'balls': 6}
+2026-06-18 09:23:44,183 : INFO : ball_device.bd_through : Received unexpected ball
+2026-06-18 09:23:44,183 : INFO : EventManager : Event: ======'balldevice_captured_from_playfield'====== Args={'balls': 1}
+2026-06-18 09:23:44,183 : INFO : EventManager : Event: ======'sw_playfield_active'====== Args={'balls': 1}
+2026-06-18 09:23:44,184 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 0, 'change': -1}
+2026-06-18 09:23:44,184 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'new_available_balls': 1, 'device': <ball_device.bd_through>}
+2026-06-18 09:23:44,184 : INFO : EventManager : Event: ======'ball_drain'====== Args={'device': <ball_device.bd_through>, 'balls': 1}
+2026-06-18 09:23:44,185 : INFO : EventManager : Event: ======'ball_will_end'====== Args={}
+2026-06-18 09:23:44,185 : INFO : EventManager : Event: ======'balldevice_balls_available'====== Args={}
+2026-06-18 09:23:44,185 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_entered'====== Args={'new_balls': 1, 'device': <ball_device.bd_through>}
+2026-06-18 09:23:44,186 : INFO : EventManager : Event: ======'mode_bumpers_will_stop'====== Args={}
+2026-06-18 09:23:44,186 : INFO : EventManager : Event: ======'mode_bumpers_stopping'====== Args={}
+2026-06-18 09:23:44,186 : INFO : EventManager : Event: ======'mode_slingshots_will_stop'====== Args={}
+2026-06-18 09:23:44,186 : INFO : EventManager : Event: ======'mode_slingshots_stopping'====== Args={}
+2026-06-18 09:23:44,186 : INFO : EventManager : Event: ======'mode_cibles_will_stop'====== Args={}
+2026-06-18 09:23:44,186 : INFO : EventManager : Event: ======'mode_cibles_stopping'====== Args={}
+2026-06-18 09:23:44,187 : INFO : EventManager : Event: ======'mode_cabines_will_stop'====== Args={}
+2026-06-18 09:23:44,187 : INFO : EventManager : Event: ======'mode_cabines_stopping'====== Args={}
+2026-06-18 09:23:44,187 : INFO : EventManager : Event: ======'mode_multibilles_will_stop'====== Args={}
+2026-06-18 09:23:44,187 : INFO : EventManager : Event: ======'mode_multibilles_stopping'====== Args={}
+2026-06-18 09:23:44,187 : INFO : EventManager : Event: ======'mode_base_will_stop'====== Args={}
+2026-06-18 09:23:44,187 : INFO : EventManager : Event: ======'mode_base_stopping'====== Args={}
+2026-06-18 09:23:44,198 : INFO : EventManager : Event: ======'stop_mode_bumpers'====== Args={'priority': 0}
+2026-06-18 09:23:44,199 : INFO : EventManager : Event: ======'stop_mode_slingshots'====== Args={'priority': 0}
+2026-06-18 09:23:44,199 : INFO : EventManager : Event: ======'stop_mode_cibles'====== Args={'priority': 0}
+2026-06-18 09:23:44,199 : INFO : EventManager : Event: ======'stop_mode_cabines'====== Args={'priority': 0}
+2026-06-18 09:23:44,199 : INFO : EventManager : Event: ======'stop_mode_multibilles'====== Args={'priority': 0}
+2026-06-18 09:23:44,199 : INFO : Mode.base : Stopped.
+2026-06-18 09:23:44,199 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:23:44,200 : INFO : EventManager : Event: ======'mode_base_stopped'====== Args={}
+2026-06-18 09:23:44,200 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'base'}
+2026-06-18 09:23:44,201 : INFO : Mode.multibilles : Stopped.
+2026-06-18 09:23:44,201 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:23:44,201 : INFO : EventManager : Event: ======'mode_multibilles_stopped'====== Args={}
+2026-06-18 09:23:44,201 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'multibilles'}
+2026-06-18 09:23:44,202 : INFO : Mode.cabines : Stopped.
+2026-06-18 09:23:44,202 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:23:44,202 : INFO : EventManager : Event: ======'mode_cabines_stopped'====== Args={}
+2026-06-18 09:23:44,202 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'cabines'}
+2026-06-18 09:23:44,204 : INFO : Mode.cibles : Stopped.
+2026-06-18 09:23:44,204 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:23:44,205 : INFO : EventManager : Event: ======'mode_cibles_stopped'====== Args={}
+2026-06-18 09:23:44,205 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'cibles'}
+2026-06-18 09:23:44,207 : INFO : Mode.slingshots : Stopped.
+2026-06-18 09:23:44,207 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:23:44,208 : INFO : EventManager : Event: ======'mode_slingshots_stopped'====== Args={}
+2026-06-18 09:23:44,208 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'slingshots'}
+2026-06-18 09:23:44,209 : INFO : Mode.bumpers : Stopped.
+2026-06-18 09:23:44,209 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:23:44,209 : INFO : EventManager : Event: ======'mode_bumpers_stopped'====== Args={}
+2026-06-18 09:23:44,209 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'bumpers'}
+2026-06-18 09:23:44,212 : INFO : EventManager : Event: ======'ball_ending'====== Args={}
+2026-06-18 09:23:44,248 : INFO : EventManager : Event: ======'mode_bonus_will_start'====== Args={'queue': <QueuedEvent>}
+2026-06-18 09:23:44,250 : INFO : EventManager : Event: ======'mode_bonus_starting'====== Args={'queue': <QueuedEvent>}
+2026-06-18 09:23:44,250 : INFO : Mode.bonus : Started. Priority: 500
+2026-06-18 09:23:44,250 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:23:44,250 : INFO : EventManager : Event: ======'mode_bonus_started'====== Args={'queue': <QueuedEvent>}
+2026-06-18 09:23:44,251 : INFO : EventManager : Event: ======'bonus_start'====== Args={}
+2026-06-18 09:23:44,314 : INFO : EventManager : Event: ======'slide_bonus_created'====== Args={'_from_bcp': True}
+2026-06-18 09:23:44,315 : INFO : EventManager : Event: ======'slide_base_slide_inactive'====== Args={'is_removing': True, '_from_bcp': True}
+2026-06-18 09:23:44,315 : INFO : EventManager : Event: ======'slide_bonus_active'====== Args={'original_context': 'bonus', 'original_calling_context': 'mode_bonus_started', 'priority': 500.0, 'queue': '<QueuedEvent>', 'cmd': 'slides_play', '_from_bcp': True}
+2026-06-18 09:23:44,336 : INFO : EventManager : Event: ======'slide_base_slide_removed'====== Args={'_from_bcp': True}
+2026-06-18 09:23:46,261 : INFO : Mode.bonus : Skipping bonus entry 'bumpers' because its value is 0
+2026-06-18 09:23:46,261 : INFO : EventManager : Event: ======'bonus_entry'====== Args={'entry': 'total', 'text': 'Total Bonus', 'score': 0}
+2026-06-18 09:23:48,250 : INFO : EventManager : Event: ======'player_bonus_multiplier'====== Args={'value': 1, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-18 09:23:48,251 : INFO : EventManager : Event: ======'mode_bonus_will_stop'====== Args={}
+2026-06-18 09:23:48,251 : INFO : EventManager : Event: ======'mode_bonus_stopping'====== Args={}
+2026-06-18 09:23:48,251 : INFO : Mode.bonus : Stopped.
+2026-06-18 09:23:48,251 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:23:48,252 : INFO : EventManager : Event: ======'mode_bonus_stopped'====== Args={}
+2026-06-18 09:23:48,252 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'bonus'}
+2026-06-18 09:23:48,290 : INFO : EventManager : Event: ======'ball_ended'====== Args={}
+2026-06-18 09:23:48,293 : INFO : EventManager : Event: ======'player_turn_will_end'====== Args={'player': <Player 1>, 'number': 1}
+2026-06-18 09:23:48,298 : INFO : EventManager : Event: ======'player_turn_ending'====== Args={'player': <Player 1>, 'number': 1}
+2026-06-18 09:23:48,298 : INFO : EventManager : Event: ======'player_turn_ended'====== Args={'player': <Player 1>, 'number': 1}
+2026-06-18 09:23:48,299 : INFO : EventManager : Event: ======'player_turn_will_start'====== Args={'player': <Player 1>, 'number': 1}
+2026-06-18 09:23:48,299 : INFO : EventManager : Event: ======'player_turn_starting'====== Args={'player': <Player 1>, 'number': 1}
+2026-06-18 09:23:48,299 : INFO : EventManager : Event: ======'player_ball'====== Args={'value': 2, 'prev_value': 1, 'change': 1, 'player_num': 1}
+2026-06-18 09:23:48,300 : INFO : EventManager : Event: ======'player_turn_started'====== Args={'player': <Player 1>, 'number': 1}
+2026-06-18 09:23:48,308 : INFO : EventManager : Event: ======'ball_will_start'====== Args={'player': 1, 'ball': 2, 'balls_remaining': 1, 'is_extra_ball': False}
+2026-06-18 09:23:48,313 : INFO : EventManager : Event: ======'ball_starting'====== Args={'player': 1, 'ball': 2, 'balls_remaining': 1, 'is_extra_ball': False}
+2026-06-18 09:23:48,313 : INFO : EventManager : Event: ======'mode_base_will_start'====== Args={'queue': <QueuedEvent>, 'player': 1, 'ball': 2, 'balls_remaining': 1, 'is_extra_ball': False}
+2026-06-18 09:23:48,316 : INFO : EventManager : Event: ======'mode_base_starting'====== Args={'queue': <QueuedEvent>, 'player': 1, 'ball': 2, 'balls_remaining': 1, 'is_extra_ball': False}
+2026-06-18 09:23:48,317 : INFO : Mode.base : Started. Priority: 100
+2026-06-18 09:23:48,317 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:23:48,317 : INFO : EventManager : Event: ======'mode_base_started'====== Args={'queue': <QueuedEvent>, 'player': 1, 'ball': 2, 'balls_remaining': 1, 'is_extra_ball': False}
+2026-06-18 09:23:48,317 : INFO : EventManager : Event: ======'start_mode_bumpers'====== Args={'priority': 0}
+2026-06-18 09:23:48,317 : INFO : EventManager : Event: ======'start_mode_slingshots'====== Args={'priority': 0}
+2026-06-18 09:23:48,317 : INFO : EventManager : Event: ======'start_mode_cibles'====== Args={'priority': 0}
+2026-06-18 09:23:48,318 : INFO : EventManager : Event: ======'start_mode_cabines'====== Args={'priority': 0}
+2026-06-18 09:23:48,318 : INFO : EventManager : Event: ======'start_mode_multibilles'====== Args={'priority': 0}
+2026-06-18 09:23:48,318 : INFO : EventManager : Event: ======'mode_bumpers_will_start'====== Args={'priority': 0}
+2026-06-18 09:23:48,320 : INFO : EventManager : Event: ======'mode_bumpers_starting'====== Args={'priority': 0}
+2026-06-18 09:23:48,320 : INFO : EventManager : Event: ======'mode_slingshots_will_start'====== Args={'priority': 0}
+2026-06-18 09:23:48,324 : INFO : EventManager : Event: ======'mode_slingshots_starting'====== Args={'priority': 0}
+2026-06-18 09:23:48,325 : INFO : EventManager : Event: ======'mode_cibles_will_start'====== Args={'priority': 0}
+2026-06-18 09:23:48,330 : INFO : EventManager : Event: ======'mode_cibles_starting'====== Args={'priority': 0}
+2026-06-18 09:23:48,331 : INFO : EventManager : Event: ======'mode_cabines_will_start'====== Args={'priority': 0}
+2026-06-18 09:23:48,332 : INFO : EventManager : Event: ======'mode_cabines_starting'====== Args={'priority': 0}
+2026-06-18 09:23:48,332 : INFO : EventManager : Event: ======'mode_multibilles_will_start'====== Args={'priority': 0}
+2026-06-18 09:23:48,333 : INFO : EventManager : Unordered handler for class ConfigPlayer.variable_player/variables on event bumpers_hit with priority 200. Handlers: [RegisteredHandler(callback=<bound method ConfigPlayer.config_play_callback of ConfigPlayer.variable_player/variables>, priority=200, kwargs={'calling_context': 'bumpers_hit', 'mode': <Mode.bumpers>, 'settings': {'score': {'int': <NativeTemplate 1000>, 'block': False, 'priority': 0, 'float': None, 'string': None, 'action': 'add', 'player': None, 'condition': None}}}, key=UUID('fdd5944c-2c11-4447-bddd-a2bc00b052c0'), condition=None, blocking_facility=None), RegisteredHandler(callback=<bound method ConfigPlayer.config_play_callback of ConfigPlayer.variable_player/variables>, priority=200, kwargs={'calling_context': 'bumpers_hit', 'mode': <Mode.multibilles>, 'settings': {'nb_hits_bumper': {'int': <NativeTemplate 1>, 'block': False, 'priority': 0, 'float': None, 'string': None, 'action': 'add', 'player': None, 'condition': None}}}, key=UUID('69433e1a-d747-430a-8182-d386f3011713'), condition=None, blocking_facility=None)]. The order of those handlers is not defined and they will be executed in random order. This might lead to race conditions and potential bugs.
+2026-06-18 09:23:48,333 : INFO : EventManager : Event: ======'mode_multibilles_starting'====== Args={'priority': 0}
+2026-06-18 09:23:48,333 : INFO : Mode.multibilles : Started. Priority: 200
+2026-06-18 09:23:48,334 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:23:48,334 : INFO : EventManager : Event: ======'mode_multibilles_started'====== Args={'priority': 0}
+2026-06-18 09:23:48,334 : INFO : Mode.cabines : Started. Priority: 200
+2026-06-18 09:23:48,334 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:23:48,335 : INFO : EventManager : Event: ======'mode_cabines_started'====== Args={'priority': 0}
+2026-06-18 09:23:48,335 : INFO : EventManager : Event: ======'balls_in_play'====== Args={'balls': 1}
+2026-06-18 09:23:48,335 : INFO : EventManager : Event: ======'ball_started'====== Args={'player': 1, 'ball': 2, 'balls_remaining': 1, 'is_extra_ball': False}
+2026-06-18 09:23:48,350 : INFO : EventManager : Event: ======'logicblock_bumpers_counter_updated'====== Args={'value': 0, 'enabled': True}
+2026-06-18 09:23:48,350 : INFO : EventManager : Event: ======'logicblock_bumpers_counter_updated'====== Args={'value': 0, 'enabled': True}
+2026-06-18 09:23:48,350 : INFO : Mode.bumpers : Started. Priority: 200
+2026-06-18 09:23:48,350 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:23:48,350 : INFO : EventManager : Event: ======'mode_bumpers_started'====== Args={'priority': 0}
+2026-06-18 09:23:48,350 : INFO : EventManager : Event: ======'logicblock_slingshot_count_updated'====== Args={'value': 0, 'enabled': True}
+2026-06-18 09:23:48,351 : INFO : EventManager : Event: ======'logicblock_slingshot_count_updated'====== Args={'value': 0, 'enabled': True}
+2026-06-18 09:23:48,351 : INFO : Mode.slingshots : Started. Priority: 200
+2026-06-18 09:23:48,351 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:23:48,351 : INFO : EventManager : Event: ======'mode_slingshots_started'====== Args={'priority': 0}
+2026-06-18 09:23:48,351 : INFO : EventManager : Event: ======'logicblock_lancer_fight_updated'====== Args={'value': [False, False], 'enabled': False}
+2026-06-18 09:23:48,351 : INFO : Mode.cibles : Started. Priority: 200
+2026-06-18 09:23:48,351 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:23:48,351 : INFO : EventManager : Event: ======'mode_cibles_started'====== Args={'priority': 0}
+2026-06-18 09:23:48,351 : INFO : EventManager : Event: ======'logicblock_lancer_fight_updated'====== Args={'value': [False, False], 'enabled': True}
+2026-06-18 09:23:48,408 : INFO : EventManager : Event: ======'single_player_ball_started'====== Args={}
+2026-06-18 09:23:48,412 : INFO : EventManager : Event: ======'ball_start_target'====== Args={'target': 'playfield'}
+2026-06-18 09:23:48,413 : INFO : EventManager : Event: ======'slide_base_slide_created'====== Args={'_from_bcp': True}
+2026-06-18 09:23:48,413 : INFO : EventManager : Event: ======'slide_bonus_inactive'====== Args={'is_removing': True, '_from_bcp': True}
+2026-06-18 09:23:48,413 : INFO : EventManager : Event: ======'slide_base_slide_active'====== Args={'original_context': 'base', 'original_calling_context': 'mode_base_started', 'priority': 100.0, 'queue': '<QueuedEvent>', 'player': 1.0, 'ball': 2.0, 'balls_remaining': 1.0, 'is_extra_ball': False, 'cmd': 'slides_play', '_from_bcp': True}
+2026-06-18 09:23:48,413 : INFO : EventManager : Event: ======'slide_bonus_removed'====== Args={'_from_bcp': True}
+2026-06-18 09:23:48,413 : INFO : ball_device.bd_plunger : Setting up player-controlled eject. Balls: 1, Target: <playfield.playfield>, player_controlled_eject_event: None
+2026-06-18 09:23:48,413 : INFO : EventManager : Event: ======'balldevice_balls_available'====== Args={}
+2026-06-18 09:23:48,414 : INFO : ball_device.bd_through : State: waiting_for_target_ready
+2026-06-18 09:23:48,414 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_attempt'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 0}
+2026-06-18 09:23:48,415 : INFO : ball_device.bd_plunger : State: waiting_for_ball
+2026-06-18 09:23:48,416 : INFO : ball_device.bd_through : State: ejecting
+2026-06-18 09:23:48,416 : INFO : ball_device.bd_through : Ejecting ball to <ball_device.bd_plunger>
+2026-06-18 09:23:48,416 : INFO : EventManager : Event: ======'balldevice_bd_through_ejecting_ball'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>, 'source': <ball_device.bd_through>, 'mechanical_eject': True, 'num_attempts': 0}
+2026-06-18 09:23:48,416 : INFO : ball_device.bd_through : Wait for ball to leave device
+2026-06-18 09:23:48,417 : INFO : coil.c_ball_through : Pulsing Driver for 20ms (1.0 pulse_power)
+2026-06-18 09:23:48,471 : INFO : SwitchController : <<<<<<< 's_through_eject' active >>>>>>>
+2026-06-18 09:23:48,471 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_eject'====== Args={'value': 372, 'prev_value': 371, 'change': 1}
+2026-06-18 09:23:48,472 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_through_ball_1 from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-18 09:23:48,482 : INFO : SwitchController : <<<<<<< 's_through_eject' inactive >>>>>>>
+2026-06-18 09:23:48,483 : INFO : SwitchController : <<<<<<< 's_through_ball_1' inactive >>>>>>>
+2026-06-18 09:23:48,494 : INFO : ball_device.bd_through : State: ball_left
+2026-06-18 09:23:48,495 : INFO : ball_device.bd_through : Ball left
+2026-06-18 09:23:48,495 : INFO : ball_device.bd_through : Wait for confirm with timeout 0.5
+2026-06-18 09:23:48,595 : INFO : SwitchController : <<<<<<< 's_through_ball_2' inactive >>>>>>>
+2026-06-18 09:23:48,595 : INFO : SwitchController : <<<<<<< 's_through_ball_3' inactive >>>>>>>
+2026-06-18 09:23:48,596 : INFO : SwitchController : <<<<<<< 's_through_ball_4' inactive >>>>>>>
+2026-06-18 09:23:48,596 : INFO : SwitchController : <<<<<<< 's_through_ball_6' inactive >>>>>>>
+2026-06-18 09:23:48,622 : INFO : SwitchController : <<<<<<< 's_through_ball_5' inactive >>>>>>>
+2026-06-18 09:23:48,672 : INFO : SwitchController : <<<<<<< 's_through_ball_1' active >>>>>>>
+2026-06-18 09:23:48,673 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_1'====== Args={'value': 462, 'prev_value': 461, 'change': 1}
+2026-06-18 09:23:48,704 : INFO : SwitchController : <<<<<<< 's_through_ball_2' active >>>>>>>
+2026-06-18 09:23:48,704 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_2'====== Args={'value': 361, 'prev_value': 360, 'change': 1}
+2026-06-18 09:23:48,705 : INFO : SwitchController : <<<<<<< 's_through_ball_3' active >>>>>>>
+2026-06-18 09:23:48,706 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_3'====== Args={'value': 357, 'prev_value': 356, 'change': 1}
+2026-06-18 09:23:48,706 : INFO : SwitchController : <<<<<<< 's_through_ball_4' active >>>>>>>
+2026-06-18 09:23:48,706 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_4'====== Args={'value': 360, 'prev_value': 359, 'change': 1}
+2026-06-18 09:23:48,707 : INFO : SwitchController : <<<<<<< 's_through_ball_5' active >>>>>>>
+2026-06-18 09:23:48,707 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_through_ball_5'====== Args={'value': 368, 'prev_value': 367, 'change': 1}
+2026-06-18 09:23:48,971 : INFO : SwitchController : <<<<<<< 's_shooter_lane' active >>>>>>>
+2026-06-18 09:23:48,971 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_shooter_lane'====== Args={'value': 590, 'prev_value': 589, 'change': 1}
+2026-06-18 09:23:49,002 : INFO : ball_device.bd_through : State: failed_confirm
+2026-06-18 09:23:49,002 : INFO : ball_device.bd_through : Got timeout (0.5s) before confirm from <ball_device.bd_plunger>
+2026-06-18 09:23:49,003 : INFO : ball_device.bd_plunger : Expecting incoming ball which may skip the device.
+2026-06-18 09:23:49,003 : INFO : EventManager : Event: ======'balldevice_bd_plunger_ejecting_ball'====== Args={'balls': 1, 'target': <playfield.playfield>, 'source': <ball_device.bd_plunger>, 'mechanical_eject': False, 'num_attempts': 1}
+2026-06-18 09:23:49,473 : INFO : EventManager : Event: ======'balldevice_bd_plunger_ball_count_changed'====== Args={'balls': 1}
+2026-06-18 09:23:49,474 : INFO : ball_device.bd_plunger : Received ball from <ball_device.bd_through>
+2026-06-18 09:23:49,474 : INFO : EventManager : Event: ======'balldevice_bd_plunger_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 0, 'new_available_balls': 0, 'device': <ball_device.bd_plunger>}
+2026-06-18 09:23:49,475 : INFO : EventManager : Event: ======'balldevice_bd_plunger_ball_entered'====== Args={'new_balls': 0, 'device': <ball_device.bd_plunger>}
+2026-06-18 09:23:49,475 : INFO : EventManager : Event: ======'balldevice_bd_plunger_ball_eject_failed'====== Args={'target': <playfield.playfield>, 'balls': 1, 'retry': True, 'num_attempts': 1}
+2026-06-18 09:23:49,475 : INFO : ball_device.bd_through : Got eject confirm (after recounting)
+2026-06-18 09:23:49,475 : INFO : ball_device.bd_through : Eject successful
+2026-06-18 09:23:49,476 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_eject_success'====== Args={'balls': 1, 'target': <ball_device.bd_plunger>}
+2026-06-18 09:23:49,476 : INFO : EventManager : Event: ======'balldevice_bd_through_ball_count_changed'====== Args={'balls': 5}
+2026-06-18 09:23:49,476 : INFO : ball_device.bd_through : State: idle
+2026-06-18 09:23:49,477 : INFO : ball_device.bd_plunger : No longer expecting incoming ball which may skip the device.
+2026-06-18 09:23:49,477 : INFO : ball_device.bd_plunger : State: waiting_for_target_ready
+2026-06-18 09:23:49,477 : INFO : EventManager : Event: ======'balldevice_bd_plunger_ball_eject_attempt'====== Args={'balls': 1, 'target': <playfield.playfield>, 'source': <ball_device.bd_plunger>, 'mechanical_eject': True, 'num_attempts': 0}
+2026-06-18 09:23:49,478 : INFO : ball_device.bd_plunger : State: ejecting
+2026-06-18 09:23:49,478 : INFO : ball_device.bd_plunger : Ejecting ball to <playfield.playfield>
+2026-06-18 09:23:49,478 : INFO : EventManager : Event: ======'balldevice_bd_plunger_ejecting_ball'====== Args={'balls': 1, 'target': <playfield.playfield>, 'source': <ball_device.bd_plunger>, 'mechanical_eject': True, 'num_attempts': 0}
+2026-06-18 09:23:49,479 : INFO : ball_device.bd_plunger : Wait for ball to leave device
+2026-06-18 09:24:03,416 : INFO : SwitchController : <<<<<<< 's_shooter_lane' inactive >>>>>>>
+2026-06-18 09:24:03,424 : INFO : ball_device.bd_plunger : State: ball_left
+2026-06-18 09:24:03,425 : INFO : ball_device.bd_plunger : Ball left
+2026-06-18 09:24:03,425 : INFO : ball_device.bd_plunger : Wait for confirm with timeout 0.5
+2026-06-18 09:24:03,929 : INFO : ball_device.bd_plunger : State: failed_confirm
+2026-06-18 09:24:03,929 : INFO : ball_device.bd_plunger : Got timeout (0.5s) before confirm from <playfield.playfield>
+2026-06-18 09:24:04,023 : INFO : ball_device.bd_plunger : Confirming eject because target is playfield and ball did not return.
+2026-06-18 09:24:04,023 : INFO : ball_device.bd_plunger : Eject successful
+2026-06-18 09:24:04,023 : INFO : EventManager : Event: ======'balldevice_bd_plunger_ball_eject_success'====== Args={'balls': 1, 'target': <playfield.playfield>}
+2026-06-18 09:24:04,024 : INFO : EventManager : Event: ======'balldevice_playfield_ball_enter'====== Args={'new_balls': 1, 'unclaimed_balls': 1, 'device': <playfield.playfield>}
+2026-06-18 09:24:04,024 : INFO : EventManager : Event: ======'playfield_ball_count_change'====== Args={'balls': 1, 'change': 1}
+2026-06-18 09:24:04,024 : INFO : EventManager : Event: ======'balldevice_bd_plunger_ball_count_changed'====== Args={'balls': 0}
+2026-06-18 09:24:04,024 : INFO : ball_device.bd_plunger : State: idle
+2026-06-18 09:24:06,378 : INFO : SwitchController : <<<<<<< 's_bottom_jet' active >>>>>>>
+2026-06-18 09:24:06,378 : INFO : EventManager : Event: ======'s_bottom_jet_active'====== Args={}
+2026-06-18 09:24:06,379 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_bottom_jet'====== Args={'value': 3990, 'prev_value': 3989, 'change': 1}
+2026-06-18 09:24:06,380 : INFO : EventManager : Event: ======'player_shot_bumper_bottom'====== Args={'value': 1, 'prev_value': 0, 'change': 1, 'player_num': 1}
+2026-06-18 09:24:06,381 : INFO : EventManager : Event: ======'machine_var_audits_shots_bumper_bottom'====== Args={'value': 3925, 'prev_value': 3924, 'change': 1}
+2026-06-18 09:24:06,381 : INFO : EventManager : Event: ======'bumper_bottom_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:24:06,381 : INFO : EventManager : Event: ======'bumper_bottom_default_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:24:06,381 : INFO : EventManager : Event: ======'bumper_bottom_default_unlit_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:24:06,381 : INFO : EventManager : Event: ======'bumper_bottom_unlit_hit'====== Args={'profile': 'default', 'state': 'unlit', 'advancing': True}
+2026-06-18 09:24:06,381 : INFO : EventManager : Event: ======'logicblock_bumpers_counter_updated'====== Args={'value': 1, 'enabled': True}
+2026-06-18 09:24:06,381 : INFO : EventManager : Event: ======'counter_bumpers_counter_hit'====== Args={'count': 1, 'hits': 1, 'remaining': 4}
+2026-06-18 09:24:06,382 : INFO : EventManager : Event: ======'logicblock_bumpers_counter_hit'====== Args={'count': 1, 'hits': 1, 'remaining': 4}
+2026-06-18 09:24:06,382 : INFO : EventManager : Event: ======'bumpers_hit'====== Args={'shot': 'bumper_bottom'}
+2026-06-18 09:24:06,382 : INFO : EventManager : Event: ======'bumpers_unlit_hit'====== Args={'shot': 'bumper_bottom'}
+2026-06-18 09:24:06,382 : INFO : EventManager : Event: ======'player_score'====== Args={'value': 8274000, 'prev_value': 8273000, 'change': 1000, 'player_num': 1, 'source': 'bumpers'}
+2026-06-18 09:24:06,382 : INFO : EventManager : Event: ======'player_nb_hits_bumper'====== Args={'value': 1, 'prev_value': 0, 'change': 1, 'player_num': 1, 'source': 'multibilles'}
+2026-06-18 09:24:06,401 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_bottom_jet from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-18 09:24:06,426 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_right_jet from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-18 09:24:06,472 : WARNING : SwitchController : Received duplicate switch state 1 for switch s_bottom_jet from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-18 09:24:06,472 : INFO : SwitchController : <<<<<<< 's_bottom_jet' inactive >>>>>>>
+2026-06-18 09:24:06,472 : WARNING : SwitchController : Received duplicate switch state 0 for switch s_bottom_jet from the platform interface. Log Code: Log-SwitchController-1 (https://missionpinball.org/latest/logs)
+2026-06-18 09:24:07,482 : INFO : Machine : Shutting down...
+2026-06-18 09:24:07,482 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2026-06-18 09:24:07,482 : INFO : EventManager : Event: ======'mode_service_will_stop'====== Args={}
+2026-06-18 09:24:07,482 : INFO : EventManager : Event: ======'mode_service_stopping'====== Args={}
+2026-06-18 09:24:07,483 : INFO : Mode.service : Stopped.
+2026-06-18 09:24:07,483 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:24:07,483 : INFO : EventManager : Event: ======'mode_service_stopped'====== Args={}
+2026-06-18 09:24:07,483 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'service'}
+2026-06-18 09:24:07,486 : INFO : EventManager : Event: ======'mode_game_will_stop'====== Args={}
+2026-06-18 09:24:07,486 : INFO : EventManager : Event: ======'mode_game_stopping'====== Args={}
+2026-06-18 09:24:07,486 : INFO : EventManager : Event: ======'mode_cibles_will_stop'====== Args={}
+2026-06-18 09:24:07,486 : INFO : EventManager : Event: ======'mode_cibles_stopping'====== Args={}
+2026-06-18 09:24:07,486 : INFO : EventManager : Event: ======'mode_base_will_stop'====== Args={}
+2026-06-18 09:24:07,486 : INFO : EventManager : Event: ======'mode_base_stopping'====== Args={}
+2026-06-18 09:24:07,486 : INFO : EventManager : Event: ======'mode_multibilles_will_stop'====== Args={}
+2026-06-18 09:24:07,486 : INFO : EventManager : Event: ======'mode_multibilles_stopping'====== Args={}
+2026-06-18 09:24:07,487 : INFO : EventManager : Event: ======'mode_cabines_will_stop'====== Args={}
+2026-06-18 09:24:07,487 : INFO : EventManager : Event: ======'mode_cabines_stopping'====== Args={}
+2026-06-18 09:24:07,487 : INFO : EventManager : Event: ======'mode_slingshots_will_stop'====== Args={}
+2026-06-18 09:24:07,487 : INFO : EventManager : Event: ======'mode_slingshots_stopping'====== Args={}
+2026-06-18 09:24:07,487 : INFO : EventManager : Event: ======'mode_bumpers_will_stop'====== Args={}
+2026-06-18 09:24:07,487 : INFO : EventManager : Event: ======'mode_bumpers_stopping'====== Args={}
+2026-06-18 09:24:07,487 : INFO : EventManager : Event: ======'stop_mode_bumpers'====== Args={'priority': 0}
+2026-06-18 09:24:07,487 : INFO : EventManager : Event: ======'stop_mode_slingshots'====== Args={'priority': 0}
+2026-06-18 09:24:07,487 : INFO : EventManager : Event: ======'stop_mode_cibles'====== Args={'priority': 0}
+2026-06-18 09:24:07,487 : INFO : EventManager : Event: ======'stop_mode_cabines'====== Args={'priority': 0}
+2026-06-18 09:24:07,488 : INFO : EventManager : Event: ======'stop_mode_multibilles'====== Args={'priority': 0}
+2026-06-18 09:24:07,488 : INFO : Mode.bumpers : Stopped.
+2026-06-18 09:24:07,489 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:24:07,489 : INFO : EventManager : Event: ======'mode_bumpers_stopped'====== Args={}
+2026-06-18 09:24:07,489 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'bumpers'}
+2026-06-18 09:24:07,490 : INFO : Mode.slingshots : Stopped.
+2026-06-18 09:24:07,490 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:24:07,491 : INFO : EventManager : Event: ======'mode_slingshots_stopped'====== Args={}
+2026-06-18 09:24:07,491 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'slingshots'}
+2026-06-18 09:24:07,491 : INFO : Mode.cabines : Stopped.
+2026-06-18 09:24:07,492 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:24:07,492 : INFO : EventManager : Event: ======'mode_cabines_stopped'====== Args={}
+2026-06-18 09:24:07,492 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'cabines'}
+2026-06-18 09:24:07,493 : INFO : Mode.multibilles : Stopped.
+2026-06-18 09:24:07,493 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:24:07,494 : INFO : EventManager : Event: ======'mode_multibilles_stopped'====== Args={}
+2026-06-18 09:24:07,494 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'multibilles'}
+2026-06-18 09:24:07,494 : INFO : Mode.base : Stopped.
+2026-06-18 09:24:07,494 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:24:07,494 : INFO : EventManager : Event: ======'mode_base_stopped'====== Args={}
+2026-06-18 09:24:07,494 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'base'}
+2026-06-18 09:24:07,494 : INFO : Mode.cibles : Stopped.
+2026-06-18 09:24:07,495 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:24:07,495 : INFO : EventManager : Event: ======'mode_cibles_stopped'====== Args={}
+2026-06-18 09:24:07,495 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'cibles'}
+2026-06-18 09:24:07,496 : INFO : Mode.game : Stopped.
+2026-06-18 09:24:07,497 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-18 09:24:07,497 : INFO : EventManager : Event: ======'mode_game_stopped'====== Args={}
+2026-06-18 09:24:07,497 : INFO : EventManager : Event: ======'clear'====== Args={'key': 'game'}
+2026-06-18 09:24:07,508 : INFO : root : MPF run loop ended.

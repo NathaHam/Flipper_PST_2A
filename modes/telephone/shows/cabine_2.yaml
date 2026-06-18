@@ -1,6 +1,6 @@
 #show_version=6
 
-- duration: 5s
+- duration: 10s
   lights:
     cabine_1: off
     cabine_2: red

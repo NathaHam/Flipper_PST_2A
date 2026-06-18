@@ -22,7 +22,7 @@ shot_groups:
 
 timers:
   fin:
-    start_value: 120
+    start_value: 90
     end_value: 0
     direction: down
     start_running: true
