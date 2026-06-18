@@ -142,6 +142,7 @@ event_player:
     - victoire_tel
     - stop_mode_telephone
   
+  timer_fin_telephone_complete: stop_mode_telephone
 variable_player:
   mode_telephone_started:
     cabine_active:
