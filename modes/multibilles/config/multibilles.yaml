@@ -6,7 +6,7 @@ mode:
   priority: 200
 
 event_player:
-  player_nb_hits_bumper{value == 10 and current_player.Fight_on==0 and current_player.telephone_on==0}: multi_bumpers
+  player_nb_hits_bumper{value == 15 and current_player.Fight_on==0 and current_player.telephone_on==0}: multi_bumpers
 
 
 variable_player:
