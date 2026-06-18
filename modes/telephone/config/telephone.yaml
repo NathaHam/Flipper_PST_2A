@@ -506,3 +506,8 @@ sound_player:
     telephone:
       bus: music
       action: play
+ 
+  reussi:
+    cabine_decroche:
+      bus: effects
+      action: play
