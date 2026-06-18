@@ -167,12 +167,12 @@ accruals:
     enable_events: mode_cibles_started, mode_caroussel_stopped, mode_fight_stopped, mode_telephone_stopped, multiball_multiballs_bumpers_ended
 
 sound_player:
-  cible_hit:
-    Player_punch_5_fight_mode:
+  cible_hit{current_player.Fight_on == 0 and current_player.telephone_on == 0}:
+    cibles:
       bus: effects
       action: play
       
-  cabine_hit:
-    Player_punch_5_fight_mode:
+  cabine_hit{current_player.telephone_on == 0}:
+    cibles:
       bus: effects
       action: play
