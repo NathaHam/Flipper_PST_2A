@@ -44,3 +44,6 @@ virtual_platform_start_active_switches:
   - s_through_ball_4
   - s_through_ball_5
   - s_through_ball_6
+
+custom_code:
+  - connected.leaderboard_sync.LeaderboardSync

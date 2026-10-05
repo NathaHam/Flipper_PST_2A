@@ -9,7 +9,7 @@ music_volume:
 player1_score:
   expire: null
   expire_secs: null
-  value: 12000
+  value: 93000
 voice_volume:
   expire: null
   expire_secs: null

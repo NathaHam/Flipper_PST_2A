@@ -1,0 +1,54 @@
+import httpx
+
+from mpf.core.custom_code import CustomCode
+
+from connected.pinball_client import PinballClient
+
+API_URL = "http://127.0.0.1:8000"
+MACHINE_ID = "flipper-pst2a"
+
+class LeaderboardSync(CustomCode):
+
+    def on_load(self):
+        self.client = PinballClient(API_URL, MACHINE_ID)
+        self.machine.events.add_handler("reset_complete", self._on_reset_complete)
+        self.machine.events.add_handler("game_ended", self._on_game_ended)
+        self.info_log("Connected Pinball loaded (%s)", API_URL)
+
+    def _on_reset_complete(self, **kwargs):
+        self.machine.clock.loop.create_task(self._sync_leaderboard())
+
+    def _on_game_ended(self, **kwargs):
+        if not self.machine.game:
+            return
+        results = [(p.number, p.score, p.initials or None) for p in self.machine.game.player_list]
+        self.machine.clock.loop.create_task(self._upload_and_sync(results))
+
+    async def _upload_and_sync(self, results):
+        for number, score, name in results:
+            if score <= 0:
+                continue
+            try:
+                await self.client.send_score(number, score, name)
+            except httpx.RequestError as e:
+                self.warning_log("Impossible to send score, the API is not reachable : %s", e)
+                return
+            except httpx.HTTPStatusError as e:
+                self.warning_log("Impossible to send player score due to an exception : %s", e)
+                continue
+        await self._sync_leaderboard()
+
+    async def _sync_leaderboard(self):
+        try:
+            board = await self.client.get_leaderboard(limit = 5)
+        except httpx.HTTPError as e:
+            self.warning_log("API not available : %s", e)
+            return
+
+        self.info_log("=====Online rank=====")
+        for rang, s in enumerate(board, start = 1):
+            if s["player_name"]:
+                self.info_log("%d. Player %s : %s", rang, s["player_name"], s["player_score"])
+            else:
+                self.info_log("%d. %s", rang, s["player_score"])
+            

@@ -7,6 +7,7 @@
 - **Godot Engine** 4.6
 - **MPF** 0.80
 - **MPF-Monitor** 0.57.x
+- **FastAPI**
 
 ### Étapes d'installation
 1. Installer Python 3.12.3
@@ -17,6 +18,7 @@ python -m venv mpfenv
 mpfenv\Scripts\activate
 pip install mpf
 pip install mpf-monitor
+pip install fastapi
 ```
 3. Télécharger et installer Godot Engine
 4. Installer le plugin MPF-GMC dans Godot et le configurer
