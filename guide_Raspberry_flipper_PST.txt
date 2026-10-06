@@ -1,0 +1,436 @@
+╔══════════════════════════════════════════════════════════════════════════════════╗
+║           GUIDE MAINTENANCE & DEBUG — FLIPPER PST — RASPBERRY PI 5            ║
+║                        Flipdream-Flipper / flipdream                           ║
+╚══════════════════════════════════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+INFORMATIONS GÉNÉRALES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Nom d'hôte        : Flipdream-Flipper
+  Utilisateur       : flipdream
+  Connexion SSH     : ssh flipdream@flipdream-flipper.local
+                      ou ssh flipdream@<IP_DU_PI>
+  Projet            : ~/Flipper_PST_2A
+  Environnement MPF : ~/mpf-git/mpf-env
+  Script démarrage  : ~/start_flipper.sh
+  Service systemd   : flipper.service
+
+  Repo GitHub       : git@github.com:NathaHam/Flipper_PST_2A.git
+  Branche active    : godot_version
+
+  Dossier médias PC : C:\Users\natha\OneDrive\Bureau\MPF\PST\PST_git\Flipper_PST_2A\medias
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PARTIE 1 — CONNEXION SSH
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Depuis ton PC Windows, ouvre un terminal PowerShell ou CMD :
+
+  ssh flipdream@flipdream-flipper.local
+
+Si .local ne répond pas, utilise l'IP directe (visible dans ton routeur) :
+
+  ssh flipdream@192.168.X.X
+
+Mot de passe : celui défini à l'installation de Raspberry Pi OS.
+
+Pour ouvrir 2 terminaux SSH simultanément (utile pour le debug) :
+  → Ouvre 2 fenêtres PowerShell/CMD séparées
+  → Lance la commande ssh dans chacune
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PARTIE 2 — MISE À JOUR DEPUIS GITHUB
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ÉTAPE 1 — Arrêter le jeu
+
+  sudo systemctl stop flipper.service
+
+ÉTAPE 2 — Vérifier que tout est bien arrêté
+
+  ps aux | grep -E "godot|mpf" | grep -v grep
+  (la liste doit être vide ou ne montrer que kdevtmpfs)
+
+ÉTAPE 3 — Aller dans le dossier du projet
+
+  cd ~/Flipper_PST_2A
+
+ÉTAPE 4 — Récupérer les dernières modifications depuis GitHub
+
+  git pull origin godot_version
+
+  Si tu as des conflits locaux (fichiers modifiés sur le Pi) :
+
+    git status                          → voir les fichiers modifiés
+    git stash                           → mettre de côté tes modifs locales
+    git pull origin godot_version       → récupérer les mises à jour
+    git stash pop                       → réappliquer tes modifs locales
+
+ÉTAPE 5 — Relancer le jeu
+
+  sudo systemctl start flipper.service
+
+ÉTAPE 6 — Vérifier que tout tourne
+
+  sudo systemctl status flipper.service
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PARTIE 3 — TRANSFERT DES MÉDIAS DEPUIS LE PC
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Les médias (vidéos, images) ne sont pas dans GitHub car trop lourds.
+Ils doivent être transférés manuellement depuis ton PC.
+
+DEPUIS TON PC WINDOWS — ouvre un terminal PowerShell/CMD :
+
+  Transférer tout le dossier medias :
+
+    scp -r "C:\Users\natha\OneDrive\Bureau\MPF\PST\PST_git\Flipper_PST_2A\medias" flipdream@flipdream-flipper.local:/home/flipdream/Flipper_PST_2A/
+
+  Transférer uniquement les vidéos :
+
+    scp -r "C:\Users\natha\OneDrive\Bureau\MPF\PST\PST_git\Flipper_PST_2A\medias\video" flipdream@flipdream-flipper.local:/home/flipdream/Flipper_PST_2A/medias/
+
+  Transférer uniquement les images :
+
+    scp -r "C:\Users\natha\OneDrive\Bureau\MPF\PST\PST_git\Flipper_PST_2A\medias\images" flipdream@flipdream-flipper.local:/home/flipdream/Flipper_PST_2A/medias/
+
+  Transférer un seul fichier :
+
+    scp "C:\Users\natha\OneDrive\Bureau\MPF\PST\PST_git\Flipper_PST_2A\medias\video\attract_video.ogv" flipdream@flipdream-flipper.local:/home/flipdream/Flipper_PST_2A/medias/video/
+
+VÉRIFIER LES MÉDIAS SUR LE PI (depuis SSH) :
+
+  ls ~/Flipper_PST_2A/medias/
+  ls ~/Flipper_PST_2A/medias/video/
+  ls ~/Flipper_PST_2A/medias/images/
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PARTIE 4 — MISE À JOUR COMPLÈTE (GITHUB + MÉDIAS)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Procédure complète quand tu as à la fois des modifs de code et de nouveaux médias :
+
+  1. SUR LE PI — Arrêter le jeu :
+     sudo systemctl stop flipper.service
+
+  2. SUR LE PI — Mettre à jour le code :
+     cd ~/Flipper_PST_2A
+     git pull origin godot_version
+
+  3. SUR TON PC — Transférer les médias :
+     scp -r "C:\Users\natha\OneDrive\Bureau\MPF\PST\PST_git\Flipper_PST_2A\medias" flipdream@flipdream-flipper.local:/home/flipdream/Flipper_PST_2A/
+
+  4. SUR LE PI — Relancer le jeu :
+     sudo systemctl start flipper.service
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PARTIE 5 — DEBUG : MODE MANUEL (2 TERMINAUX)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Utile pour voir les logs en détail et diagnostiquer un problème.
+
+PRÉREQUIS : Arrêter le service automatique
+
+  sudo systemctl stop flipper.service
+
+TERMINAL 1 — Lancer MPF manuellement
+
+  source ~/mpf-git/mpf-env/bin/activate
+  cd ~/Flipper_PST_2A
+  mpf game -t
+
+  Options utiles :
+    mpf game -t           → sans interface texte (pour service)
+    mpf game              → avec interface texte (logs détaillés)
+    mpf game -v           → mode verbose (très détaillé)
+    mpf game -X           → mode hardware virtuel (sans P3-ROC branché)
+    mpf hardware scan     → scanner le hardware P3-ROC connecté
+
+  Attends que MPF affiche "waiting for media controller" avant de continuer.
+
+TERMINAL 2 — Lancer Godot manuellement
+
+  DISPLAY=:0 godot --path ~/Flipper_PST_2A --fullscreen
+
+  Ou via l'éditeur Godot (pour modifier les scènes) :
+    DISPLAY=:0 godot project.godot
+    → puis appuie sur Play ▶ dans l'éditeur
+
+ARRÊTER LE JEU EN MODE DEBUG
+
+  Dans le Terminal 1 : Ctrl+C
+  Dans le Terminal 2 : Ctrl+C ou ferme la fenêtre Godot
+
+RELANCER LE SERVICE AUTOMATIQUE après le debug
+
+  sudo systemctl start flipper.service
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PARTIE 6 — DEBUG : COMMANDES UTILES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ENVIRONNEMENT VIRTUEL MPF
+
+  Activer :
+    source ~/mpf-git/mpf-env/bin/activate
+    → le prompt doit afficher (mpf-env)
+
+  Désactiver :
+    deactivate
+
+  Vérifier la version de MPF :
+    mpf --version
+
+  Vérifier la version de Python :
+    python3 --version
+
+
+SERVICE SYSTEMD
+
+  État du service :
+    sudo systemctl status flipper.service
+
+  Démarrer le service :
+    sudo systemctl start flipper.service
+
+  Arrêter le service :
+    sudo systemctl stop flipper.service
+
+  Redémarrer le service :
+    sudo systemctl restart flipper.service
+
+  Voir les logs du service en temps réel :
+    sudo journalctl -u flipper.service -f
+
+  Voir les derniers logs du service :
+    sudo journalctl -u flipper.service -n 50
+
+
+PROCESSUS EN COURS
+
+  Voir si MPF et Godot tournent :
+    ps aux | grep -E "godot|mpf" | grep -v grep
+
+  Tuer tous les processus Godot :
+    sudo pkill -f godot
+
+  Tuer tous les processus MPF :
+    sudo pkill -f "mpf game"
+
+
+HARDWARE P3-ROC
+
+  Scanner le hardware (nécessite l'env virtuel activé + config minimale) :
+    source ~/mpf-git/mpf-env/bin/activate
+    cd ~/test-proc
+    mpf hardware scan
+
+  Vérifier que le P3-ROC est détecté en USB :
+    lsusb | grep "Future Technology"
+    (doit afficher : ID 0403:6015 Future Technology Devices International)
+
+  Vérifier que le module FTDI n'interfère pas :
+    lsmod | grep ftdi
+    (ne doit rien afficher — le module est blacklisté)
+
+
+LOGS MPF
+
+  Les logs sont sauvegardés dans :
+    ~/Flipper_PST_2A/logs/
+
+  Voir le dernier log :
+    ls -t ~/Flipper_PST_2A/logs/ | head -1
+    cat ~/Flipper_PST_2A/logs/$(ls -t ~/Flipper_PST_2A/logs/ | head -1)
+
+  Chercher des erreurs dans le dernier log :
+    grep -i "error\|warning\|failed" ~/Flipper_PST_2A/logs/$(ls -t ~/Flipper_PST_2A/logs/ | head -1)
+
+
+RÉSEAU
+
+  Trouver l'IP du Pi :
+    hostname -I
+
+  Tester la connexion depuis ton PC :
+    ping flipdream-flipper.local
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PARTIE 7 — MISE À JOUR DE MPF
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+MPF est installé depuis les sources (branche dev). Pour le mettre à jour :
+
+  sudo systemctl stop flipper.service
+  source ~/mpf-git/mpf-env/bin/activate
+  cd ~/mpf-git/mpf
+  git pull
+  pip install -e .
+  mpf --version
+  sudo systemctl start flipper.service
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PARTIE 8 — MISE À JOUR DE GODOT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Godot est installé dans ~/godot/. Pour mettre à jour vers une nouvelle version :
+
+  sudo systemctl stop flipper.service
+
+  Télécharger la nouvelle version (remplace X.X.X par le numéro de version) :
+    cd ~/godot
+    wget https://github.com/godotengine/godot/releases/download/X.X.X-stable/Godot_vX.X.X-stable_linux.arm64.zip
+    unzip Godot_vX.X.X-stable_linux.arm64.zip
+    chmod +x Godot_vX.X.X-stable_linux.arm64
+
+  Mettre à jour le lien symbolique :
+    sudo rm /usr/local/bin/godot
+    sudo ln -s ~/godot/Godot_vX.X.X-stable_linux.arm64 /usr/local/bin/godot
+    godot --version
+
+  sudo systemctl start flipper.service
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PARTIE 9 — MISE À JOUR DU PLUGIN MPF-GMC
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Le plugin GMC est dans ~/Flipper_PST_2A/addons/mpf-gmc/
+Actuellement en version 1.0.0.
+
+Pour mettre à jour vers une nouvelle version :
+
+  sudo systemctl stop flipper.service
+  cd ~/Flipper_PST_2A
+
+  Vérifier les versions disponibles :
+    git ls-remote --tags https://github.com/missionpinball/mpf-gmc.git
+
+  Mettre à jour (remplace vX.X.X par la version souhaitée) :
+    rm -rf addons/mpf-gmc
+    git clone https://github.com/missionpinball/mpf-gmc.git /tmp/mpf-gmc-tmp
+    git -C /tmp/mpf-gmc-tmp checkout vX.X.X
+    cp -r /tmp/mpf-gmc-tmp/addons/mpf-gmc ~/Flipper_PST_2A/addons/mpf-gmc
+    rm -rf /tmp/mpf-gmc-tmp
+    rm -rf .godot
+
+  sudo systemctl start flipper.service
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PARTIE 10 — PROBLÈMES COURANTS ET SOLUTIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PROBLÈME : "unable to claim usb device" / P3-ROC non accessible
+  CAUSE   : Deux instances de MPF tournent en même temps
+  SOLUTION:
+    sudo systemctl stop flipper.service
+    sudo pkill -f godot
+    sudo pkill -f "mpf game"
+    sleep 3
+    sudo systemctl start flipper.service
+
+PROBLÈME : "waiting for MPF" affiché sur l'écran Godot
+  CAUSE   : Godot démarre avant que MPF soit prêt
+  SOLUTION: Attendre 30 secondes, le script gère le timing automatiquement.
+            Si ça persiste : sudo systemctl restart flipper.service
+
+PROBLÈME : Le jeu ne démarre pas au boot
+  CAUSE   : Le bureau graphique n'était pas prêt
+  SOLUTION:
+    sudo systemctl status flipper.service    → voir l'erreur
+    sudo journalctl -u flipper.service -n 30 → voir les logs détaillés
+    sudo systemctl restart flipper.service   → relancer manuellement
+
+PROBLÈME : "ModuleNotFoundError: No module named 'pinproc'"
+  CAUSE   : L'environnement virtuel n'est pas activé
+  SOLUTION:
+    source ~/mpf-git/mpf-env/bin/activate
+    python -c "import pinproc; print(pinproc.__file__)"
+
+PROBLÈME : Écran noir au démarrage
+  CAUSE   : Godot n'arrive pas à accéder à l'affichage
+  SOLUTION:
+    sudo systemctl stop flipper.service
+    DISPLAY=:0 godot --path ~/Flipper_PST_2A --fullscreen
+    (tester manuellement pour voir l'erreur)
+
+PROBLÈME : Les sons ne fonctionnent pas
+  CAUSE   : Le Pi 5 n'a pas de sortie jack audio
+  SOLUTION: Utiliser une interface audio USB. Vérifier :
+    aplay -l    → lister les périphériques audio disponibles
+
+PROBLÈME : Vidéos manquantes / erreurs de ressources
+  CAUSE   : Le dossier medias n'est pas dans GitHub
+  SOLUTION: Transférer depuis le PC (voir Partie 3 de ce guide)
+
+PROBLÈME : git pull échoue avec des conflits
+  CAUSE   : Des fichiers ont été modifiés localement sur le Pi
+  SOLUTION:
+    git status              → voir les fichiers en conflit
+    git stash               → sauvegarder les modifs locales
+    git pull origin godot_version
+    git stash pop           → réappliquer les modifs
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PARTIE 11 — STRUCTURE DU PROJET
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+~/Flipper_PST_2A/
+├── addons/
+│   └── mpf-gmc/          → Plugin Godot Media Controller (v1.0.0)
+├── config/               → Configs MPF (switches, coils, modes...)
+│   ├── config.yaml       → Config principale
+│   ├── config_switches.yaml
+│   ├── config_coils.yaml
+│   ├── config_flippers.yaml
+│   ├── config_lights.yaml
+│   ├── config_ball_devices.yaml
+│   ├── config_player_vars.yaml
+│   └── config_service.yaml
+├── medias/               → NON dans GitHub — à transférer manuellement
+│   ├── video/            → Fichiers .ogv
+│   └── images/           → Fichiers SVG, PNG...
+├── modes/                → Modes de jeu MPF
+├── slides/               → Scènes Godot pour l'affichage
+├── sounds/               → Fichiers audio (MP3, WAV)
+├── logs/                 → Logs MPF (générés automatiquement)
+├── gmc.cfg               → Config du Godot Media Controller
+├── project.godot         → Fichier projet Godot
+└── README.txt
+
+~/mpf-git/
+├── mpf/                  → Sources MPF (branche dev)
+└── mpf-env/              → Environnement virtuel Python 3.12.3
+
+~/godot/
+└── Godot_v4.6.3-stable_linux.arm64   → Binaire Godot
+
+~/start_flipper.sh        → Script de démarrage automatique
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+VERSIONS INSTALLÉES (Juin 2026)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  OS            : Raspberry Pi OS Trixie 64-bit (ARM64)
+  Noyau         : Linux 6.18.34+rpt-rpi-2712 aarch64
+  Python        : 3.12.3 (via pyenv)
+  MPF           : 0.81.0.dev1 (branche dev, depuis les sources)
+  Godot         : 4.6.3 stable (ARM64 officiel)
+  MPF-GMC       : 1.0.0
+  libpinproc    : compilé from source (ARM64)
+  pypinproc     : 3.0 (compilé from source ARM64)
+  Hardware      : Multimorphic P3-ROC (Firmware v2.18)
+
