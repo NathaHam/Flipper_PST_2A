@@ -3,3 +3,8 @@
 /android/
 
 medias/
+medias/
+logs/
+monitor/logs/
+__pycache__/
+.godot/
