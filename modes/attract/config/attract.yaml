@@ -13,6 +13,7 @@ mode_settings:
     - mpf_logo
     - Grand_Champion
     - High_Scores
+    - Online_Ranking
   next_item_events: s_right_button_active, timer_attract_carousel_timer_complete
   previous_item_events: s_left_button_active
    

@@ -6,6 +6,7 @@ from connected.pinball_client import PinballClient
 
 API_URL = "http://127.0.0.1:8000"
 MACHINE_ID = "flipper-pst2a"
+NB_RANK = 10
 
 class LeaderboardSync(CustomCode):
 
@@ -40,15 +41,27 @@ class LeaderboardSync(CustomCode):
 
     async def _sync_leaderboard(self):
         try:
-            board = await self.client.get_leaderboard(limit = 5)
+            board = await self.client.get_leaderboard(limit = NB_RANK)
         except httpx.HTTPError as e:
             self.warning_log("API not available : %s", e)
             return
 
         self.info_log("=====Online rank=====")
+
+        for rang in range(1 , NB_RANK + 1):
+            self.machine.variables.set_machine_var(name=f"online{rang}_name", value="")
+            self.machine.variables.set_machine_var(name=f"online{rang}_score", value="")
+
         for rang, s in enumerate(board, start = 1):
+            
+            self.machine.variables.set_machine_var(name=f"online{rang}_rank", value=rang)
+            self.machine.variables.set_machine_var(name=f"online{rang}_score", value=s["player_score"])
+
             if s["player_name"]:
                 self.info_log("%d. Player %s : %s", rang, s["player_name"], s["player_score"])
+                self.machine.variables.set_machine_var(name=f"online{rang}_name", value=s["player_name"])
+                
             else:
                 self.info_log("%d. %s", rang, s["player_score"])
+
             

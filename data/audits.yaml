@@ -1,28 +1,27 @@
 events:
-  game_ended: 142
-  game_started: 731
+  game_ended: 144
+  game_started: 736
 missing_switches:
-  s_cabine_1: 3
-  s_door_open: 312
-  s_down_service: 299
-  s_enter_service: 299
-  s_escape_service: 299
-  s_left_button: 5
-  s_left_inlane: 1
-  s_right_button: 5
-  s_right_inlane: 52
-  s_shooter_lane: 11
-  s_start_button: 4
-  s_through_ball_1: 5
-  s_through_ball_2: 5
-  s_through_ball_3: 5
-  s_through_ball_4: 5
-  s_through_ball_5: 5
-  s_through_eject: 11
-  s_up_service: 299
+  s_door_open: 317
+  s_down_service: 304
+  s_enter_service: 304
+  s_escape_service: 304
+  s_left_inlane: 6
+  s_left_jet: 1
+  s_left_slingshot: 1
+  s_right_inlane: 57
+  s_right_jet: 5
+  s_shooter_lane: 16
+  s_through_ball_1: 10
+  s_through_ball_2: 10
+  s_through_ball_3: 10
+  s_through_ball_4: 10
+  s_through_ball_5: 10
+  s_through_eject: 16
+  s_up_service: 304
 player:
   score:
-    average: 1615768
+    average: 1631034
     top:
     - 26019000
     - 21707000
@@ -33,71 +32,71 @@ player:
     - 11159500
     - 10367000
     - 10169000
-    - 5354000
-    total: 140
+    - 5372000
+    total: 142
 shots:
   bierre_1: 136
-  bumper_bottom: 3998
-  bumper_left: 480
+  bumper_bottom: 4018
+  bumper_left: 484
   bumper_right: 232
-  cabine1: 147
-  cabine2: 215
-  cabine3: 142
-  cabine4: 132
+  cabine1: 148
+  cabine2: 217
+  cabine3: 147
+  cabine4: 137
   cabine_1: 82
   cabine_2: 217529
   cabine_3: 25092
   cabine_4: 8004
-  cible1: 1109
-  cible2: 332
-  cible3: 21
+  cible1: 1116
+  cible2: 334
+  cible3: 22
   cible_1: 249
   enemi: 82
-  ennemi: 294
+  ennemi: 299
   heal_1: 142
   hurryup: 60
-  hurryup_jukebox: 24
+  hurryup_jukebox: 25
   hurryup_left: 1618
   hurryup_right: 1577
-  jukebox: 381
+  jukebox: 386
   jukebox_droit: 47
   jukebox_gauche: 14
   left_slingshot: 127
   milieu: 10
-  slingshot_left: 3737
-  slingshot_right: 3368
+  slingshot_left: 3758
+  slingshot_right: 3374
 switches:
-  s_bottom_jet: 4063
-  s_cabine_1: 150
-  s_cabine_2: 215
-  s_cabine_3: 142
-  s_cabine_4: 132
+  s_bottom_jet: 4083
+  s_cabine_1: 151
+  s_cabine_2: 217
+  s_cabine_3: 147
+  s_cabine_4: 137
   s_cible_bagarre_1: 306
   s_cible_fight_1: 128
   s_door_open: 0
   s_down_service: 20
-  s_ennemi_fight: 862
+  s_ennemi_fight: 869
   s_enter_service: 155
   s_escape_service: 27
   s_heal_bagarre: 130
-  s_heal_fight: 429
-  s_jukebox: 388
-  s_left_button: 2655
+  s_heal_fight: 431
+  s_jukebox: 393
+  s_left_button: 2669
   s_left_inlane: 9
-  s_left_jet: 480
-  s_left_slingshot: 3902
-  s_middle_stand_target: 49
-  s_right_button: 2647
+  s_left_jet: 484
+  s_left_slingshot: 3923
+  s_middle_stand_target: 50
+  s_right_button: 2654
   s_right_inlane: 7
   s_right_jet: 236
-  s_right_slingshot: 3434
+  s_right_slingshot: 3440
   s_shooter_lane: 602
-  s_start_button: 541
+  s_start_button: 549
   s_through_ball_1: 476
   s_through_ball_2: 373
   s_through_ball_3: 369
   s_through_ball_4: 374
   s_through_ball_5: 380
-  s_through_ball_6: 752
+  s_through_ball_6: 760
   s_through_eject: 380
   s_up_service: 48

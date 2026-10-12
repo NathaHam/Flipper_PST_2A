@@ -54,7 +54,7 @@ offset_bottom = 780.0
 theme_override_constants/outline_size = 30
 theme_override_font_sizes/font_size = 100
 text = "FlipDream
-PST 2A - 2026 - Ivry Sur Seine"
+PST - 2026 - Ivry Sur Seine"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -575,6 +575,701 @@ vertical_alignment = 1
 script = ExtResource("3_cq3lo")
 variable_type = 2
 variable_name = "score5_value"
+comma_separate = true
+min_digits = 2
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Online_Ranking" type="Control" parent="MPFCarousel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="MPFCarousel/Online_Ranking"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -293.5
+offset_top = 50.0
+offset_right = 293.5
+offset_bottom = 160.0
+grow_horizontal = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 100
+text = "Online Ranking"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MPFCarousel/Online_Ranking"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -834.0
+offset_top = -340.0
+offset_right = 834.0
+offset_bottom = 470.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 100
+alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MPFCarousel/Online_Ranking/HBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 60
+alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Online_HighScore1_rank" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "1. "
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online1_rank"
+template_string = "%s. "
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Online_HighScore1_name" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "ROBERT "
+vertical_alignment = 1
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online1_name"
+comma_separate = true
+min_digits = 2
+template_string = "%s "
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Online_HighScore1_score" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "123,456"
+horizontal_alignment = 2
+vertical_alignment = 1
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online1_score"
+comma_separate = true
+min_digits = 2
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Online_HighScore2_rank" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "2. "
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online2_rank"
+template_string = "%s. "
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Online_HighScore2_name" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+vertical_alignment = 1
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online2_name"
+comma_separate = true
+min_digits = 2
+template_string = "%s "
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Online_HighScore2_score" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "123,456"
+horizontal_alignment = 2
+vertical_alignment = 1
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online2_score"
+comma_separate = true
+min_digits = 2
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Online_HighScore3_rank" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer/HBoxContainer3"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "3. "
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online3_rank"
+template_string = "%s. "
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Online_HighScore3_name" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer/HBoxContainer3"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "ABC "
+vertical_alignment = 1
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online3_name"
+comma_separate = true
+min_digits = 2
+template_string = "%s "
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Online_HighScore3_score" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer/HBoxContainer3"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "123,456"
+horizontal_alignment = 2
+vertical_alignment = 1
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online3_score"
+comma_separate = true
+min_digits = 2
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Online_HighScore4_rank" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer/HBoxContainer4"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "4. "
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online4_rank"
+template_string = "%s. "
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Online_HighScore4_name" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer/HBoxContainer4"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "Test "
+vertical_alignment = 1
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online4_name"
+comma_separate = true
+min_digits = 2
+template_string = "%s "
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Online_HighScore4_score" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer/HBoxContainer4"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "123,456"
+horizontal_alignment = 2
+vertical_alignment = 1
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online4_score"
+comma_separate = true
+min_digits = 2
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="HBoxContainer5" type="HBoxContainer" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Online_HighScore5_rank" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer/HBoxContainer5"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "5. "
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online5_rank"
+template_string = "%s. "
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Online_HighScore5_name" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer/HBoxContainer5"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "Test_2"
+vertical_alignment = 1
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online5_name"
+comma_separate = true
+min_digits = 2
+template_string = "%s "
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Online_HighScore5_score" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer/HBoxContainer5"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "123,456"
+horizontal_alignment = 2
+vertical_alignment = 1
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online5_score"
+comma_separate = true
+min_digits = 2
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="MPFCarousel/Online_Ranking/HBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 60
+alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer2"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Online_HighScore6_rank" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer2/HBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "6. "
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online6_rank"
+template_string = "%s. "
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Online_HighScore6_name" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer2/HBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "NAT"
+vertical_alignment = 1
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online6_name"
+comma_separate = true
+min_digits = 2
+template_string = "%s "
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Online_HighScore6_score" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer2/HBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "123,456"
+horizontal_alignment = 2
+vertical_alignment = 1
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online6_score"
+comma_separate = true
+min_digits = 2
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer2"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Online_HighScore7_rank" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer2/HBoxContainer2"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "7. "
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online7_rank"
+template_string = "%s. "
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Online_HighScore7_name" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer2/HBoxContainer2"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+vertical_alignment = 1
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online7_name"
+comma_separate = true
+min_digits = 2
+template_string = "%s "
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Online_HighScore7_score" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer2/HBoxContainer2"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "123,456"
+horizontal_alignment = 2
+vertical_alignment = 1
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online7_score"
+comma_separate = true
+min_digits = 2
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer2"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Online_HighScore8_rank" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer2/HBoxContainer3"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "8. "
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online8_rank"
+template_string = "%s. "
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Online_HighScore8_name" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer2/HBoxContainer3"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "ABC "
+vertical_alignment = 1
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online8_name"
+comma_separate = true
+min_digits = 2
+template_string = "%s "
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Online_HighScore8_score" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer2/HBoxContainer3"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "123,456"
+horizontal_alignment = 2
+vertical_alignment = 1
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online8_score"
+comma_separate = true
+min_digits = 2
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer2"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Online_HighScore9_rank" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer2/HBoxContainer4"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "9. "
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online9_rank"
+template_string = "%s. "
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Online_HighScore9_name" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer2/HBoxContainer4"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "Test "
+vertical_alignment = 1
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online9_name"
+comma_separate = true
+min_digits = 2
+template_string = "%s "
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Online_HighScore9_score" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer2/HBoxContainer4"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "123,456"
+horizontal_alignment = 2
+vertical_alignment = 1
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online9_score"
+comma_separate = true
+min_digits = 2
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="HBoxContainer5" type="HBoxContainer" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer2"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Online_HighScore10_rank" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer2/HBoxContainer5"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "10. "
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online10_rank"
+template_string = "%s. "
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Online_HighScore10_name" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer2/HBoxContainer5"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "Test_2"
+vertical_alignment = 1
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online10_name"
+comma_separate = true
+min_digits = 2
+template_string = "%s "
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Online_HighScore10_score" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer2/HBoxContainer5"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "123,456"
+horizontal_alignment = 2
+vertical_alignment = 1
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online10_score"
+comma_separate = true
+min_digits = 2
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="MPFCarousel/Online_Ranking/HBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 60
+alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer3"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Online_HighScore11_rank" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer3/HBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "11. "
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online11_rank"
+template_string = "%s. "
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Online_HighScore11_name" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer3/HBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "ROBERT "
+vertical_alignment = 1
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online11_name"
+comma_separate = true
+min_digits = 2
+template_string = "%s "
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Online_HighScore11_score" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer3/HBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "123,456"
+horizontal_alignment = 2
+vertical_alignment = 1
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online11_score"
+comma_separate = true
+min_digits = 2
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer3"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Online_HighScore12_rank" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer3/HBoxContainer2"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "12. "
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online12_rank"
+template_string = "%s. "
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Online_HighScore12_name" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer3/HBoxContainer2"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+vertical_alignment = 1
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online12_name"
+comma_separate = true
+min_digits = 2
+template_string = "%s "
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Online_HighScore12_score" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer3/HBoxContainer2"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "123,456"
+horizontal_alignment = 2
+vertical_alignment = 1
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online12_score"
+comma_separate = true
+min_digits = 2
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer3"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Online_HighScore13_rank" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer3/HBoxContainer3"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "13. "
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online13_rank"
+template_string = "%s. "
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Online_HighScore13_name" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer3/HBoxContainer3"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "ABC "
+vertical_alignment = 1
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online13_name"
+comma_separate = true
+min_digits = 2
+template_string = "%s "
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Online_HighScore13_score" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer3/HBoxContainer3"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "123,456"
+horizontal_alignment = 2
+vertical_alignment = 1
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online13_score"
+comma_separate = true
+min_digits = 2
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer3"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Online_HighScore14_rank" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer3/HBoxContainer4"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "14. "
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online14_rank"
+template_string = "%s. "
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Online_HighScore14_name" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer3/HBoxContainer4"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "Test "
+vertical_alignment = 1
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online14_name"
+comma_separate = true
+min_digits = 2
+template_string = "%s "
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Online_HighScore14_score" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer3/HBoxContainer4"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "123,456"
+horizontal_alignment = 2
+vertical_alignment = 1
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online14_score"
+comma_separate = true
+min_digits = 2
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="HBoxContainer5" type="HBoxContainer" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer3"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Online_HighScore15_rank" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer3/HBoxContainer5"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "15. "
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online15_rank"
+template_string = "%s. "
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Online_HighScore15_name" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer3/HBoxContainer5"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "Test_2"
+vertical_alignment = 1
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online15_name"
+comma_separate = true
+min_digits = 2
+template_string = "%s "
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Online_HighScore15_score" type="Label" parent="MPFCarousel/Online_Ranking/HBoxContainer/VBoxContainer3/HBoxContainer5"]
+layout_mode = 2
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 50
+text = "123,456"
+horizontal_alignment = 2
+vertical_alignment = 1
+script = ExtResource("3_cq3lo")
+variable_type = 2
+variable_name = "online15_score"
 comma_separate = true
 min_digits = 2
 metadata/_custom_type_script = "uid://bfvhmv2eirpua"
