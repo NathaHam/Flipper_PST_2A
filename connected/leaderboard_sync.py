@@ -34,6 +34,14 @@ class LeaderboardSync(CustomCode):
         
         await self._sync_leaderboard()
 
+        try:
+            url = await self.client.get_pairing_url()
+        except httpx.HTTPError as e:
+            self.warning_log("Unable to get QR pair url : %s", e)
+            return
+
+        self.machine.variables.set_machine_var(name = "pair_url", value = url)
+
     async def _upload_and_sync(self, results):
 
         if not await self._ensure_registered() :
