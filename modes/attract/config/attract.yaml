@@ -14,6 +14,7 @@ mode_settings:
     - Grand_Champion
     - High_Scores
     - Online_Ranking
+    - QR_code
   next_item_events: s_right_button_active, timer_attract_carousel_timer_complete
   previous_item_events: s_left_button_active
    

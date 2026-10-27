@@ -26,7 +26,7 @@ window/size/viewport_height=1080
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/mpf-gmc/plugin.cfg")
+enabled=PackedStringArray("res://addons/mpf-gmc/plugin.cfg", "res://addons/qr_code/plugin.cfg")
 
 [rendering]
 
