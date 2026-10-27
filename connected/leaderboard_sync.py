@@ -5,19 +5,21 @@ from mpf.core.custom_code import CustomCode
 from connected.pinball_client import PinballClient
 
 API_URL = "http://127.0.0.1:8000"
-MACHINE_ID = "flipper-pst2a"
-NB_RANK = 10
+NB_RANK = 15
+SERIAL_NUMBER = "prototype_1"
+MODEL = "prototype"
 
 class LeaderboardSync(CustomCode):
 
     def on_load(self):
-        self.client = PinballClient(API_URL, MACHINE_ID)
+        self.client = PinballClient(API_URL)
         self.machine.events.add_handler("reset_complete", self._on_reset_complete)
         self.machine.events.add_handler("game_ended", self._on_game_ended)
         self.info_log("Connected Pinball loaded (%s)", API_URL)
 
     def _on_reset_complete(self, **kwargs):
-        self.machine.clock.loop.create_task(self._sync_leaderboard())
+        self.machine.clock.loop.create_task(self._startup())
+
 
     def _on_game_ended(self, **kwargs):
         if not self.machine.game:
@@ -25,12 +27,23 @@ class LeaderboardSync(CustomCode):
         results = [(p.number, p.score, p.initials or None) for p in self.machine.game.player_list]
         self.machine.clock.loop.create_task(self._upload_and_sync(results))
 
+
+    async def _startup(self):
+        if not await self._ensure_registered() :
+            return
+        
+        await self._sync_leaderboard()
+
     async def _upload_and_sync(self, results):
-        for number, score, name in results:
+
+        if not await self._ensure_registered() :
+            return
+        
+        for number, score, nickname in results:
             if score <= 0:
                 continue
             try:
-                await self.client.send_score(number, score, name)
+                await self.client.send_score(number, score, nickname)
             except httpx.RequestError as e:
                 self.warning_log("Impossible to send score, the API is not reachable : %s", e)
                 return
@@ -57,11 +70,23 @@ class LeaderboardSync(CustomCode):
             self.machine.variables.set_machine_var(name=f"online{rang}_rank", value=rang)
             self.machine.variables.set_machine_var(name=f"online{rang}_score", value=s["player_score"])
 
-            if s["player_name"]:
-                self.info_log("%d. Player %s : %s", rang, s["player_name"], s["player_score"])
-                self.machine.variables.set_machine_var(name=f"online{rang}_name", value=s["player_name"])
+            if s["player_nickname"]:
+                self.info_log("%d. Player %s : %s", rang, s["player_nickname"], s["player_score"])
+                self.machine.variables.set_machine_var(name=f"online{rang}_name", value=s["player_nickname"])
                 
             else:
                 self.info_log("%d. %s", rang, s["player_score"])
+
+    async def _ensure_registered(self) -> bool:
+        if self.client.machine_id is not None:
+            return True
+        try:
+            machine_id = await self.client.register_machine(serial_number = SERIAL_NUMBER, model = MODEL)
+        except httpx.HTTPError as e:
+            self.warning_log("Machine registration failed : %s", e)
+            return False
+
+        self.info_log("Machine registered with id : %d", machine_id)
+        return True
 
             
