@@ -54,6 +54,12 @@ class LeaderboardSync(CustomCode):
                 self.warning_log("Lobby update failed : %s", e)
             else:
                 self.machine.variables.set_machine_var(name = "pair_url", value = lobby["pair_url"])
+
+                for player in lobby["players"]:
+                    self.machine.variables.set_machine_var(name = f"lobby_player_{player['slot']}", value = f"Player {player['slot']} : {player['nickname']}")
+                for i in range(len(lobby['players']) + 1, 5):
+                    self.machine.variables.set_machine_var(name = f"lobby_player_{i}", value = "Not Connected")
+
             await asyncio.sleep(2)
             
 
