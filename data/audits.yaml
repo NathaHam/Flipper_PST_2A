@@ -1,31 +1,38 @@
 events:
-  game_ended: 147
-  game_started: 739
+  game_ended: 148
+  game_started: 740
 missing_switches:
-  s_bottom_jet: 2
-  s_cabine_1: 3
-  s_door_open: 320
-  s_down_service: 307
-  s_enter_service: 307
-  s_escape_service: 307
-  s_left_button: 2
-  s_left_inlane: 9
-  s_left_jet: 2
-  s_middle_stand_target: 3
-  s_right_button: 1
-  s_right_inlane: 60
-  s_right_jet: 2
-  s_shooter_lane: 19
-  s_through_ball_1: 13
-  s_through_ball_2: 13
-  s_through_ball_3: 13
-  s_through_ball_4: 13
-  s_through_ball_5: 13
-  s_through_eject: 19
-  s_up_service: 307
+  s_bottom_jet: 3
+  s_cabine_1: 4
+  s_cabine_2: 1
+  s_cabine_4: 1
+  s_door_open: 321
+  s_down_service: 308
+  s_ennemi_fight: 1
+  s_enter_service: 308
+  s_escape_service: 308
+  s_heal_fight: 1
+  s_jukebox: 1
+  s_left_button: 3
+  s_left_inlane: 10
+  s_left_jet: 3
+  s_left_slingshot: 1
+  s_middle_stand_target: 4
+  s_right_button: 2
+  s_right_inlane: 61
+  s_right_jet: 3
+  s_right_slingshot: 1
+  s_shooter_lane: 20
+  s_through_ball_1: 14
+  s_through_ball_2: 14
+  s_through_ball_3: 14
+  s_through_ball_4: 14
+  s_through_ball_5: 14
+  s_through_eject: 20
+  s_up_service: 308
 player:
   score:
-    average: 1694877
+    average: 1672297
     top:
     - 26019000
     - 21707000
@@ -37,7 +44,7 @@ player:
     - 10367000
     - 10169000
     - 5372000
-    total: 146
+    total: 148
 shots:
   bierre_1: 136
   bumper_bottom: 4019
@@ -45,7 +52,7 @@ shots:
   bumper_right: 233
   cabine1: 148
   cabine2: 220
-  cabine3: 164
+  cabine3: 212
   cabine4: 166
   cabine_1: 82
   cabine_2: 217529
@@ -73,7 +80,7 @@ switches:
   s_bottom_jet: 4084
   s_cabine_1: 151
   s_cabine_2: 220
-  s_cabine_3: 164
+  s_cabine_3: 212
   s_cabine_4: 166
   s_cible_bagarre_1: 306
   s_cible_fight_1: 128
@@ -95,12 +102,12 @@ switches:
   s_right_jet: 237
   s_right_slingshot: 3443
   s_shooter_lane: 602
-  s_start_button: 567
+  s_start_button: 568
   s_through_ball_1: 476
   s_through_ball_2: 373
   s_through_ball_3: 369
   s_through_ball_4: 374
   s_through_ball_5: 380
-  s_through_ball_6: 778
+  s_through_ball_6: 784
   s_through_eject: 380
   s_up_service: 48

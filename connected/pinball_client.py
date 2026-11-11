@@ -37,9 +37,15 @@ class PinballClient:
             self.machine_id = r.json()["id"]
             return self.machine_id
 
-    async def get_pairing_url(self) -> str:
-        async with httpx.AsyncClient(base_url = self.base_url, timeout=self.timeout) as client:
-            r = await client.get(f"/machines/{self.machine_id}/pairing-test")
-            r.raise_for_status()
-            return r.json()["pair_url"]
 
+    async def create_game(self) -> dict:
+        async with httpx.AsyncClient(base_url = self.base_url, timeout=self.timeout) as client:
+            r = await client.post(f"/machines/{self.machine_id}/games")
+            r.raise_for_status()
+            return r.json()
+
+    async def get_lobby(self, game_id: int) -> dict:
+        async with httpx.AsyncClient(base_url=self.base_url, timeout=self.timeout) as client:
+            r = await client.get(f"/games/{game_id}")
+            r.raise_for_status()
+            return r.json()

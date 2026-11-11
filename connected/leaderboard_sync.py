@@ -1,10 +1,11 @@
 import httpx
+import asyncio
 
 from mpf.core.custom_code import CustomCode
 
 from connected.pinball_client import PinballClient
 
-API_URL = "http://127.0.0.1:8000"
+API_URL = "http://10.34.19.50:8000"
 NB_RANK = 15
 SERIAL_NUMBER = "prototype_1"
 MODEL = "prototype"
@@ -16,6 +17,7 @@ class LeaderboardSync(CustomCode):
         self.machine.events.add_handler("reset_complete", self._on_reset_complete)
         self.machine.events.add_handler("game_ended", self._on_game_ended)
         self.info_log("Connected Pinball loaded (%s)", API_URL)
+        self.game_id = None
 
     def _on_reset_complete(self, **kwargs):
         self.machine.clock.loop.create_task(self._startup())
@@ -35,12 +37,25 @@ class LeaderboardSync(CustomCode):
         await self._sync_leaderboard()
 
         try:
-            url = await self.client.get_pairing_url()
+            lobby = await self.client.create_game()
         except httpx.HTTPError as e:
-            self.warning_log("Unable to get QR pair url : %s", e)
+            self.warning_log("Unable to create game : %s", e)
             return
 
-        self.machine.variables.set_machine_var(name = "pair_url", value = url)
+        self.machine.variables.set_machine_var(name = "pair_url", value = lobby["pair_url"])
+        self.game_id = lobby["id"]
+        await self.refresh_lobby()
+
+    async def refresh_lobby(self):
+        while self.game_id is not None:
+            try:
+                lobby = await self.client.get_lobby(self.game_id)
+            except httpx.HTTPError as e:
+                self.warning_log("Lobby update failed : %s", e)
+            else:
+                self.machine.variables.set_machine_var(name = "pair_url", value = lobby["pair_url"])
+            await asyncio.sleep(2)
+            
 
     async def _upload_and_sync(self, results):
 
