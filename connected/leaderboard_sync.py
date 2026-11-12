@@ -16,19 +16,51 @@ class LeaderboardSync(CustomCode):
         self.client = PinballClient(API_URL)
         self.machine.events.add_handler("reset_complete", self._on_reset_complete)
         self.machine.events.add_handler("game_ended", self._on_game_ended)
+        self.machine.events.add_handler("game_started", self.on_game_started)
+        self.machine.events.add_handler("player_added", self.player_added)
         self.info_log("Connected Pinball loaded (%s)", API_URL)
         self.game_id = None
+        self.lobby_nicknames = {}
 
     def _on_reset_complete(self, **kwargs):
         self.machine.clock.loop.create_task(self._startup())
-
 
     def _on_game_ended(self, **kwargs):
         if not self.machine.game:
             return
         results = [(p.number, p.score, p.initials or None) for p in self.machine.game.player_list]
         self.machine.clock.loop.create_task(self._upload_and_sync(results))
+        self.lobby_nicknames = {}
 
+    def on_game_started(self, **kwargs):
+        self.machine.clock.loop.create_task(self.game_started())
+
+    def player_added(self, player, num, **kwargs):
+        if num in self.lobby_nicknames:
+            player["nickname"] = self.lobby_nicknames[num]
+
+    async def game_started(self):
+        if self.game_id is None:
+            return
+        game_id = self.game_id
+        self.game_id = None
+        
+        try:
+            lobby = await self.client.start_game(game_id)
+        except httpx.HTTPError as e:
+            self.warning_log("Start game update failed : %s", e)
+            return
+        else:
+            self.lobby_nicknames = {}
+            for player in lobby["players"]:
+                self.lobby_nicknames[player["slot"]] = player["nickname"]
+
+            if 1 in self.lobby_nicknames:
+                self.machine.game.player_list[0]["nickname"] = self.lobby_nicknames[1]
+
+            for i in range(len(lobby["players"]) - 1):
+                self.machine.game.request_player_add()
+            
 
     async def _startup(self):
         if not await self._ensure_registered() :
@@ -118,4 +150,5 @@ class LeaderboardSync(CustomCode):
         self.info_log("Machine registered with id : %d", machine_id)
         return True
 
-            
+   
+

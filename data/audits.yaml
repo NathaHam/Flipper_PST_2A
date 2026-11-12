@@ -1,35 +1,36 @@
 events:
   game_ended: 148
-  game_started: 740
+  game_started: 744
 missing_switches:
-  s_bottom_jet: 3
-  s_cabine_1: 4
-  s_cabine_2: 1
-  s_cabine_4: 1
-  s_door_open: 321
-  s_down_service: 308
-  s_ennemi_fight: 1
-  s_enter_service: 308
-  s_escape_service: 308
-  s_heal_fight: 1
-  s_jukebox: 1
-  s_left_button: 3
-  s_left_inlane: 10
-  s_left_jet: 3
-  s_left_slingshot: 1
-  s_middle_stand_target: 4
-  s_right_button: 2
-  s_right_inlane: 61
-  s_right_jet: 3
-  s_right_slingshot: 1
-  s_shooter_lane: 20
-  s_through_ball_1: 14
-  s_through_ball_2: 14
-  s_through_ball_3: 14
-  s_through_ball_4: 14
-  s_through_ball_5: 14
-  s_through_eject: 20
-  s_up_service: 308
+  s_bottom_jet: 7
+  s_cabine_1: 8
+  s_cabine_2: 5
+  s_cabine_3: 4
+  s_cabine_4: 5
+  s_door_open: 325
+  s_down_service: 312
+  s_ennemi_fight: 5
+  s_enter_service: 312
+  s_escape_service: 312
+  s_heal_fight: 5
+  s_jukebox: 5
+  s_left_button: 1
+  s_left_inlane: 14
+  s_left_jet: 7
+  s_middle_stand_target: 8
+  s_right_button: 1
+  s_right_inlane: 65
+  s_right_jet: 7
+  s_right_slingshot: 5
+  s_shooter_lane: 24
+  s_through_ball_1: 18
+  s_through_ball_2: 18
+  s_through_ball_3: 18
+  s_through_ball_4: 18
+  s_through_ball_5: 18
+  s_through_ball_6: 4
+  s_through_eject: 24
+  s_up_service: 312
 player:
   score:
     average: 1672297
@@ -74,7 +75,7 @@ shots:
   jukebox_gauche: 14
   left_slingshot: 127
   milieu: 10
-  slingshot_left: 3760
+  slingshot_left: 3764
   slingshot_right: 3377
 switches:
   s_bottom_jet: 4084
@@ -92,17 +93,17 @@ switches:
   s_heal_bagarre: 130
   s_heal_fight: 437
   s_jukebox: 396
-  s_left_button: 2670
+  s_left_button: 2671
   s_left_inlane: 9
   s_left_jet: 487
-  s_left_slingshot: 3925
+  s_left_slingshot: 3929
   s_middle_stand_target: 50
-  s_right_button: 2740
+  s_right_button: 2741
   s_right_inlane: 7
   s_right_jet: 237
   s_right_slingshot: 3443
   s_shooter_lane: 602
-  s_start_button: 568
+  s_start_button: 572
   s_through_ball_1: 476
   s_through_ball_2: 373
   s_through_ball_3: 369

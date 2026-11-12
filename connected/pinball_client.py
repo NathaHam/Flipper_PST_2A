@@ -49,3 +49,9 @@ class PinballClient:
             r = await client.get(f"/games/{game_id}")
             r.raise_for_status()
             return r.json()
+
+    async def start_game(self, game_id: int) -> dict:
+        async with httpx.AsyncClient(base_url = self.base_url, timeout=self.timeout) as client:
+            r = await client.post(f"/games/{game_id}/start")
+            r.raise_for_status()
+            return r.json()
