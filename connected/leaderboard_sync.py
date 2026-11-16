@@ -14,20 +14,23 @@ class LeaderboardSync(CustomCode):
 
     def on_load(self):
         self.client = PinballClient(API_URL)
-        self.machine.events.add_handler("reset_complete", self._on_reset_complete)
-        self.machine.events.add_handler("game_ended", self._on_game_ended)
+        self.machine.events.add_handler("reset_complete", self.on_reset_complete)
+        self.machine.events.add_handler("game_ended", self.on_game_ended)
         self.machine.events.add_handler("game_started", self.on_game_started)
         self.info_log("Connected Pinball loaded (%s)", API_URL)
         self.game_id = None
 
-    def _on_reset_complete(self, **kwargs):
-        self.machine.clock.loop.create_task(self._startup())
+    def on_reset_complete(self, **kwargs):
+        self.machine.clock.loop.create_task(self.startup())
 
-    def _on_game_ended(self, **kwargs):
+    def on_game_ended(self, **kwargs):
         if not self.machine.game:
             return
-        results = [(p.number, p.score, p.initials or None) for p in self.machine.game.player_list]
-        self.machine.clock.loop.create_task(self._upload_and_sync(results))
+        results = []
+        for p in self.machine.game.player_list:
+            results.append((p.number, p.score, self.machine.variables.get_machine_var(f"player_{p.number}_nickname") or p.initials or None))
+        self.machine.clock.loop.create_task(self.upload_and_sync(results))
+        self.machine.clock.loop.create_task(self.startup())
 
     def on_game_started(self, **kwargs):
         self.machine.clock.loop.create_task(self.game_started())
@@ -56,11 +59,11 @@ class LeaderboardSync(CustomCode):
                 self.machine.game.request_player_add()
             
 
-    async def _startup(self):
-        if not await self._ensure_registered() :
+    async def startup(self):
+        if not await self.ensure_registered() :
             return
         
-        await self._sync_leaderboard()
+        await self.sync_leaderboard()
 
         try:
             lobby = await self.client.create_game()
@@ -89,9 +92,9 @@ class LeaderboardSync(CustomCode):
             await asyncio.sleep(2)
             
 
-    async def _upload_and_sync(self, results):
+    async def upload_and_sync(self, results):
 
-        if not await self._ensure_registered() :
+        if not await self.ensure_registered() :
             return
         
         for number, score, nickname in results:
@@ -105,9 +108,9 @@ class LeaderboardSync(CustomCode):
             except httpx.HTTPStatusError as e:
                 self.warning_log("Impossible to send player score due to an exception : %s", e)
                 continue
-        await self._sync_leaderboard()
+        await self.sync_leaderboard()
 
-    async def _sync_leaderboard(self):
+    async def sync_leaderboard(self):
         try:
             board = await self.client.get_leaderboard(limit = NB_RANK)
         except httpx.HTTPError as e:
@@ -132,7 +135,7 @@ class LeaderboardSync(CustomCode):
             else:
                 self.info_log("%d. %s", rang, s["player_score"])
 
-    async def _ensure_registered(self) -> bool:
+    async def ensure_registered(self) -> bool:
         if self.client.machine_id is not None:
             return True
         try:
