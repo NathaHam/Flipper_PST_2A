@@ -118,8 +118,8 @@ theme_override_font_sizes/font_size = 50
 text = "Nickname_1"
 horizontal_alignment = 1
 script = ExtResource("2_2jp88")
-variable_type = 4
-variable_name = "nickname"
+variable_type = 2
+variable_name = "player_1_nickname"
 template_string = "%s"
 metadata/_custom_type_script = "uid://bfvhmv2eirpua"
 
@@ -166,8 +166,8 @@ theme_override_font_sizes/font_size = 50
 text = "Nickname_2"
 horizontal_alignment = 1
 script = ExtResource("2_2jp88")
-variable_type = 5
-variable_name = "nickname"
+variable_type = 2
+variable_name = "player_2_nickname"
 template_string = "%s"
 metadata/_custom_type_script = "uid://bfvhmv2eirpua"
 
@@ -214,8 +214,8 @@ theme_override_font_sizes/font_size = 50
 text = "Nickname_3"
 horizontal_alignment = 1
 script = ExtResource("2_2jp88")
-variable_type = 6
-variable_name = "nickname"
+variable_type = 2
+variable_name = "player_3_nickname"
 template_string = "%s"
 metadata/_custom_type_script = "uid://bfvhmv2eirpua"
 
@@ -262,8 +262,8 @@ theme_override_font_sizes/font_size = 50
 text = "Nickname_4"
 horizontal_alignment = 1
 script = ExtResource("2_2jp88")
-variable_type = 7
-variable_name = "nickname"
+variable_type = 2
+variable_name = "player_4_nickname"
 template_string = "%s"
 metadata/_custom_type_script = "uid://bfvhmv2eirpua"
 
